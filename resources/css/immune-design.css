@@ -1,0 +1,370 @@
+/* Immune Design Block Styles */
+
+.immune-design-block {
+    position: relative;
+    width: 100%;
+    width: 100%;
+    background-color: var(--color-bg2-chat, #f8fafc) !important;
+    border: 1px solid var(--color-form-border, #e2e8f0);
+    border-radius: 8px;
+    overflow: hidden;
+    transition: box-shadow 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
+}
+
+[data-theme="dark"] .immune-design-block {
+    background-color: #0d1117 !important;
+    background-image: radial-gradient(#3a3b3c 1px, transparent 1px);
+    background-size: 20px 20px;
+    border-color: #334155;
+}
+
+.immune-design-block:hover {
+    border-color: var(--color-form-border-focus, #cbd5e1);
+}
+
+.aw-editor-highlight .immune-design-block {
+    border-color: #3b82f6;
+    /* Primary color when selected */
+}
+
+/* Canvas Container */
+.immune-design-block canvas-container {
+    width: 100%;
+    height: 100%;
+    cursor: grab;
+}
+
+.immune-design-block canvas-container:active {
+    cursor: grabbing;
+}
+
+/* Internal Toolbar (Floating) - Optional if we add one inside the block */
+.immune-design-toolbar {
+    position: absolute;
+    top: 12px;
+    left: 50%;
+    transform: translateX(-50%);
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--color-bg, white);
+    padding: 6px 12px;
+    border-radius: 99px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    display: flex;
+    gap: 8px;
+    opacity: 0;
+    transition: opacity 0.2s ease;
+    pointer-events: none;
+    z-index: 10;
+}
+
+.immune-design-block:hover .immune-design-toolbar,
+.aw-editor-highlight .immune-design-toolbar {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.immune-design-toolbar button {
+    background: none;
+    border: none;
+    padding: 6px;
+    border-radius: 50%;
+    border-radius: 50%;
+    cursor: pointer;
+    color: var(--color-fg-muted, #64748b);
+    transition: color 0.1s, background 0.1s;
+}
+
+.immune-design-toolbar button:hover {
+    color: #3b82f6;
+    background: #eff6ff;
+}
+
+/* Placeholder / Loading State */
+.immune-design-placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #94a3b8;
+    font-size: 14px;
+    font-weight: 500;
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+[data-theme="dark"] .immune-design-placeholder {
+    background-color: #0d1117;
+    border-color: #334155;
+    background-image: radial-gradient(#3a3b3c 1px, transparent 1px);
+    background-size: 20px 20px;
+}
+
+/* ===================================
+   Style Block Editor Styles
+   =================================== */
+
+.immune-style-block {
+    position: relative;
+    width: 100%;
+    margin: 1rem 0;
+}
+
+/* Hide the actual style tag from being visible in content */
+.immune-style-block>style {
+    display: none !important;
+}
+
+/* Hide preview in public view by default */
+.immune-style-block .immune-style-preview {
+    display: none !important;
+}
+
+/* Show preview ONLY in editor mode, hide actual style tag */
+.aw-editor-enabled .immune-style-block .immune-style-preview,
+.ck-content .immune-style-block .immune-style-preview {
+    display: block !important;
+}
+
+/* Fully hide style tags in editor mode too */
+.aw-editor-enabled .immune-style-block>style,
+.ck-content .immune-style-block>style {
+    display: none !important;
+}
+
+.immune-style-block-editor {
+    background: var(--color-bg2-chat, #1e293b);
+    border: 1px solid var(--color-form-border, #334155);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.immune-style-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 14px;
+    background: rgba(0, 0, 0, 0.2);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.immune-style-title {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #94a3b8;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.immune-style-title svg {
+    color: #f472b6;
+}
+
+.immune-style-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.immune-style-toggle {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: #94a3b8;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.immune-style-toggle input[type="checkbox"] {
+    width: 14px;
+    height: 14px;
+    accent-color: #3b82f6;
+}
+
+.immune-style-badge {
+    background: linear-gradient(90deg, #3b82f6, #8b5cf6);
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: 10px;
+    font-weight: 600;
+    color: white;
+    text-transform: uppercase;
+}
+
+.immune-style-editor-container {
+    display: flex;
+    min-height: 200px;
+    max-height: 400px;
+}
+
+.immune-style-line-numbers {
+    width: 40px;
+    padding: 12px 8px;
+    background: rgba(0, 0, 0, 0.3);
+    text-align: right;
+    color: #4b5563;
+    font-family: 'Fira Code', 'Monaco', 'Consolas', monospace;
+    font-size: 13px;
+    line-height: 1.5;
+    user-select: none;
+    overflow: hidden;
+}
+
+.immune-style-line-numbers div {
+    height: 1.5em;
+}
+
+.immune-style-textarea {
+    flex: 1;
+    padding: 12px;
+    background: transparent;
+    border: none;
+    color: #e2e8f0;
+    font-family: 'Fira Code', 'Monaco', 'Consolas', monospace;
+    font-size: 13px;
+    line-height: 1.5;
+    resize: none;
+    outline: none;
+    overflow: auto;
+}
+
+.immune-style-textarea::placeholder {
+    color: #4b5563;
+}
+
+.immune-style-footer {
+    padding: 8px 14px;
+    background: rgba(0, 0, 0, 0.15);
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.immune-style-hint {
+    color: #64748b;
+    font-size: 11px;
+}
+
+/* Preview Mode (Blade Component) */
+.immune-style-preview {
+    background: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.immune-style-preview .immune-style-header {
+    padding: 8px 12px;
+    background: rgba(0, 0, 0, 0.2);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #94a3b8;
+    font-size: 12px;
+}
+
+.immune-style-preview .immune-style-header svg {
+    color: #f472b6;
+}
+
+.immune-style-code {
+    margin: 0;
+    padding: 12px;
+    background: transparent;
+    color: #a5b4fc;
+    font-family: 'Fira Code', 'Monaco', 'Consolas', monospace;
+    font-size: 12px;
+    line-height: 1.5;
+    overflow-x: auto;
+    white-space: pre-wrap;
+    word-break: break-all;
+}
+
+.immune-style-code code {
+    color: inherit;
+    background: none;
+}
+
+/* Selection highlight */
+.aw-editor-highlight.immune-style-block,
+.aw-editor-highlight .immune-style-preview {
+    outline: 2px solid #3b82f6;
+    outline-offset: 2px;
+}
+
+/* ===================================
+   Canvas Toolbar in Sidebar
+   =================================== */
+
+.immune-canvas-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+    align-items: center;
+}
+
+.immune-canvas-toolbar.immune-toolbar-sidebar {
+    /* When in sidebar, flow naturally */
+    padding: 0;
+    background: none;
+    box-shadow: none;
+}
+
+.immune-toolbar-btn {
+    background: var(--color-bg2-chat, rgba(255, 255, 255, 0.05));
+    border: 1px solid var(--color-form-border, rgba(255, 255, 255, 0.1));
+    padding: 6px 8px;
+    border-radius: 6px;
+    cursor: pointer;
+    color: var(--color-fg-muted, #94a3b8);
+    font-size: 14px;
+    transition: all 0.15s ease;
+    min-width: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.immune-toolbar-btn:hover {
+    background: var(--color-accent, #3b82f6);
+    color: white;
+    border-color: var(--color-accent, #3b82f6);
+}
+
+.immune-toolbar-btn.primary {
+    background: linear-gradient(135deg, #8b5cf6, #3b82f6);
+    color: white;
+    border-color: transparent;
+}
+
+.immune-toolbar-btn.primary:hover {
+    filter: brightness(1.1);
+}
+
+.immune-toolbar-btn.text-red-500 {
+    color: #ef4444;
+}
+
+.immune-toolbar-btn.text-red-500:hover {
+    background: #ef4444;
+    color: white;
+    border-color: #ef4444;
+}
+
+.immune-toolbar-divider {
+    width: 1px;
+    height: 20px;
+    background: var(--color-form-border, rgba(255, 255, 255, 0.1));
+    margin: 0 4px;
+}
+
+/* Ensure aw-editor-toolbar can contain canvas tools */
+.aw-editor-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+    padding: 8px 0;
+    margin-bottom: 8px;
+    border-bottom: 1px solid var(--color-form-border, rgba(255, 255, 255, 0.1));
+}

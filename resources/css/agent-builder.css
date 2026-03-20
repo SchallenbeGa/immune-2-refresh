@@ -1,0 +1,454 @@
+/* Agent Builder Specific Styles */
+
+:root {
+    --node-width: 240px;
+    --connection-color: #adb5bd;
+}
+
+#agent-canvas-container {
+    cursor: grab;
+}
+
+#agent-canvas-container:active {
+    cursor: grabbing;
+}
+
+/* Node Styling */
+.agent-node {
+    width: var(--node-width);
+    background: var(--node-bg);
+    border: 1px solid var(--node-border);
+    border-radius: 8px;
+    position: absolute;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    z-index: 10;
+    user-select: none;
+    transition: box-shadow 0.2s, border-color 0.2s;
+}
+
+.agent-node:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.agent-node.selected {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 2px rgba(13, 110, 253, 0.2);
+}
+
+.agent-node-header {
+    background: var(--node-header-bg);
+    padding: 10px 15px;
+    border-bottom: 1px solid var(--node-border);
+    border-radius: 8px 8px 0 0;
+    font-weight: 600;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    cursor: grab;
+}
+
+.agent-node-body {
+    padding: 15px;
+    font-size: 0.85rem;
+    color: #495057;
+}
+
+/* Ports / Connection Points */
+.node-port {
+    width: 12px;
+    height: 12px;
+    background: #fff;
+    border: 2px solid var(--connection-color);
+    border-radius: 50%;
+    position: absolute;
+    z-index: 20;
+    cursor: crosshair;
+    transition: background 0.2s, transform 0.2s;
+}
+
+.node-port:hover {
+    background: var(--connection-color);
+    transform: scale(1.2);
+}
+
+.node-port.input {
+    top: -6px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.node-port.output {
+    bottom: -6px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* Dragging Preview in Sidebar */
+.cursor-grab {
+    cursor: grab;
+}
+
+.agent-node-preview:active {
+    cursor: grabbing;
+}
+
+/* Connections SVG */
+#connections-layer path {
+    stroke: var(--connection-color);
+    stroke-width: 2px;
+    fill: none;
+    transition: stroke 0.2s, stroke-width 0.2s;
+    pointer-events: stroke;
+    cursor: pointer;
+}
+
+#connections-layer path:hover {
+    stroke: var(--primary-color);
+    stroke-width: 3px;
+}
+
+#connections-layer path.selected {
+    stroke: var(--primary-color);
+    stroke-width: 3px;
+    stroke-dasharray: none;
+}
+
+/* Chat tweaks */
+#c_history {
+    scrollbar-width: thin;
+}
+
+#chat-list .chat-bubble {
+    max-width: 85%;
+    padding: 8px 12px;
+    border-radius: 12px;
+    margin-bottom: 8px;
+    font-size: 0.9rem;
+    line-height: 1.4;
+}
+
+#chat-list .user-msg {
+    background-color: #e9ecef;
+    color: #000;
+    margin-left: auto;
+    border-bottom-right-radius: 2px;
+}
+
+#chat-list .assistant-msg {
+    background-color: #0d6efd;
+    color: #fff;
+    margin-right: auto;
+    border-bottom-left-radius: 2px;
+}
+
+/* =============================================
+   Node Execution States
+   ============================================= */
+.agent-node.status-pending {
+    border-color: #ffc107;
+    border-width: 2px;
+}
+
+.agent-node.status-running {
+    border-color: #fd7e14;
+    border-width: 2px;
+    animation: node-pulse 1.2s ease-in-out infinite;
+}
+
+.agent-node.status-success {
+    border-color: #28a745;
+    border-width: 2px;
+    box-shadow: 0 0 10px rgba(40, 167, 69, 0.35);
+}
+
+.agent-node.status-error {
+    border-color: #dc3545;
+    border-width: 2px;
+    box-shadow: 0 0 10px rgba(220, 53, 69, 0.35);
+}
+
+@keyframes node-pulse {
+
+    0%,
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+
+    50% {
+        opacity: 0.75;
+        transform: scale(1.02);
+    }
+}
+
+/* Status indicator badge on node */
+.agent-node .node-status-badge {
+    position: absolute;
+    top: -8px;
+    right: -8px;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 10px;
+    color: #fff;
+    z-index: 25;
+}
+
+.agent-node .node-status-badge.running {
+    background: #fd7e14;
+}
+
+.agent-node .node-status-badge.success {
+    background: #28a745;
+}
+
+.agent-node .node-status-badge.error {
+    background: #dc3545;
+}
+
+/* Live execution log in Monitor panel */
+.execution-live-log {
+    background: #1e1e1e;
+    color: #d4d4d4;
+    font-family: 'Consolas', 'Monaco', monospace;
+    font-size: 11px;
+    padding: 10px;
+    border-radius: 6px;
+    max-height: 200px;
+    overflow-y: auto;
+    margin-top: 10px;
+}
+
+.execution-live-log .log-entry {
+    margin-bottom: 4px;
+    line-height: 1.4;
+}
+
+.execution-live-log .log-entry.info {
+    color: #9cdcfe;
+}
+
+.execution-live-log .log-entry.success {
+    color: #4ec9b0;
+}
+
+.execution-live-log .log-entry.error {
+    color: #f48771;
+}
+
+.execution-live-log .log-entry.warning {
+    color: #dcdcaa;
+}
+
+.execution-live-log .log-entry.data {
+    color: #c586c0;
+    font-size: 10px;
+    opacity: 0.9;
+}
+
+/* =============================================
+   Enhanced Workflow Execution UI
+   ============================================= */
+
+/* Progress Bar Container */
+.workflow-progress-container {
+    background: #f8f9fa;
+    border-radius: 8px;
+    padding: 15px;
+    margin-bottom: 15px;
+    border: 1px solid #e9ecef;
+}
+
+.workflow-progress-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.workflow-progress-header .node-name {
+    font-weight: 600;
+    color: #495057;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.workflow-progress-header .node-name i {
+    color: #fd7e14;
+    animation: spin 1s linear infinite;
+}
+
+.workflow-progress-header .progress-count {
+    font-size: 0.85rem;
+    color: #6c757d;
+}
+
+/* Progress Bar */
+.workflow-progress-bar {
+    height: 8px;
+    background: #e9ecef;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.workflow-progress-bar .progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #28a745, #20c997);
+    border-radius: 4px;
+    transition: width 0.4s ease-out;
+}
+
+.workflow-progress-bar .progress-fill.running {
+    background: linear-gradient(90deg, #fd7e14, #ffc107);
+    background-size: 200% 100%;
+    animation: progress-shimmer 1.5s ease infinite;
+}
+
+@keyframes progress-shimmer {
+    0% {
+        background-position: 200% 0;
+    }
+
+    100% {
+        background-position: -200% 0;
+    }
+}
+
+/* Execution Timer */
+.execution-timer {
+    font-family: 'Consolas', 'Monaco', monospace;
+    font-size: 0.9rem;
+    color: #495057;
+    background: #fff;
+    padding: 4px 10px;
+    border-radius: 4px;
+    border: 1px solid #dee2e6;
+}
+
+/* Node Duration Badge */
+.node-duration-badge {
+    position: absolute;
+    bottom: 5px;
+    right: 10px;
+    font-size: 10px;
+    color: #6c757d;
+    background: rgba(255, 255, 255, 0.9);
+    padding: 2px 6px;
+    border-radius: 3px;
+}
+
+/* Connection Flow Animation */
+#connections-layer path.data-flowing {
+    stroke: var(--primary-color);
+    stroke-width: 3px;
+    stroke-dasharray: 10, 5;
+    animation: connection-flow 0.5s linear infinite;
+}
+
+@keyframes connection-flow {
+    from {
+        stroke-dashoffset: 15;
+    }
+
+    to {
+        stroke-dashoffset: 0;
+    }
+}
+
+/* Enhanced Log Entries */
+.execution-live-log .log-entry {
+    margin-bottom: 6px;
+    line-height: 1.5;
+    display: flex;
+    gap: 8px;
+    align-items: flex-start;
+}
+
+.execution-live-log .log-timestamp {
+    color: #6c757d;
+    font-size: 10px;
+    flex-shrink: 0;
+    min-width: 55px;
+}
+
+.execution-live-log .log-message {
+    flex: 1;
+}
+
+.execution-live-log .log-node-link {
+    color: #9cdcfe;
+    cursor: pointer;
+    text-decoration: underline;
+    text-decoration-style: dotted;
+}
+
+.execution-live-log .log-node-link:hover {
+    color: #fff;
+}
+
+/* Run Button States */
+#btn-run-agent.is-running {
+    background-color: #fd7e14 !important;
+    border-color: #fd7e14 !important;
+    pointer-events: none;
+}
+
+#btn-run-agent.is-running .run-spinner {
+    display: inline-block !important;
+}
+
+#btn-run-agent.is-running .run-text {
+    display: none;
+}
+
+#btn-run-agent .run-spinner {
+    display: none;
+}
+
+/* Spin Animation */
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Node Status Enhancements */
+.agent-node.status-running .agent-node-header {
+    background: linear-gradient(90deg, #fff3cd, #ffeeba);
+}
+
+.agent-node.status-success .agent-node-header {
+    background: linear-gradient(90deg, #d4edda, #c3e6cb);
+}
+
+.agent-node.status-error .agent-node-header {
+    background: linear-gradient(90deg, #f8d7da, #f5c6cb);
+}
+
+/* Success Bounce Animation */
+.agent-node.status-success {
+    animation: success-bounce 0.4s ease-out;
+}
+
+@keyframes success-bounce {
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.05);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}

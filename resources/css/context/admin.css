@@ -1,0 +1,432 @@
+/* Admin CSS
+ * Styles specific to admin/moderator users
+ * Admin dashboard, statistics, data management
+ */
+
+/* ===== Admin Actions ===== */
+.admin-btn {
+    display: block;
+    margin: 0 0.5rem 0.5rem 0.3rem;
+}
+
+.admin-btn.active {
+    background-color: #007bff;
+    outline: none;
+    border-color: #007bff
+}
+
+.admin-content-row {
+    justify-content: center;
+}
+
+.admin-preview {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+#admin-content {
+    overflow: scroll;
+    height: 90vh;
+}
+
+/* ===== Admin Cards ===== */
+.card-admin {
+    border: solid 2px;
+    border-radius: 0.4rem;
+    flex: 0 0 20%;
+    flex-wrap: wrap;
+    margin: 0.4rem;
+    padding: 0.4rem;
+}
+
+/* ===== Dashboard Stats ===== */
+.dashboard-stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.stat-card-wrapper {
+    flex: 0 0 20%;
+    min-width: 180px;
+    border: 2px solid #d1d5db;
+    border-radius: 8px;
+    padding: 0.5rem;
+    background-color: #fff;
+    box-sizing: border-box;
+    backdrop-filter: blur(8px);
+    background: rgba(255, 255, 255, 0.8);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    transition: all 0.3s ease;
+}
+
+[data-theme="dark"] .stat-card-wrapper {
+    background: rgba(20, 20, 20, 0.7);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.stat-card-wrapper:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+.stat-card {
+    border-radius: 0.4rem;
+    display: block;
+    text-decoration: none;
+    color: inherit;
+    width: max-content;
+}
+
+.stat-card .stat-title {
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    font-size: 1rem;
+}
+
+.stat-card .stat-progress {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+}
+
+.stat-card .progress-row {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+}
+
+.stat-card .progress-bar {
+    background: #f3f4f6;
+    border-radius: 4px;
+    height: 8px;
+    overflow: hidden;
+}
+
+.stat-card .progress-fill {
+    height: 100%;
+    transition: width 0.3s;
+}
+
+.stat-card .progress-fill.today {
+    background-color: #3b82f6;
+}
+
+.stat-card .progress-fill.week {
+    background-color: #10b981;
+}
+
+.stat-card .progress-fill.month {
+    background-color: #f59e0b;
+}
+
+@media (max-width: 768px) {
+    .stat-card-wrapper {
+        flex: 0 0 45%;
+    }
+}
+
+@media (max-width: 480px) {
+    .stat-card-wrapper {
+        flex: 0 0 100%;
+    }
+}
+
+/* ===== Admin Tables ===== */
+.admin-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.admin-table th,
+.admin-table td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid var(--color-form-border);
+}
+
+.admin-table th {
+    background: var(--color-bg2-chat);
+    font-weight: 600;
+}
+
+.admin-table tr:hover {
+    background: rgba(0, 123, 255, 0.05);
+}
+
+.admin-table .actions {
+    display: flex;
+    gap: 8px;
+}
+
+/* ===== Bulk Actions ===== */
+.bulk-actions-bar {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem;
+    background: var(--color-bg2-chat);
+    border-radius: 8px;
+    margin-bottom: 1rem;
+}
+
+.bulk-select-all {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.bulk-action-btn {
+    padding: 0.5rem 1rem;
+    border: 1px solid var(--color-form-border);
+    border-radius: 4px;
+    background: var(--color-bg);
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.bulk-action-btn:hover {
+    background: var(--color-primary);
+    color: white;
+    border-color: var(--color-primary);
+}
+
+.bulk-action-btn.danger {
+    color: var(--color-danger);
+    border-color: var(--color-danger);
+}
+
+.bulk-action-btn.danger:hover {
+    background: var(--color-danger);
+    color: white;
+}
+
+/* ===== Admin Sidebar ===== */
+.admin-sidebar {
+    width: 250px;
+    background: var(--color-bg);
+    border-right: 1px solid var(--color-form-border);
+    height: 100vh;
+    position: fixed;
+    left: 0;
+    top: 0;
+    padding-top: 60px;
+    overflow-y: auto;
+}
+
+.admin-sidebar-nav {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.admin-sidebar-item {
+    border-bottom: 1px solid var(--color-form-border);
+}
+
+.admin-sidebar-link {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 20px;
+    color: var(--color-fg);
+    text-decoration: none;
+    transition: all 0.2s;
+}
+
+.admin-sidebar-link:hover {
+    background: var(--color-bg2-chat);
+    text-decoration: none;
+}
+
+.admin-sidebar-link.active {
+    background: var(--color-primary);
+    color: white;
+}
+
+.admin-sidebar-link i {
+    width: 20px;
+    text-align: center;
+}
+
+/* ===== Admin Header ===== */
+.admin-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background: var(--color-bg);
+    border-bottom: 1px solid var(--color-form-border);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.admin-header-title {
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+.admin-header-actions {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+/* ===== Status Badges ===== */
+.status-badge {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.status-badge.active {
+    background: #d4edda;
+    color: #155724;
+}
+
+.status-badge.inactive {
+    background: #f8d7da;
+    color: #721c24;
+}
+
+.status-badge.pending {
+    background: #fff3cd;
+    color: #856404;
+}
+
+.status-badge.draft {
+    background: #e2e8f0;
+    color: #475569;
+}
+
+/* ===== Quick Stats Row ===== */
+.quick-stats-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.quick-stat-card {
+    background: var(--color-bg);
+    border: 1px solid var(--color-form-border);
+    border-radius: 8px;
+    padding: 1.5rem;
+    text-align: center;
+}
+
+.quick-stat-value {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--color-primary);
+}
+
+.quick-stat-label {
+    font-size: 0.9rem;
+    color: var(--color-fg-code);
+    margin-top: 0.5rem;
+}
+
+.quick-stat-change {
+    font-size: 0.85rem;
+    margin-top: 0.5rem;
+}
+
+.quick-stat-change.up {
+    color: #28a745;
+}
+
+.quick-stat-change.down {
+    color: #dc3545;
+}
+
+/* ===== Data Filters ===== */
+.data-filters {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin-bottom: 1.5rem;
+    padding: 1rem;
+    background: var(--color-bg2-chat);
+    border-radius: 8px;
+}
+
+.filter-group {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.filter-label {
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--color-fg-code);
+}
+
+.filter-input,
+.filter-select {
+    padding: 8px 12px;
+    border: 1px solid var(--color-form-border);
+    border-radius: 4px;
+    background: var(--color-bg);
+    color: var(--color-fg);
+}
+
+/* ===== Admin Logs ===== */
+.admin-log-list {
+    list-style: none;
+    padding: 0;
+}
+
+.admin-log-item {
+    display: flex;
+    gap: 1rem;
+    padding: 1rem;
+    border-bottom: 1px solid var(--color-form-border);
+}
+
+.admin-log-icon {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+}
+
+.admin-log-icon.success {
+    background: #d4edda;
+    color: #155724;
+}
+
+.admin-log-icon.warning {
+    background: #fff3cd;
+    color: #856404;
+}
+
+.admin-log-icon.error {
+    background: #f8d7da;
+    color: #721c24;
+}
+
+.admin-log-icon.info {
+    background: #e6f7ff;
+    color: #055160;
+}
+
+.admin-log-content {
+    flex: 1;
+}
+
+.admin-log-message {
+    margin-bottom: 4px;
+}
+
+.admin-log-meta {
+    font-size: 0.85rem;
+    color: var(--color-fg-code);
+}

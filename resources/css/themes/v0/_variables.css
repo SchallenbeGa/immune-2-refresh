@@ -1,0 +1,47 @@
+/* Theme V0 - CSS Variables
+ * Light and dark mode color definitions
+ */
+
+[data-theme=light] {
+    --color-navbar: #ffffff;
+    --color-danger: #dc3545;
+    --color-bg: #ffffff;
+    --color-primary: #007bff;
+    --color-primary-hover: #0056b3;
+    --color-primary-disabled: #80bdff;
+    --color-pagination-hover: #e9ecef;
+    --color-disabled-bg: #e9ecef;
+    --color-form-border: #ced4da;
+    --color-form-border-focus: #80bdff;
+    --color-fg: #000000;
+    --color-fg-chat: #000000;
+    --color-bg-chat: #e8f1f3;
+    --color-section-modern: transparent;
+    --color-bg2-chat: #efefef;
+    --color-bg-code: #fefefe;
+    --color-fg-code: #666;
+    --color-section: antiquewhite;
+    --color-section-hover: #ace9b1;
+}
+
+[data-theme=dark] {
+    --color-navbar: #1c1c1c;
+    --color-danger: #dc3545;
+    --color-bg: #000000;
+    --color-bg-chat: #323232;
+    --color-bg2-chat: #2c2b2b;
+    --color-fg: #ffffff;
+    --color-fg-chat: #fff;
+    --color-section: #595959;
+    --color-section-modern: transparent;
+    --color-section-hover: #5c5454;
+    --color-fg-code: #c3c3c3;
+    --color-bg-code: #343232;
+}
+
+/* Tagify component variables */
+:root {
+    --tagify-dd-color-primary: #3595f6;
+    --tagify-dd-bg-color: #fff;
+    --tagify-dd-item-pad: .3em .5em;
+}

@@ -1,0 +1,1 @@
+import{I as t}from"./Core-7d9d65bc.js";import{C as n}from"./ChatManager-af747334.js";document.addEventListener("DOMContentLoaded",()=>{t.boot(),n.init({input:"#user_query",sendBtn:"#sndCht",chatList:"#chat-list",scrollContainer:"#c_history",convId:"#conversation_id",reqId:"#req_id"}),console.log("✅ Immune Chat App Initialized")});

@@ -1,0 +1,7 @@
+api_version = "2024-01"
+
+[[extensions]]
+name = "Immune Session Recorder"
+handle = "immune-session-recorder"
+uid = "be12d3e3-e0d6-8973-236c-c9165a4cc6f8874dd0b7"
+type = "theme_app_extension"

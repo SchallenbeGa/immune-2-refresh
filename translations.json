@@ -1,0 +1,2767 @@
+{
+    "home_page_title": {
+        "it": "home —",
+        "fr": "home —",
+        "es": "home —",
+        "de": "home —",
+        "en": "home —"
+    },
+    "homepage_meta_title": {
+        "it": "Gabriel0 – Idee, tecnologia e innovazione",
+        "fr": "Gabriel0 – Idées, technologie et innovation",
+        "de": "Gabriel0 – Ideen, Technik und Innovation",
+        "es": "Gabriel0 – Ideas, tecnología e innovación",
+        "en": "Gabriel0 – Ideas, Technology and Innovation"
+    },
+    "homepage_meta_description": {
+        "it": "Scopri idee, progetti e novità di Gabriel0 – un centro per sviluppatori e creatori.",
+        "fr": "Découvrez les idées, projets et actualités de Gabriel0 – un centre pour les développeurs et les créateurs.",
+        "de": "Entdecke Einblicke, Projekte und Neuigkeiten von Gabriel0 – ein Zentrum für Entwickler und Kreative.",
+        "es": "Explora ideas, proyectos y actualizaciones de Gabriel0 – un centro para desarrolladores y creadores.",
+        "en": "Discover ideas, projects, and updates from Gabriel0 – a hub for developers and creators."
+    },
+    "editor_page_title": {
+        "it": "editor —",
+        "fr": "editor —",
+        "es": "editor —",
+        "de": "editor —",
+        "en": "editor —"
+    },
+    "homepage_heading": {
+        "fr": "Bienvenue sur Gabriel0",
+        "es": "Bienvenido a Gabriel0",
+        "de": "Willkommen bei Gabriel0",
+        "en": "Welcome to Gabriel0",
+        "it": "Benvenuto su Gabriel0"
+    },
+    "homepage_subheading": {
+        "fr": "Un espace communautaire (0 utilisateurs..) dédié à l’innovation, à l’apprentissage et à la découverte.",
+        "es": "Un espacio impulsado por la comunidad (0 usuarios..) para la innovación, el aprendizaje y el descubrimiento.",
+        "de": "Ein gemeinschaftsorientierter Raum (0 Benutzer..) für Innovation, Lernen und Entdeckung.",
+        "en": "A community space (0 users..) dedicated to innovation, learning, and discovery.",
+        "it": "Uno spazio comunitario (0 utenti..) dedicato all’innovazione, all’apprendimento e alla scoperta."
+    },
+    "homepage_cta": {
+        "fr": "Accéder à la communauté",
+        "es": "Acceder a la comunidad",
+        "de": "Community betreten",
+        "en": "Join the community",
+        "it": "Accedi alla community"
+    },
+    "search_placeholder": {
+        "fr": "Rechercher des articles...",
+        "es": "Buscar artículos...",
+        "de": "Artikel suchen...",
+        "en": "Search articles...",
+        "it": "Cerca articoli..."
+    },
+    "about_title": {
+        "fr": "À propos",
+        "es": "Acerca de",
+        "de": "Über",
+        "en": "About",
+        "it": "Chi siamo"
+    },
+    "about_intro": {
+        "fr": "Bonjour, c’est moi Gab",
+        "es": "Hola, soy Gab",
+        "de": "Hallo, ich bin Gab",
+        "en": "Hi, I’m Gab",
+        "it": "Ciao, sono Gab"
+    },
+    "about_description": {
+        "fr": "Ce site web est le projet bêta le plus long que j’ai réalisé. En ce moment, j’y partage seulement quelques recettes de cuisine sans publicité, car les pubs rendent toujours la lecture des recettes plus compliquée.",
+        "es": "Este sitio web es el proyecto beta más largo que he hecho. Por ahora, solo tengo algunas recetas sin anuncios, porque los anuncios siempre dificultan la lectura de las recetas.",
+        "de": "Diese Website ist das längste Beta-Projekt, das ich gemacht habe. Zurzeit habe ich nur einige Rezepte ohne Werbung, da Werbung das Lesen der Rezepte immer erschwert.",
+        "en": "This website is the longest beta project I’ve ever built. For now, I only share a few ad-free recipes because ads always make reading recipes more complicated.",
+        "it": "Questo sito web è il progetto beta più lungo che abbia mai realizzato. Per ora condivido solo alcune ricette senza pubblicità, perché gli annunci rendono sempre la lettura più complicata."
+    },
+    "about_github": {
+        "fr": "allez voir mon",
+        "es": "ve a ver mi",
+        "de": "schau dir mein",
+        "en": "check out my",
+        "it": "dai un occhiata al mio"
+    },
+    "download": {
+        "en": "Download",
+        "fr": "Télécharger",
+        "es": "Descargar",
+        "de": "Herunterladen",
+        "it": "Scarica"
+    },
+    "today_stat_title": {
+        "fr": "Aujourd’hui",
+        "es": "Hoy",
+        "de": "Heute",
+        "en": "Today",
+        "it": "Oggi"
+    },
+    "darkmode_toggle": {
+        "en": "on/off",
+        "fr": "jour/nuit",
+        "es": "día/noche",
+        "de": "tag/nacht",
+        "it": "giorno/notte"
+    },
+    "signup_page_title": {
+        "en": "Sign Up -",
+        "fr": "Inscription -",
+        "es": "Inscripción -",
+        "de": "Inschrift -",
+        "it": "Registrazione -"
+    },
+    "signin_page_title": {
+        "en": "Sign In -",
+        "fr": "Se connecter -",
+        "es": "Acceso -",
+        "de": "Einloggen -",
+        "it": "Accesso -"
+    },
+    "editor_tab_title": {
+        "en": "Editor",
+        "fr": "Éditeur",
+        "es": "Editor",
+        "de": "Editor",
+        "it": "Editor"
+    },
+    "editor_tab_catalog_title": {
+        "en": "Catalog",
+        "fr": "Catalogue",
+        "es": "Catálogo",
+        "de": "Katalog",
+        "it": "Catalogo"
+    },
+    "editor_visual_tab_title": {
+        "en": "Visual Builder",
+        "fr": "Constructeur Visuel",
+        "es": "Constructor Visual",
+        "de": "Visueller Builder",
+        "it": "Costruttore Visivo"
+    },
+    "visual_builder_area": {
+        "en": "Visual Builder Area",
+        "fr": "Zone de Construction Visuelle",
+        "es": "Área del Constructor Visual",
+        "de": "Bereich des visuellen Builders",
+        "it": "Area del Costruttore Visivo"
+    },
+    "visual_builder_empty_message": {
+        "en": "Click 'Add Block' in the sidebar to start.",
+        "fr": "Cliquez sur 'Ajouter un bloc' dans la barre latérale pour commencer.",
+        "es": "Haga clic en 'Agregar bloque' en la barra lateral para comenzar.",
+        "de": "Klicken Sie in der Seitenleiste auf 'Block hinzufügen', um zu beginnen.",
+        "it": "Fai clic su 'Aggiungi blocco' nella barra laterale per iniziare."
+    },
+    "editor_code_view_btn": {
+        "en": "Code View",
+        "fr": "Vue code",
+        "es": "Vista de código",
+        "de": "Code-Ansicht",
+        "it": "Vista codice"
+    },
+    "editor_public_view_btn": {
+        "en": "Public View",
+        "fr": "Vue publique",
+        "es": "Vista pública",
+        "de": "Öffentliche Ansicht",
+        "it": "Vista pubblica"
+    },
+    "editor_post_title_placeholder": {
+        "en": "Enter your article title...",
+        "fr": "Entrez le titre de votre article...",
+        "es": "Introduce el título del artículo...",
+        "de": "Titel des Artikels eingeben...",
+        "it": "Inserisci il titolo dell’articolo..."
+    },
+    "editor_lang_select": {
+        "en": "Select language",
+        "fr": "Choisir la langue",
+        "es": "Seleccionar idioma",
+        "de": "Sprache wählen",
+        "it": "Seleziona lingua"
+    },
+    "editor_article_detail_title": {
+        "en": "Article Details",
+        "fr": "Détails de l’article",
+        "es": "Detalles del artículo",
+        "de": "Artikeldetails",
+        "it": "Dettagli dell’articolo"
+    },
+    "editor_post_slug_placeholder": {
+        "en": "Custom URL slug...",
+        "fr": "Slug personnalisé...",
+        "es": "Slug personalizado...",
+        "de": "Benutzerdefinierter Slug...",
+        "it": "Slug personalizzato..."
+    },
+    "editor_post_desc_placeholder": {
+        "en": "Short description...",
+        "fr": "Courte description...",
+        "es": "Descripción corta...",
+        "de": "Kurze Beschreibung...",
+        "it": "Breve descrizione..."
+    },
+    "editor_post_tag_placeholder": {
+        "en": "Enter tags separated by commas...",
+        "fr": "Entrez des étiquettes séparées par des virgules...",
+        "es": "Introduce etiquetas separadas por comas...",
+        "de": "Tags durch Kommas trennen...",
+        "it": "Inserisci tag separati da virgole..."
+    },
+    "editor_visibility_title": {
+        "en": "Visibility",
+        "fr": "Visibilité",
+        "es": "Visibilidad",
+        "de": "Sichtbarkeit",
+        "it": "Visibilità"
+    },
+    "editor_visibility_select_private": {
+        "en": "Private",
+        "fr": "Privé",
+        "es": "Privado",
+        "de": "Privat",
+        "it": "Privato"
+    },
+    "editor_visibility_select_public": {
+        "en": "Public",
+        "fr": "Public",
+        "es": "Público",
+        "de": "Öffentlich",
+        "it": "Pubblico"
+    },
+    "editor_section_title": {
+        "en": "Section",
+        "fr": "Section",
+        "es": "Sección",
+        "de": "Abschnitt",
+        "it": "Sezione"
+    },
+    "editor_section_select_unassigned": {
+        "en": "Unassigned",
+        "fr": "Non assignée",
+        "es": "Sin asignar",
+        "de": "Nicht zugewiesen",
+        "it": "Non assegnata"
+    },
+    "sites_dashboard_subtitle": {
+        "en": "Manage your projects, customize designs, and track performance.",
+        "fr": "Gérez vos projets, personnalisez les designs et suivez les performances.",
+        "es": "Gestiona tus proyectos, personaliza diseños y sigue el rendimiento.",
+        "de": "Verwalten Sie Ihre Projekte, passen Sie Designs an und verfolgen Sie die Leistung.",
+        "it": "Gestisci i tuoi progetti, personalizza i design e monitora le prestazioni."
+    },
+    "sites_tab_active": {
+        "en": "Active Projects",
+        "fr": "Projets actifs",
+        "es": "Proyectos activos",
+        "de": "Aktive Projekte",
+        "it": "Progetti attivi"
+    },
+    "sites_tab_archived": {
+        "en": "Archived",
+        "fr": "Archivé",
+        "es": "Archivado",
+        "de": "Archiviert",
+        "it": "Archiviato"
+    },
+    "sites_search_placeholder": {
+        "en": "Search websites...",
+        "fr": "Rechercher des sites...",
+        "es": "Buscar sitios web...",
+        "de": "Websites suchen...",
+        "it": "Cerca siti web..."
+    },
+    "view_grid": {
+        "en": "Grid",
+        "fr": "Grille",
+        "es": "Cuadrícula",
+        "de": "Raster",
+        "it": "Griglia"
+    },
+    "view_list": {
+        "en": "List",
+        "fr": "Liste",
+        "es": "Lista",
+        "de": "Liste",
+        "it": "Elenco"
+    },
+    "sites_create_desc": {
+        "en": "Start a new project from scratch or use a template.",
+        "fr": "Démarrez un nouveau projet à partir de zéro ou utilisez un modèle.",
+        "es": "Inicia un nuevo proyecto desde cero o usa una plantilla.",
+        "de": "Starten Sie ein neues Projekt ganz von vorne oder verwenden Sie eine Vorlage.",
+        "it": "Avvia un nuovo progetto da zero o usa un modello."
+    },
+    "new_badge": {
+        "en": "new",
+        "fr": "nouveau",
+        "es": "nuevo",
+        "de": "neu",
+        "it": "nuovo"
+    },
+    "status_published": {
+        "en": "Published",
+        "fr": "Publié",
+        "es": "Publicado",
+        "de": "Veröffentlicht",
+        "it": "Pubblicato"
+    },
+    "status_draft": {
+        "en": "Draft",
+        "fr": "Brouillon",
+        "es": "Borrador",
+        "de": "Entwurf",
+        "it": "Bozza"
+    },
+    "pages_count": {
+        "en": "Pages",
+        "fr": "Pages",
+        "es": "Páginas",
+        "de": "Seiten",
+        "it": "Pagine"
+    },
+    "orders_count": {
+        "en": "Orders",
+        "fr": "Commandes",
+        "es": "Pedidos",
+        "de": "Bestellungen",
+        "it": "Ordini"
+    },
+    "revenue_label": {
+        "en": "Revenue:",
+        "fr": "Revenus :",
+        "es": "Ingresos:",
+        "de": "Einnahmen:",
+        "it": "Entrate:"
+    },
+    "updated_at_label": {
+        "en": "Updated",
+        "fr": "Mis à jour",
+        "es": "Actualizado",
+        "de": "Aktualisiert",
+        "it": "Aggiornato"
+    },
+    "edit_website_btn": {
+        "en": "Edit Website",
+        "fr": "Modifier le site",
+        "es": "Editar sitio web",
+        "de": "Website bearbeiten",
+        "it": "Modifica sito web"
+    },
+    "sites_no_projects": {
+        "en": "No projects found",
+        "fr": "Aucun projet trouvé",
+        "es": "No se encontraron proyectos",
+        "de": "Keine Projekte gefunden",
+        "it": "Nessun progetto trovato"
+    },
+    "sites_no_archived": {
+        "en": "You haven't archived any projects yet.",
+        "fr": "Vous n'avez pas encore archivé de projets.",
+        "es": "Aún no has archivado ningún proyecto.",
+        "de": "Sie haben noch keine Projekte archiviert.",
+        "it": "Non hai ancora archiviato nessun progetto."
+    },
+    "sites_start_first_project": {
+        "en": "Start your first project to get going.",
+        "fr": "Démarrez votre premier projet pour commencer.",
+        "es": "Inicia tu primer proyecto para empezar.",
+        "de": "Starten Sie Ihr erstes Projekt, um loszulegen.",
+        "it": "Avvia il tuo primo progetto per iniziare."
+    },
+    "create_website_btn": {
+        "en": "Create Website",
+        "fr": "Créer un site web",
+        "es": "Crear sitio web",
+        "de": "Website erstellen",
+        "it": "Crea sito web"
+    },
+    "btn_back": {
+        "en": "Back",
+        "fr": "Retour",
+        "es": "Atrás",
+        "de": "Zurück",
+        "it": "Indietro"
+    },
+    "toggle_sidebar": {
+        "en": "Toggle Sidebar",
+        "fr": "Basculer la barre latérale",
+        "es": "Alternar barra lateral",
+        "de": "Seitenleiste umschalten",
+        "it": "Attiva/disattiva barra laterale"
+    },
+    "mode_editor": {
+        "en": "Editor",
+        "fr": "Éditeur",
+        "es": "Editor",
+        "de": "Editor",
+        "it": "Editor"
+    },
+    "mode_flow": {
+        "en": "Flow",
+        "fr": "Flux",
+        "es": "Flujo",
+        "de": "Fluss",
+        "it": "Flusso"
+    },
+    "mode_preview": {
+        "en": "Preview",
+        "fr": "Aperçu",
+        "es": "Vista previa",
+        "de": "Vorschau",
+        "it": "Anteprima"
+    },
+    "page_title_builder": {
+        "en": "Website Builder",
+        "fr": "Créateur de site web",
+        "es": "Constructor de sitios web",
+        "de": "Website-Builder",
+        "it": "Costruttore di siti web"
+    },
+    "editor_post_created_title": {
+        "en": "Created at",
+        "fr": "Créé le",
+        "es": "Creado el",
+        "de": "Erstellt am",
+        "it": "Creato il"
+    },
+    "editor_post_updated_title": {
+        "en": "Updated at",
+        "fr": "Mis à jour le",
+        "es": "Actualizado el",
+        "de": "Aktualisiert am",
+        "it": "Aggiornato il"
+    },
+    "editor_post_clean_draft_btn": {
+        "en": "Clean Draft",
+        "fr": "Nettoyer le brouillon",
+        "es": "Limpiar borrador",
+        "de": "Entwurf löschen",
+        "it": "Pulisci bozza"
+    },
+    "article_save_btn": {
+        "en": "Save Article",
+        "fr": "Enregistrer l’article",
+        "es": "Guardar artículo",
+        "de": "Artikel speichern",
+        "it": "Salva articolo"
+    },
+    "delete_article_btn": {
+        "en": "Delete Article",
+        "fr": "Supprimer l’article",
+        "es": "Eliminar artículo",
+        "de": "Artikel löschen",
+        "it": "Elimina articolo"
+    },
+    "editor_ai_assist_btn": {
+        "en": "AI Assist",
+        "fr": "Assistance IA",
+        "es": "Asistente IA",
+        "de": "KI-Assistent",
+        "it": "Assistente IA"
+    },
+    "editor_ai_toggle_btn": {
+        "en": "AI Chat",
+        "fr": "Chat IA",
+        "es": "Chat IA",
+        "de": "KI-Chat",
+        "it": "Chat IA"
+    },
+    "editor_post_copy_article_btn": {
+        "en": "Copy Article",
+        "fr": "Copier l'article",
+        "es": "Copiar artículo",
+        "de": "Artikel kopieren",
+        "it": "Copia articolo"
+    },
+    "editor_export_options_title": {
+        "en": "Export Options",
+        "fr": "Options d’exportation",
+        "es": "Opciones de exportación",
+        "de": "Exportoptionen",
+        "it": "Opzioni di esportazione"
+    },
+    "editor_export_btn": {
+        "en": "Export",
+        "fr": "Exporter",
+        "es": "Exportar",
+        "de": "Exportieren",
+        "it": "Esporta"
+    },
+    "editor_import_btn": {
+        "en": "Import",
+        "fr": "Importer",
+        "es": "Importar",
+        "de": "Importieren",
+        "it": "Importa"
+    },
+    "nav_home": {
+        "en": "Home",
+        "fr": "Accueil",
+        "es": "Inicio",
+        "de": "Startseite",
+        "it": "Home"
+    },
+    "nav_websites": {
+        "en": "My Websites",
+        "fr": "Mes sites",
+        "es": "Mis sitios",
+        "de": "Meine Websites",
+        "it": "I miei siti"
+    },
+    "nav_workflows": {
+        "en": "Workflows",
+        "fr": "Flux de travail",
+        "es": "Flujos de trabajo",
+        "de": "Arbeitsabläufe",
+        "it": "Flussi di lavoro"
+    },
+    "nav_chat": {
+        "en": "Chat",
+        "fr": "Chat",
+        "es": "Chat",
+        "de": "Chat",
+        "it": "Chat"
+    },
+    "nav_visual_editor": {
+        "en": "Visual Editor",
+        "fr": "Éditeur Visuel",
+        "es": "Editor Visual",
+        "de": "Visueller Editor",
+        "it": "Editor Visivo"
+    },
+    "nav_editor": {
+        "en": "Editor",
+        "fr": "Éditeur",
+        "es": "Editor",
+        "de": "Editor",
+        "it": "Editor"
+    },
+    "nav_translation": {
+        "en": "Translations",
+        "fr": "Traductions",
+        "es": "Traducciones",
+        "de": "Übersetzungen",
+        "it": "Traduzioni"
+    },
+    "nav_admin": {
+        "en": "Admin",
+        "fr": "Administration",
+        "es": "Administración",
+        "de": "Verwaltung",
+        "it": "Amministrazione"
+    },
+    "nav_settings": {
+        "en": "Settings",
+        "fr": "Paramètres",
+        "es": "Configuración",
+        "de": "Einstellungen",
+        "it": "Impostazioni"
+    },
+    "nav_logout": {
+        "en": "Logout",
+        "fr": "Déconnexion",
+        "es": "Cerrar sesión",
+        "de": "Abmelden",
+        "it": "Disconnetti"
+    },
+    "chat_clear_msg_btn": {
+        "en": "Clear messages",
+        "fr": "Effacer les messages",
+        "es": "Borrar mensajes",
+        "de": "Nachrichten löschen",
+        "it": "Cancella messaggi"
+    },
+    "chat_toggle_code_btn": {
+        "en": "Toggle code view",
+        "fr": "Afficher/masquer le code",
+        "es": "Alternar vista de código",
+        "de": "Codeansicht umschalten",
+        "it": "Mostra/nascondi codice"
+    },
+    "chat_new_conversation_btn": {
+        "en": "New conversation",
+        "fr": "Nouvelle conversation",
+        "es": "Nueva conversación",
+        "de": "Neues Gespräch",
+        "it": "Nuova conversazione"
+    },
+    "chat_web_search_btn": {
+        "en": "Web search",
+        "fr": "Recherche web",
+        "es": "Búsqueda web",
+        "de": "Websuche",
+        "it": "Ricerca web"
+    },
+    "chat_bcn_search_btn": {
+        "en": "BCN search",
+        "fr": "Recherche BCN",
+        "es": "Búsqueda BCN",
+        "de": "BCN-Suche",
+        "it": "Ricerca BCN"
+    },
+    "chat_code_search_btn": {
+        "en": "Code search",
+        "fr": "Recherche de code",
+        "es": "Búsqueda de código",
+        "de": "Codesuche",
+        "it": "Ricerca codice"
+    },
+    "chat_title": {
+        "en": "Chat",
+        "fr": "Discussion",
+        "es": "Chat",
+        "de": "Chat",
+        "it": "Chat"
+    },
+    "empty_chat": {
+        "en": "No messages yet.",
+        "fr": "Aucun message pour le moment.",
+        "es": "Aún no hay mensajes.",
+        "de": "Noch keine Nachrichten.",
+        "it": "Nessun messaggio ancora."
+    },
+    "chat_copy_code_btn": {
+        "en": "Copy code",
+        "fr": "Copier le code",
+        "es": "Copiar código",
+        "de": "Code kopieren",
+        "it": "Copia codice"
+    },
+    "translation_page_h1": {
+        "en": "Translations",
+        "fr": "Traductions",
+        "de": "Übersetzungen",
+        "es": "Traducciones",
+        "it": "Traduzioni"
+    },
+    "your_tab": {
+        "en": "Your feed",
+        "fr": "Votre fil",
+        "de": "Dein Feed",
+        "es": "Tu feed",
+        "it": "Il tuo feed"
+    },
+    "latest_post_tab": {
+        "en": "Latest posts",
+        "fr": "Récent posts",
+        "de": "Neueste Beiträge",
+        "es": "Últimas publicaciones",
+        "it": "Ultimi post"
+    },
+    "setting_page_title": {
+        "fr": "Settings —",
+        "es": "Settings —",
+        "en": "Settings —",
+        "de": "Einstellungen —",
+        "it": "Impostazioni —"
+    },
+    "settings_title": {
+        "en": "User Settings",
+        "fr": "Paramètres utilisateur",
+        "es": "Configuración del usuario",
+        "de": "Benutzereinstellungen",
+        "it": "Impostazioni utente"
+    },
+    "settings_image_title": {
+        "en": "Profile Image",
+        "fr": "Image de profil",
+        "es": "Imagen de perfil",
+        "de": "Profilbild",
+        "it": "Immagine del profilo"
+    },
+    "settings_image_placeholder": {
+        "en": "Enter image URL",
+        "fr": "Entrez l’URL de l’image",
+        "es": "Introduce la URL de la imagen",
+        "de": "Bild-URL eingeben",
+        "it": "Inserisci l’URL dell’immagine"
+    },
+    "settings_name_title": {
+        "en": "Name",
+        "fr": "Nom",
+        "es": "Nombre",
+        "de": "Name",
+        "it": "Nome"
+    },
+    "settings_name_placeholder": {
+        "en": "Enter your name",
+        "fr": "Entrez votre nom",
+        "es": "Introduce tu nombre",
+        "de": "Gib deinen Namen ein",
+        "it": "Inserisci il tuo nome"
+    },
+    "settings_bio_title": {
+        "en": "Bio",
+        "fr": "Biographie",
+        "es": "Biografía",
+        "de": "Biografie",
+        "it": "Biografia"
+    },
+    "settings_bio_placeholder": {
+        "en": "Tell us something about yourself",
+        "fr": "Parlez-nous de vous",
+        "es": "Cuéntanos algo sobre ti",
+        "de": "Erzählen Sie uns etwas über sich",
+        "it": "Raccontaci qualcosa di te"
+    },
+    "settings_email_title": {
+        "en": "Email",
+        "fr": "Email",
+        "es": "Correo electrónico",
+        "de": "E-Mail",
+        "it": "Email"
+    },
+    "settings_email_placeholder": {
+        "en": "Enter your email address",
+        "fr": "Entrez votre adresse e-mail",
+        "es": "Introduce tu correo electrónico",
+        "de": "Gib deine E-Mail-Adresse ein",
+        "it": "Inserisci il tuo indirizzo email"
+    },
+    "settings_password_title": {
+        "en": "Password",
+        "fr": "Mot de passe",
+        "es": "Contraseña",
+        "de": "Passwort",
+        "it": "Password"
+    },
+    "settings_password_placeholder": {
+        "en": "Enter a new password",
+        "fr": "Entrez un nouveau mot de passe",
+        "es": "Introduce una nueva contraseña",
+        "de": "Neues Passwort eingeben",
+        "it": "Inserisci una nuova password"
+    },
+    "settings_theme_title": {
+        "en": "Theme",
+        "fr": "Thème",
+        "es": "Tema",
+        "de": "Thema",
+        "it": "Tema"
+    },
+    "settings_font_size_title": {
+        "en": "Font Size",
+        "fr": "Taille de police",
+        "es": "Tamaño de fuente",
+        "de": "Schriftgröße",
+        "it": "Dimensione del carattere"
+    },
+    "settings_font_small": {
+        "en": "Small",
+        "fr": "Petite",
+        "es": "Pequeña",
+        "de": "Klein",
+        "it": "Piccola"
+    },
+    "settings_font_medium": {
+        "en": "Medium",
+        "fr": "Moyenne",
+        "es": "Mediana",
+        "de": "Mittel",
+        "it": "Media"
+    },
+    "settings_font_large": {
+        "en": "Large",
+        "fr": "Grande",
+        "es": "Grande",
+        "de": "Groß",
+        "it": "Grande"
+    },
+    "settings_update_btn": {
+        "en": "Update Settings",
+        "fr": "Mettre à jour les paramètres",
+        "es": "Actualizar configuración",
+        "de": "Einstellungen aktualisieren",
+        "it": "Aggiorna impostazioni"
+    },
+    "admin_page_title": {
+        "it": "admin —",
+        "fr": "admin —",
+        "de": "admin —",
+        "es": "admin —",
+        "en": "admin —"
+    },
+    "settings_page_title": {
+        "es": "settings —",
+        "fr": "settings —",
+        "en": "settings —",
+        "de": "settings —",
+        "it": "settings —"
+    },
+    "your_feed_page_title": {
+        "fr": "Your feed —",
+        "en": "Your feed —",
+        "de": "Dein Feed —",
+        "es": "Tu feed —",
+        "it": "Il tuo feed —"
+    },
+    "no_articles_found": {
+        "en": "No article here",
+        "fr": "Aucun article",
+        "de": "Kein Artikel hier",
+        "es": "Ningún artículo aquí",
+        "it": "Nessun articolo qui"
+    },
+    "edit_btn": {
+        "en": "Edit",
+        "fr": "Modifier",
+        "es": "Editar",
+        "de": "Bearbeiten",
+        "it": "Modificare"
+    },
+    "edit_article_btn": {
+        "en": "Edit article",
+        "fr": "Modifier post",
+        "es": "Editar artículo",
+        "de": "Artikel bearbeiten",
+        "it": "Modifica articolo"
+    },
+    "comment_btn": {
+        "en": "Comment",
+        "fr": "Commenter",
+        "es": "Comentario",
+        "de": "Kommentar",
+        "it": "Commento"
+    },
+    "comment_placeholder": {
+        "en": "Give me your opinion :)",
+        "fr": "Donnez-moi votre avis :)",
+        "es": "Dame tu opinión :)",
+        "de": "Sag mir deine Meinung :)",
+        "it": "Dimmi la tua opinione :)"
+    },
+    "nav_signin": {
+        "en": "Sign in",
+        "fr": "Se connecter",
+        "es": "Iniciar sesión",
+        "de": "Anmelden",
+        "it": "Accedi"
+    },
+    "nav_signup": {
+        "en": "Sign up",
+        "fr": "S’inscrire",
+        "es": "Registrarse",
+        "de": "Registrieren",
+        "it": "Iscriviti"
+    },
+    "signin_title": {
+        "en": "Sign in to your account",
+        "fr": "Connectez-vous à votre compte",
+        "es": "Inicia sesión en tu cuenta",
+        "de": "Melde dich in deinem Konto an",
+        "it": "Accedi al tuo account"
+    },
+    "need_account": {
+        "en": "Need an account?",
+        "fr": "Besoin d’un compte ?",
+        "es": "¿Necesitas una cuenta?",
+        "de": "Noch kein Konto?",
+        "it": "Hai bisogno di un account?"
+    },
+    "email_field": {
+        "en": "Email address",
+        "fr": "Adresse e-mail",
+        "es": "Dirección de correo electrónico",
+        "de": "E-Mail-Adresse",
+        "it": "Indirizzo email"
+    },
+    "password_field": {
+        "en": "Password",
+        "fr": "Mot de passe",
+        "es": "Contraseña",
+        "de": "Passwort",
+        "it": "Password"
+    },
+    "signin_btn": {
+        "en": "Sign in",
+        "fr": "Connexion",
+        "es": "Entrar",
+        "de": "Anmelden",
+        "it": "Accedi"
+    },
+    "signup_title": {
+        "en": "Sign up",
+        "fr": "Inscription",
+        "es": "Registro",
+        "de": "Anmeldung",
+        "it": "Registrazione"
+    },
+    "signup_btn": {
+        "en": "Sign up",
+        "fr": "S'inscrire",
+        "es": "Registro",
+        "de": "Registrieren",
+        "it": "Registro"
+    },
+    "username_field": {
+        "en": "Username",
+        "fr": "Nom d'utilisateur",
+        "es": "Nombre de usuario",
+        "de": "Benutzername",
+        "it": "Nome utente"
+    },
+    "already_account": {
+        "en": "Already an account?",
+        "fr": "Déjà un compte?",
+        "es": "¿Ya tienes una cuenta?",
+        "de": "Sie haben bereits ein Konto?",
+        "it": "Hai già un account?"
+    },
+    "latest_articles": {
+        "en": "Latest article",
+        "fr": "Dernier articles",
+        "es": "Último artículo",
+        "de": "Neuester artikel",
+        "it": "Ultimo articolo"
+    },
+    "back_btn": {
+        "en": "Back",
+        "fr": "Retour",
+        "es": "Atrás",
+        "de": "Zurück",
+        "it": "Indietro"
+    },
+    "create_btn": {
+        "en": "Create",
+        "fr": "Créer",
+        "es": "Crear",
+        "de": "Erstellen",
+        "it": "Crea"
+    },
+    "import_translation_title": {
+        "en": "Import translations",
+        "fr": "Importer des traductions",
+        "es": "Importar traducciones",
+        "de": "Übersetzungen importieren",
+        "it": "Importa traduzioni"
+    },
+    "export_json_translation_btn": {
+        "en": "Export",
+        "fr": "Exporter",
+        "es": "Exportar",
+        "de": "Exportieren",
+        "it": "Esporta"
+    },
+    "import_json_translation_btn": {
+        "en": "Import",
+        "fr": "Importer",
+        "es": "Importar",
+        "de": "Importieren",
+        "it": "Importa"
+    },
+    "chat_retry_btn": {
+        "en": "Retry",
+        "fr": "Réessayer",
+        "es": "Reintentar",
+        "de": "Wiederholen",
+        "it": "Riprova"
+    },
+    "save_btn": {
+        "en": "Save",
+        "fr": "Enregistrer",
+        "es": "Guardar",
+        "de": "Speichern",
+        "it": "Salva"
+    },
+    "create_new_btn": {
+        "en": "Create new",
+        "fr": "Nouveau",
+        "es": "Nuevo",
+        "de": "Neu",
+        "it": "Nuovo"
+    },
+    "button_create": {
+        "fr": "Create",
+        "en": "Create",
+        "es": "Crear",
+        "de": "Erstellen",
+        "it": "Crea"
+    },
+    "table_key_title": {
+        "en": "Key",
+        "fr": "Clé",
+        "es": "Clave",
+        "de": "Schlüssel",
+        "it": "Chiave"
+    },
+    "version_btn": {
+        "en": "Version",
+        "fr": "Version",
+        "es": "Versión",
+        "de": "Version",
+        "it": "Versione"
+    },
+    "table_lang_title": {
+        "en": "Language",
+        "fr": "Langue",
+        "es": "Idioma",
+        "de": "Sprache",
+        "it": "Lingua"
+    },
+    "table_value_title": {
+        "en": "Value",
+        "fr": "Valeur",
+        "es": "Valor",
+        "de": "Wert",
+        "it": "Valore"
+    },
+    "table_action_title": {
+        "en": "Action",
+        "fr": "Action",
+        "es": "Acción",
+        "de": "Aktion",
+        "it": "Azione"
+    },
+    "dashboard_title": {
+        "en": "Dashboard",
+        "fr": "Tableau de bord",
+        "es": "Panel",
+        "de": "Dashboard",
+        "it": "Pannello"
+    },
+    "week_title": {
+        "en": "This week",
+        "fr": "Cette semaine",
+        "es": "Esta semana",
+        "de": "Diese Woche",
+        "it": "Questa settimana"
+    },
+    "month_title": {
+        "en": "This month",
+        "fr": "Ce mois",
+        "es": "Este mes",
+        "de": "Diesen Monat",
+        "it": "Questo mese"
+    },
+    "unassigned_article_title": {
+        "en": "Unassigned article",
+        "fr": "Article non assigné",
+        "es": "Artículo no asignado",
+        "de": "Nicht zugewiesener Artikel",
+        "it": "Articolo non assegnato"
+    },
+    "pagination_prev": {
+        "en": "Previous",
+        "fr": "Précédent",
+        "es": "Anterior",
+        "de": "Vorherige",
+        "it": "Precedente"
+    },
+    "already_on_top": {
+        "en": "already on top mate",
+        "fr": "déjà au top",
+        "es": "Ya estamos arriba amigo",
+        "de": "Wir sind schon ganz oben Kumpel",
+        "it": "Siamo già in cima amico"
+    },
+    "pagination_next": {
+        "en": "Next",
+        "fr": "Suivant",
+        "es": "Siguiente",
+        "de": "Weiter",
+        "it": "Successivo"
+    },
+    "credentials_mismatch": {
+        "en": "Email and password did not match",
+        "fr": "Email et mot de passe ne correspondent pas",
+        "es": "El correo y la contraseña no coinciden",
+        "de": "E-Mail und Passwort stimmen nicht überein",
+        "it": "Email e password non corrispondono"
+    },
+    "required_email": {
+        "en": "Email is required",
+        "fr": "L’email est requis",
+        "es": "Se requiere correo electrónico",
+        "de": "E-Mail ist erforderlich",
+        "it": "L’email è obbligatoria"
+    },
+    "invalid_email": {
+        "en": "Email is invalid",
+        "fr": "L’email est invalide",
+        "es": "El correo electrónico no es válido",
+        "de": "E-Mail ist ungültig",
+        "it": "Email non valida"
+    },
+    "required_password": {
+        "en": "Password is required",
+        "fr": "Le mot de passe est requis",
+        "es": "Se requiere contraseña",
+        "de": "Passwort ist erforderlich",
+        "it": "Password obbligatoria"
+    },
+    "required_comment": {
+        "en": "Comment is required",
+        "fr": "Le commentaire est requis",
+        "es": "Se requiere comentario",
+        "de": "Kommentar ist erforderlich",
+        "it": "Commento obbligatorio"
+    },
+    "required_title": {
+        "en": "Title is required",
+        "fr": "Le titre est requis",
+        "es": "Se requiere título",
+        "de": "Titel ist erforderlich",
+        "it": "Titolo obbligatorio"
+    },
+    "required_description": {
+        "en": "Description is required",
+        "fr": "La description est requise",
+        "es": "Se requiere descripción",
+        "de": "Beschreibung ist erforderlich",
+        "it": "Descrizione obbligatoria"
+    },
+    "required_slug": {
+        "en": "Slug is required",
+        "fr": "Le slug est requis",
+        "es": "Se requiere slug",
+        "de": "Slug ist erforderlich",
+        "it": "Slug obbligatorio"
+    },
+    "invalid_boolean": {
+        "en": "You have to choose if it's public or private",
+        "fr": "Vous devez choisir si c’est public ou privé",
+        "es": "Debes elegir si es público o privado",
+        "de": "Sie müssen wählen, ob es öffentlich oder privat ist",
+        "it": "Devi scegliere se è pubblico o privato"
+    },
+    "invalid_section": {
+        "en": "Section already exist",
+        "fr": "La section existe déjà",
+        "es": "La sección ya existe",
+        "de": "Abschnitt existiert bereits",
+        "it": "La sezione esiste già"
+    },
+    "to_post_comment_txt": {
+        "en": "to add comments on this article",
+        "fr": "pour ajouter des commentaires sur cet article",
+        "es": "para agregar comentarios en este artículo",
+        "de": "um Kommentare zu diesem Artikel hinzuzufügen",
+        "it": "per aggiungere commenti a questo articolo"
+    },
+    "or_txt": {
+        "en": "or",
+        "fr": "ou",
+        "es": "o",
+        "de": "oder",
+        "it": "o"
+    },
+    "article_favorite": {
+        "en": "love",
+        "fr": "j'aime",
+        "es": "me gusta",
+        "de": "lieben",
+        "it": "mi piace"
+    },
+    "article_unfavorite": {
+        "en": "unlove",
+        "fr": "je n'aime plus",
+        "es": "ya no me gusta",
+        "de": "nicht mehr lieben",
+        "it": "non mi piace più"
+    },
+    "admin_git_latest_commit": {
+        "en": "Latest Commit",
+        "fr": "Dernier commit",
+        "es": "Último commit",
+        "de": "Letzter Commit",
+        "it": "Ultimo commit"
+    },
+    "admin_view_github": {
+        "en": "View on GitHub",
+        "fr": "Voir sur GitHub",
+        "es": "Ver en GitHub",
+        "de": "Auf GitHub ansehen",
+        "it": "Vedi su GitHub"
+    },
+    "admin_env": {
+        "en": "Environment & Status",
+        "fr": "Environnement et statut",
+        "es": "Entorno y estado",
+        "de": "Umgebung & Status",
+        "it": "Ambiente e stato"
+    },
+    "admin_test_healthcheck": {
+        "en": "Test / Health Checks",
+        "fr": "Tests / Vérifications de santé",
+        "es": "Pruebas / Comprobaciones de estado",
+        "de": "Tests / Gesundheitschecks",
+        "it": "Test / Controlli di integrità"
+    },
+    "admin_error_recent": {
+        "en": "Recent Errors (Last 100 Lines)",
+        "fr": "Erreurs récentes (100 dernières lignes)",
+        "es": "Errores recientes (últimas 100 líneas)",
+        "de": "Aktuelle Fehler (letzte 100 Zeilen)",
+        "it": "Errori recenti (ultime 100 righe)"
+    },
+    "admin_error_empty": {
+        "en": "No recent errors found.",
+        "fr": "Aucune erreur récente trouvée.",
+        "es": "No se encontraron errores recientes.",
+        "de": "Keine aktuellen Fehler gefunden.",
+        "it": "Nessun errore recente trovato."
+    },
+    "admin_git_commit_day": {
+        "en": "Commits per Day (Last 30 Days)",
+        "fr": "Commits par jour (30 derniers jours)",
+        "es": "Commits por día (últimos 30 días)",
+        "de": "Commits pro Tag (letzte 30 Tage)",
+        "it": "Commit al giorno (ultimi 30 giorni)"
+    },
+    "admin_git_commit_contributor": {
+        "en": "Commits per Contributor",
+        "fr": "Commits par contributeur",
+        "es": "Commits por contribuidor",
+        "de": "Commits pro Beitragender",
+        "it": "Commit per contributore"
+    },
+    "admin_git_commit": {
+        "en": "commits",
+        "fr": "commits",
+        "es": "commits",
+        "de": "Commits",
+        "it": "commit"
+    },
+    "admin_git_last_commit": {
+        "en": "Last 10 Commits",
+        "fr": "10 derniers commits",
+        "es": "Últimos 10 commits",
+        "de": "Letzte 10 Commits",
+        "it": "Ultimi 10 commit"
+    },
+    "admin_git_branches": {
+        "en": "Branches",
+        "fr": "Branches",
+        "es": "Ramas",
+        "de": "Branches",
+        "it": "Rami"
+    },
+    "success_update_msg": {
+        "en": "Updated successfully",
+        "fr": "Mis à jour avec succès",
+        "es": "Actualizado con éxito",
+        "de": "Erfolgreich aktualisiert",
+        "it": "Aggiornato con successo"
+    },
+    "delete_btn": {
+        "en": "Delete",
+        "fr": "Supprimer",
+        "es": "Eliminar",
+        "de": "Löschen",
+        "it": "Elimina"
+    },
+    "copy_btn": {
+        "en": "Copy",
+        "fr": "Copier",
+        "es": "Copiar",
+        "de": "Kopieren",
+        "it": "Copia"
+    },
+    "search_summary": {
+        "en": "Search options",
+        "fr": "Options de recherche",
+        "es": "Opciones de búsqueda",
+        "de": "Suchoptionen",
+        "it": "Opzioni di ricerca"
+    },
+    "performance_route": {
+        "en": "Route",
+        "fr": "Route",
+        "es": "Ruta",
+        "de": "Route",
+        "it": "Percorso"
+    },
+    "performance_avg_duration": {
+        "en": "Avg duration (ms)",
+        "fr": "Temps moyen (ms)",
+        "es": "Duración media (ms)",
+        "de": "Durchschnittliche Dauer (ms)",
+        "it": "Durata media (ms)"
+    },
+    "performance_max_duration": {
+        "en": "Max duration (ms)",
+        "fr": "Temps maximum (ms)",
+        "es": "Duración máxima (ms)",
+        "de": "Maximale Dauer (ms)",
+        "it": "Durata massima (ms)"
+    },
+    "performance_avg_memory": {
+        "en": "Avg memory (MB)",
+        "fr": "Mémoire moyenne (MB)",
+        "es": "Memoria media (MB)",
+        "de": "Durchschnittlicher Speicher (MB)",
+        "it": "Memoria media (MB)"
+    },
+    "performance_avg_db": {
+        "en": "Avg DB Time (ms)",
+        "fr": "Temps moyen BDD (ms)",
+        "es": "Tiempo medio BD (ms)",
+        "de": "Durchschnittliche DB-Zeit (ms)",
+        "it": "Tempo medio DB (ms)"
+    },
+    "performance_hit": {
+        "en": "Hit",
+        "fr": "Visite",
+        "es": "Visita",
+        "de": "Aufruf",
+        "it": "Visita"
+    },
+    "tag_list_title": {
+        "en": "Tag List",
+        "fr": "Liste des tags",
+        "es": "Lista de etiquetas",
+        "de": "Tag-Liste",
+        "it": "Elenco tag"
+    },
+    "performance_summary": {
+        "en": "Summary of performance",
+        "fr": "Résumé de pérformance",
+        "es": "Resumen del rendimiento",
+        "de": "Leistungsübersicht",
+        "it": "Riepilogo delle prestazioni"
+    },
+    "word_match_challenge": {
+        "en": "Word Match Challenge",
+        "fr": "Défi de correspondance de mots",
+        "es": "Desafío de coincidencia de palabras",
+        "de": "Wort-Match-Herausforderung",
+        "it": "Sfida di corrispondenza parole"
+    },
+    "score": {
+        "en": "Score",
+        "fr": "Score",
+        "es": "Puntuación",
+        "de": "Punktzahl",
+        "it": "Punteggio"
+    },
+    "matches": {
+        "en": "Matches",
+        "fr": "Correspondances",
+        "es": "Coincidencias",
+        "de": "Übereinstimmungen",
+        "it": "Corrispondenze"
+    },
+    "streak": {
+        "en": "Streak",
+        "fr": "Série",
+        "es": "Racha",
+        "de": "Strähne",
+        "it": "Serie"
+    },
+    "flashcards_of_the_day": {
+        "en": "Flashcards of the Day",
+        "fr": "Flashcards du jour",
+        "es": "Tarjetas del día",
+        "de": "Lernkarten des Tages",
+        "it": "Flashcard del giorno"
+    },
+    "all_themes": {
+        "en": "All Themes",
+        "fr": "Tous les thèmes",
+        "es": "Todos los temas",
+        "de": "Alle Themen",
+        "it": "Tutti i temi"
+    },
+    "shuffle": {
+        "en": "Shuffle",
+        "fr": "Mélanger",
+        "es": "Barajar",
+        "de": "Mischen",
+        "it": "Mescolare"
+    },
+    "click_to_start": {
+        "en": "Click to start",
+        "fr": "Cliquez pour commencer",
+        "es": "Haz clic para empezar",
+        "de": "Klicken zum Starten",
+        "it": "Clicca per iniziare"
+    },
+    "click_flip_hint": {
+        "en": "Click or press Space to flip",
+        "fr": "Cliquez ou appuyez sur Espace pour retourner",
+        "es": "Haz clic o presiona Espacio para voltear",
+        "de": "Klicken oder Leertaste drücken zum Umdrehen",
+        "it": "Clicca o premi Spazio per girare"
+    },
+    "previous": {
+        "en": "Previous",
+        "fr": "Précédent",
+        "es": "Anterior",
+        "de": "Zurück",
+        "it": "Precedente"
+    },
+    "next": {
+        "en": "Next",
+        "fr": "Suivant",
+        "es": "Siguiente",
+        "de": "Weiter",
+        "it": "Successivo"
+    },
+    "space_to_flip": {
+        "en": "Space to flip",
+        "fr": "Espace pour retourner",
+        "es": "Espacio para voltear",
+        "de": "Leertaste zum Umdrehen",
+        "it": "Spazio per girare"
+    },
+    "xp": {
+        "en": "XP",
+        "fr": "XP",
+        "es": "XP",
+        "de": "XP",
+        "it": "XP"
+    },
+    "words": {
+        "en": "Words",
+        "fr": "Mots",
+        "es": "Palabras",
+        "de": "Wörter",
+        "it": "Parole"
+    },
+    "theme": {
+        "en": "Theme",
+        "fr": "Thème",
+        "es": "Tema",
+        "de": "Thema",
+        "it": "Tema"
+    },
+    "clear": {
+        "en": "Clear",
+        "fr": "Effacer",
+        "es": "Borrar",
+        "de": "Löschen",
+        "it": "Cancella"
+    },
+    "submit_word": {
+        "en": "Submit Word",
+        "fr": "Soumettre le mot",
+        "es": "Enviar palabra",
+        "de": "Wort absenden",
+        "it": "Invia parola"
+    },
+    "new_level": {
+        "en": "New Level",
+        "fr": "Nouveau niveau",
+        "es": "Nuevo nivel",
+        "de": "Neues Level",
+        "it": "Nuovo livello"
+    },
+    "found_words": {
+        "en": "Found Words",
+        "fr": "Mots trouvés",
+        "es": "Palabras encontradas",
+        "de": "Gefundene Wörter",
+        "it": "Parole trovate"
+    },
+    "flow_view_title": {
+        "en": "Flow View",
+        "fr": "Vue Flux",
+        "es": "Vista de Flujo",
+        "de": "Flow-Ansicht",
+        "it": "Vista Flusso"
+    },
+    "zoom_in": {
+        "en": "Zoom In",
+        "fr": "Zoom avant",
+        "es": "Acercar",
+        "de": "Vergrößern",
+        "it": "Zoom avanti"
+    },
+    "zoom_reset": {
+        "en": "Reset Zoom",
+        "fr": "Réinitialiser le zoom",
+        "es": "Restablecer zoom",
+        "de": "Zoom zurücksetzen",
+        "it": "Reimposta zoom"
+    },
+    "zoom_out": {
+        "en": "Zoom Out",
+        "fr": "Zoom arrière",
+        "es": "Alejar",
+        "de": "Verkleinern",
+        "it": "Zoom indietro"
+    },
+    "draw_mode_title": {
+        "en": "Draw Page (Figma-like)",
+        "fr": "Dessiner la page (type Figma)",
+        "es": "Dibujar página (tipo Figma)",
+        "de": "Seite zeichnen (Figma-ähnlich)",
+        "it": "Disegna pagina (stile Figma)"
+    },
+    "btn_draw": {
+        "en": "Draw",
+        "fr": "Dessiner",
+        "es": "Dibujar",
+        "de": "Zeichnen",
+        "it": "Disegna"
+    },
+    "btn_undo": {
+        "en": "Undo",
+        "fr": "Annuler",
+        "es": "Deshacer",
+        "de": "Rückgängig",
+        "it": "Annulla"
+    },
+    "btn_redo": {
+        "en": "Redo",
+        "fr": "Rétablir",
+        "es": "Rehacer",
+        "de": "Wiederholen",
+        "it": "Ripristina"
+    },
+    "btn_export": {
+        "en": "Export",
+        "fr": "Exporter",
+        "es": "Exportar",
+        "de": "Exportieren",
+        "it": "Esporta"
+    },
+    "btn_save": {
+        "en": "Save",
+        "fr": "Enregistrer",
+        "es": "Guardar",
+        "de": "Speichern",
+        "it": "Salva"
+    },
+    "btn_settings": {
+        "en": "Settings",
+        "fr": "Paramètres",
+        "es": "Configuración",
+        "de": "Einstellungen",
+        "it": "Impostazioni"
+    },
+    "btn_delete_page": {
+        "en": "Delete Page",
+        "fr": "Supprimer la page",
+        "es": "Eliminar página",
+        "de": "Seite löschen",
+        "it": "Elimina pagina"
+    },
+    "page_empty": {
+        "en": "Empty Page",
+        "fr": "Page vide",
+        "es": "Página vacía",
+        "de": "Leere Seite",
+        "it": "Pagina vuota"
+    },
+    "modal_page_settings_title": {
+        "en": "Page Settings",
+        "fr": "Paramètres de la page",
+        "es": "Configuración de página",
+        "de": "Seiteneinstellungen",
+        "it": "Impostazioni pagina"
+    },
+    "label_page_name": {
+        "en": "Page Name",
+        "fr": "Nom de la page",
+        "es": "Nombre de la página",
+        "de": "Seitenname",
+        "it": "Nome pagina"
+    },
+    "label_page_slug": {
+        "en": "Slug (URL)",
+        "fr": "Slug (URL)",
+        "es": "Slug (URL)",
+        "de": "Slug (URL)",
+        "it": "Slug (URL)"
+    },
+    "placeholder_auto_generated": {
+        "en": "Auto-generated if empty",
+        "fr": "Généré automatiquement si vide",
+        "es": "Generado automáticamente si está vacío",
+        "de": "Automatisch generiert, wenn leer",
+        "it": "Generato automaticamente se vuoto"
+    },
+    "section_seo_settings": {
+        "en": "SEO Settings",
+        "fr": "Paramètres SEO",
+        "es": "Configuración SEO",
+        "de": "SEO-Einstellungen",
+        "it": "Impostazioni SEO"
+    },
+    "label_seo_title": {
+        "en": "SEO Title",
+        "fr": "Titre SEO",
+        "es": "Título SEO",
+        "de": "SEO-Titel",
+        "it": "Titolo SEO"
+    },
+    "label_seo_description": {
+        "en": "SEO Description",
+        "fr": "Description SEO",
+        "es": "Descripción SEO",
+        "de": "SEO-Beschreibung",
+        "it": "Descrizione SEO"
+    },
+    "btn_close": {
+        "en": "Close",
+        "fr": "Fermer",
+        "es": "Cerrar",
+        "de": "Schließen",
+        "it": "Chiudi"
+    },
+    "btn_save_changes": {
+        "en": "Save Changes",
+        "fr": "Enregistrer les modifications",
+        "es": "Guardar cambios",
+        "de": "Änderungen speichern",
+        "it": "Salva modifiche"
+    },
+    "msg_loading_editor": {
+        "en": "Loading editor...",
+        "fr": "Chargement de l'éditeur...",
+        "es": "Cargando editor...",
+        "de": "Editor lädt...",
+        "it": "Caricamento editor..."
+    },
+    "device_desktop": {
+        "en": "Desktop",
+        "fr": "Bureau",
+        "es": "Escritorio",
+        "de": "Desktop",
+        "it": "Desktop"
+    },
+    "device_tablet": {
+        "en": "Tablet",
+        "fr": "Tablette",
+        "es": "Tableta",
+        "de": "Tablet",
+        "it": "Tablet"
+    },
+    "device_mobile": {
+        "en": "Mobile",
+        "fr": "Mobile",
+        "es": "Móvil",
+        "de": "Mobil",
+        "it": "Mobile"
+    },
+    "msg_select_element": {
+        "en": "Select an element on the canvas to edit its properties.",
+        "fr": "Sélectionnez un élément sur le canevas pour modifier ses propriétés.",
+        "es": "Selecciona un elemento en el lienzo para editar sus propiedades.",
+        "de": "Wählen Sie ein Element auf der Leinwand aus, um seine Eigenschaften zu bearbeiten.",
+        "it": "Seleziona un elemento sulla canvas per modificarne le proprietà."
+    },
+    "block_settings_title": {
+        "en": "Block Settings",
+        "fr": "Paramètres du bloc",
+        "es": "Configuración del bloque",
+        "de": "Block-Einstellungen",
+        "it": "Impostazioni blocco"
+    },
+    "label_custom_code": {
+        "en": "Custom Code",
+        "fr": "Code personnalisé",
+        "es": "Código personalizado",
+        "de": "Benutzerdefinierter Code",
+        "it": "Codice personalizzato"
+    },
+    "label_data_binding": {
+        "en": "Data Binding",
+        "fr": "Liaison de données",
+        "es": "Enlace de datos",
+        "de": "Datenbindung",
+        "it": "Data Binding"
+    },
+    "label_connect_database": {
+        "en": "Connect to Database",
+        "fr": "Connecter à la base de données",
+        "es": "Conectar a la base de datos",
+        "de": "Mit Datenbank verbinden",
+        "it": "Connetti al database"
+    },
+    "option_none_static": {
+        "en": "(None - Static Content)",
+        "fr": "(Aucun - Contenu statique)",
+        "es": "(Ninguno - Contenido estático)",
+        "de": "(Keine - Statischer Inhalt)",
+        "it": "(Nessuno - Contenuto statico)"
+    },
+    "label_bind_property": {
+        "en": "Bind Property to Field",
+        "fr": "Lier la propriété au champ",
+        "es": "Vincular propiedad al campo",
+        "de": "Eigenschaft an Feld binden",
+        "it": "Collega proprietà al campo"
+    },
+    "option_select_field": {
+        "en": "(Select Field)",
+        "fr": "(Sélectionner un champ)",
+        "es": "(Seleccionar campo)",
+        "de": "(Feld auswählen)",
+        "it": "(Seleziona campo)"
+    },
+    "optgroup_system_fields": {
+        "en": "System Fields",
+        "fr": "Champs système",
+        "es": "Campos del sistema",
+        "de": "Systemfelder",
+        "it": "Campi di sistema"
+    },
+    "field_created_date": {
+        "en": "Created Date",
+        "fr": "Date de création",
+        "es": "Fecha de creación",
+        "de": "Erstellungsdatum",
+        "it": "Data di creazione"
+    },
+    "help_binds_property": {
+        "en": "Binds :property to the selected field.",
+        "fr": "Lie :property au champ sélectionné.",
+        "es": "Vincula :property al campo seleccionado.",
+        "de": "Bindet :property an das ausgewählte Feld.",
+        "it": "Collega :property al campo selezionato."
+    },
+    "optgroup_model_fields": {
+        "en": "Model Fields",
+        "fr": "Champs du modèle",
+        "es": "Campos del modelo",
+        "de": "Modellfelder",
+        "it": "Campi del modello"
+    },
+    "label_layout_spacing": {
+        "en": "Layout & Spacing",
+        "fr": "Mise en page & Espacement",
+        "es": "Diseño y Espaciado",
+        "de": "Layout & Abstand",
+        "it": "Layout e Spaziatura"
+    },
+    "label_padding": {
+        "en": "Padding",
+        "fr": "Rembourrage",
+        "es": "Relleno",
+        "de": "Innenabstand",
+        "it": "Padding"
+    },
+    "label_max_width": {
+        "en": "Max Width",
+        "fr": "Largeur max",
+        "es": "Ancho máx",
+        "de": "Max. Breite",
+        "it": "Larghezza max"
+    },
+    "label_block_align": {
+        "en": "Block",
+        "fr": "Bloc",
+        "es": "Bloque",
+        "de": "Block",
+        "it": "Blocco"
+    },
+    "label_text_align": {
+        "en": "Text",
+        "fr": "Texte",
+        "es": "Texto",
+        "de": "Text",
+        "it": "Testo"
+    },
+    "label_bg_color": {
+        "en": "Background Color",
+        "fr": "Couleur de fond",
+        "es": "Color de fondo",
+        "de": "Hintergrundfarbe",
+        "it": "Colore di sfondo"
+    },
+    "label_text_color": {
+        "en": "Text Color",
+        "fr": "Couleur du texte",
+        "es": "Color del texto",
+        "de": "Textfarbe",
+        "it": "Colore del testo"
+    },
+    "label_title": {
+        "en": "Title",
+        "fr": "Titre",
+        "es": "Título",
+        "de": "Titel",
+        "it": "Titolo"
+    },
+    "label_subtitle": {
+        "en": "Subtitle",
+        "fr": "Sous-titre",
+        "es": "Subtítulo",
+        "de": "Untertitel",
+        "it": "Sottotitolo"
+    },
+    "placeholder_subtitle": {
+        "en": "This is a great place to introduce your brand.",
+        "fr": "C'est un excellent endroit pour présenter votre marque.",
+        "es": "Este es un gran lugar para presentar tu marca.",
+        "de": "Dies ist ein großartiger Ort, um Ihre Marke vorzustellen.",
+        "it": "Questo è un ottimo posto per presentare il tuo marchio."
+    },
+    "label_bg_type": {
+        "en": "Background Type",
+        "fr": "Type de fond",
+        "es": "Tipo de fondo",
+        "de": "Hintergrundtyp",
+        "it": "Tipo di sfondo"
+    },
+    "option_image": {
+        "en": "Image",
+        "fr": "Image",
+        "es": "Imagen",
+        "de": "Bild",
+        "it": "Immagine"
+    },
+    "option_gradient": {
+        "en": "Gradient (Premium)",
+        "fr": "Dégradé (Premium)",
+        "es": "Degradado (Premium)",
+        "de": "Verlauf (Premium)",
+        "it": "Sfumatura (Premium)"
+    },
+    "option_solid_color": {
+        "en": "Solid Color",
+        "fr": "Couleur unie",
+        "es": "Color sólido",
+        "de": "Einfarbig",
+        "it": "Colore solido"
+    },
+    "label_bg_image_url": {
+        "en": "Background Image URL",
+        "fr": "URL de l'image de fond",
+        "es": "URL de la imagen de fondo",
+        "de": "Hintergrundbild-URL",
+        "it": "URL immagine di sfondo"
+    },
+    "label_overlay_opacity": {
+        "en": "Overlay Opacity",
+        "fr": "Opacité de la superposition",
+        "es": "Opacidad de superposición",
+        "de": "Überlagerungs-Deckkraft",
+        "it": "Opacità sovrapposizione"
+    },
+    "label_buttons": {
+        "en": "Buttons",
+        "fr": "Boutons",
+        "es": "Botones",
+        "de": "Schaltflächen",
+        "it": "Pulsanti"
+    },
+    "placeholder_text": {
+        "en": "Text",
+        "fr": "Texte",
+        "es": "Texto",
+        "de": "Text",
+        "it": "Testo"
+    },
+    "placeholder_url": {
+        "en": "URL",
+        "fr": "URL",
+        "es": "URL",
+        "de": "URL",
+        "it": "URL"
+    },
+    "btn_add_button": {
+        "en": "Add Button",
+        "fr": "Ajouter un bouton",
+        "es": "Añadir botón",
+        "de": "Schaltfläche hinzufügen",
+        "it": "Aggiungi pulsante"
+    },
+    "label_text_content": {
+        "en": "Text Content",
+        "fr": "Contenu texte",
+        "es": "Contenido de texto",
+        "de": "Textinhalt",
+        "it": "Contenuto testuale"
+    },
+    "label_tag": {
+        "en": "Tag",
+        "fr": "Balise",
+        "es": "Etiqueta",
+        "de": "Tag",
+        "it": "Tag"
+    },
+    "option_paragraph": {
+        "en": "Paragraph",
+        "fr": "Paragraphe",
+        "es": "Párrafo",
+        "de": "Absatz",
+        "it": "Paragrafo"
+    },
+    "label_link_url": {
+        "en": "Link URL",
+        "fr": "URL du lien",
+        "es": "URL del enlace",
+        "de": "Link-URL",
+        "it": "URL del link"
+    },
+    "label_style": {
+        "en": "Style",
+        "fr": "Style",
+        "es": "Estilo",
+        "de": "Stil",
+        "it": "Stile"
+    },
+    "style_primary": {
+        "en": "Primary",
+        "fr": "Primaire",
+        "es": "Primario",
+        "de": "Primär",
+        "it": "Primario"
+    },
+    "style_secondary": {
+        "en": "Secondary",
+        "fr": "Secondaire",
+        "es": "Secundario",
+        "de": "Sekundär",
+        "it": "Secondario"
+    },
+    "style_outline_primary": {
+        "en": "Outline Primary",
+        "fr": "Contour primaire",
+        "es": "Contorno primario",
+        "de": "Umriss Primär",
+        "it": "Contorno primario"
+    },
+    "style_light": {
+        "en": "Light",
+        "fr": "Clair",
+        "es": "Claro",
+        "de": "Hell",
+        "it": "Chiaro"
+    },
+    "style_dark": {
+        "en": "Dark",
+        "fr": "Sombre",
+        "es": "Oscuro",
+        "de": "Dunkel",
+        "it": "Scuro"
+    },
+    "style_link": {
+        "en": "Link",
+        "fr": "Lien",
+        "es": "Enlace",
+        "de": "Link",
+        "it": "Link"
+    },
+    "label_image_url": {
+        "en": "Image URL",
+        "fr": "URL de l'image",
+        "es": "URL de la imagen",
+        "de": "Bild-URL",
+        "it": "URL immagine"
+    },
+    "label_alt_text": {
+        "en": "Alt Text",
+        "fr": "Texte alternatif",
+        "es": "Texto alternativo",
+        "de": "Alt-Text",
+        "it": "Testo alternativo"
+    },
+    "label_width": {
+        "en": "Width",
+        "fr": "Largeur",
+        "es": "Ancho",
+        "de": "Breite",
+        "it": "Larghezza"
+    },
+    "width_fixed_container": {
+        "en": "Fixed Container",
+        "fr": "Conteneur fixe",
+        "es": "Contenedor fijo",
+        "de": "Fester Container",
+        "it": "Contenitore fisso"
+    },
+    "width_full_width": {
+        "en": "Full Width",
+        "fr": "Pleine largeur",
+        "es": "Ancho completo",
+        "de": "Volle Breite",
+        "it": "Larghezza intera"
+    },
+    "label_shadow": {
+        "en": "Shadow",
+        "fr": "Ombre",
+        "es": "Sombra",
+        "de": "Schatten",
+        "it": "Ombra"
+    },
+    "shadow_none": {
+        "en": "None",
+        "fr": "Aucune",
+        "es": "Ninguna",
+        "de": "Kein",
+        "it": "Nessuna"
+    },
+    "shadow_small": {
+        "en": "Small",
+        "fr": "Petite",
+        "es": "Pequeña",
+        "de": "Klein",
+        "it": "Piccola"
+    },
+    "shadow_regular": {
+        "en": "Regular",
+        "fr": "Régulière",
+        "es": "Regular",
+        "de": "Regulär",
+        "it": "Regolare"
+    },
+    "shadow_large": {
+        "en": "Large",
+        "fr": "Grande",
+        "es": "Grande",
+        "de": "Groß",
+        "it": "Grande"
+    },
+    "label_border_radius": {
+        "en": "Border Radius",
+        "fr": "Rayon de bordure",
+        "es": "Radio del borde",
+        "de": "Eckenradius",
+        "it": "Raggio bordo"
+    },
+    "label_gap": {
+        "en": "Gap",
+        "fr": "Écart",
+        "es": "Espacio",
+        "de": "Lücke",
+        "it": "Spazio"
+    },
+    "label_limit": {
+        "en": "Limit",
+        "fr": "Limite",
+        "es": "Límite",
+        "de": "Limit",
+        "it": "Limite"
+    },
+    "label_columns": {
+        "en": "Columns",
+        "fr": "Colonnes",
+        "es": "Columnas",
+        "de": "Spalten",
+        "it": "Colonne"
+    },
+    "btn_update": {
+        "en": "Update",
+        "fr": "Mettre à jour",
+        "es": "Actualizar",
+        "de": "Aktualisieren",
+        "it": "Aggiornare"
+    },
+    "landing_hero_title": {
+        "en": "Build Anything.<br><span class=\"text-primary\">No Code Required.</span>",
+        "fr": "Construisez Tout.<br><span class=\"text-primary\">Sans Connaissances en Code.</span>",
+        "es": "Construye Cualquier Cosa.<br><span class=\"text-primary\">Sin Código.</span>",
+        "de": "Bauen Sie Alles.<br><span class=\"text-primary\">Kein Code Erforderlich.</span>",
+        "it": "Costruisci Tutto.<br><span class=\"text-primary\">Nessun Codice Richiesto.</span>"
+    },
+    "landing_hero_subtitle": {
+        "en": "Create websites, online stores, and full businesses with our all-in-one platform.",
+        "fr": "Créez des sites web, des boutiques en ligne et des entreprises complètes avec notre plateforme tout-en-un.",
+        "es": "Crea sitios web, tiendas en línea y negocios completos con nuestra plataforma todo en uno.",
+        "de": "Erstellen Sie Websites, Online-Shops und komplette Unternehmen mit unserer All-in-One-Plattform.",
+        "it": "Crea siti web, negozi online e aziende complete con la nostra piattaforma tutto in uno."
+    },
+    "tmpl_website_title": {
+        "en": "Website",
+        "fr": "Site Web",
+        "es": "Sitio Web",
+        "de": "Webseite",
+        "it": "Sito Web"
+    },
+    "tmpl_website_desc": {
+        "en": "Landing pages, portfolios, business sites",
+        "fr": "Pages de destination, portfolios, sites professionnels",
+        "es": "Páginas de aterrizaje, portafolios, sitios de negocios",
+        "de": "Landingpages, Portfolios, Unternehmensseiten",
+        "it": "Landing page, portfolio, siti aziendali"
+    },
+    "btn_start_building": {
+        "en": "Start Building →",
+        "fr": "Commencer à construire →",
+        "es": "Empezar a construir →",
+        "de": "Bauen beginnen →",
+        "it": "Inizia a costruire →"
+    },
+    "tmpl_ecommerce_title": {
+        "en": "E-commerce Store",
+        "fr": "Boutique E-commerce",
+        "es": "Tienda E-commerce",
+        "de": "E-Commerce Shop",
+        "it": "Negozio E-commerce"
+    },
+    "tmpl_ecommerce_desc": {
+        "en": "Sell products with Stripe payments",
+        "fr": "Vendez des produits avec les paiements Stripe",
+        "es": "Vende productos con pagos de Stripe",
+        "de": "Verkaufen Sie Produkte mit Stripe-Zahlungen",
+        "it": "Vendi prodotti con pagamenti Stripe"
+    },
+    "tmpl_dropshipping_title": {
+        "en": "Dropshipping Store",
+        "fr": "Boutique Dropshipping",
+        "es": "Tienda Dropshipping",
+        "de": "Dropshipping Shop",
+        "it": "Negozio Dropshipping"
+    },
+    "tmpl_dropshipping_desc": {
+        "en": "Auto-fulfill with AliExpress",
+        "fr": "Remplissage automatique avec AliExpress",
+        "es": "Auto-cumplimiento con AliExpress",
+        "de": "Auto-Fulfillment mit AliExpress",
+        "it": "Auto-riempimento con AliExpress"
+    },
+    "tmpl_blog_title": {
+        "en": "Blog",
+        "fr": "Blog",
+        "es": "Blog",
+        "de": "Blog",
+        "it": "Blog"
+    },
+    "tmpl_blog_desc": {
+        "en": "Share your thoughts and stories",
+        "fr": "Partagez vos pensées et histoires",
+        "es": "Comparte tus pensamientos e historias",
+        "de": "Teilen Sie Ihre Gedanken und Geschichten",
+        "it": "Condividi i tuoi pensieri e storie"
+    },
+    "tmpl_custom_title": {
+        "en": "Build One",
+        "fr": "Construire",
+        "es": "Construir Uno",
+        "de": "Einen Bauen",
+        "it": "Costruiscine Uno"
+    },
+    "tmpl_custom_desc": {
+        "en": "Full custom with guided wizard",
+        "fr": "Entièrement personnalisé avec assistant guidé",
+        "es": "Totalmente personalizado con asistente guiado",
+        "de": "Vollständig benutzerdefiniert mit geführtem Assistenten",
+        "it": "Completamente personalizzato con procedura guidata"
+    },
+    "btn_start_wizard": {
+        "en": "Start Wizard →",
+        "fr": "Lancer l'assistant →",
+        "es": "Iniciar asistente →",
+        "de": "Assistent starten →",
+        "it": "Avvia procedura guidata →"
+    },
+    "tmpl_blank_title": {
+        "en": "Blank Canvas",
+        "fr": "Toile Vierge",
+        "es": "Lienzo en Blanco",
+        "de": "Leere Leinwand",
+        "it": "Tela Bianca"
+    },
+    "tmpl_blank_desc": {
+        "en": "Start from scratch",
+        "fr": "Partir de zéro",
+        "es": "Empezar desde cero",
+        "de": "Von Grund auf neu starten",
+        "it": "Inizia da zero"
+    },
+    "btn_create_empty": {
+        "en": "Create Empty →",
+        "fr": "Créer vide →",
+        "es": "Crear vacío →",
+        "de": "Leer erstellen →",
+        "it": "Crea vuoto →"
+    },
+    "landing_already_have_projects": {
+        "en": "Already have projects?",
+        "fr": "Vous avez déjà des projets ?",
+        "es": "¿Ya tienes proyectos?",
+        "de": "Haben Sie bereits Projekte?",
+        "it": "Hai già progetti?"
+    },
+    "btn_go_dashboard": {
+        "en": "Go to Dashboard →",
+        "fr": "Aller au tableau de bord →",
+        "es": "Ir al panel →",
+        "de": "Zum Dashboard gehen →",
+        "it": "Vai alla dashboard →"
+    },
+    "onboarding_title": {
+        "en": "Start Building",
+        "fr": "Start Building",
+        "es": "Start Building",
+        "de": "Start Building",
+        "it": "Start Building"
+    },
+    "onboarding_subtitle": {
+        "en": "Choose a starting point for your new project",
+        "fr": "Choose a starting point for your new project",
+        "es": "Choose a starting point for your new project",
+        "de": "Choose a starting point for your new project",
+        "it": "Choose a starting point for your new project"
+    },
+    "nav_all": {
+        "en": "All",
+        "fr": "All",
+        "es": "All",
+        "de": "All",
+        "it": "All"
+    },
+    "nav_website": {
+        "en": "Website",
+        "fr": "Website",
+        "es": "Website",
+        "de": "Website",
+        "it": "Website"
+    },
+    "nav_ecommerce": {
+        "en": "E-commerce",
+        "fr": "E-commerce",
+        "es": "E-commerce",
+        "de": "E-commerce",
+        "it": "E-commerce"
+    },
+    "nav_blog": {
+        "en": "Blog",
+        "fr": "Blog",
+        "es": "Blog",
+        "de": "Blog",
+        "it": "Blog"
+    },
+    "nav_build_one": {
+        "en": "Build One",
+        "fr": "Build One",
+        "es": "Build One",
+        "de": "Build One",
+        "it": "Build One"
+    },
+    "card_scratch_title": {
+        "en": "Build from Scratch",
+        "fr": "Build from Scratch",
+        "es": "Build from Scratch",
+        "de": "Build from Scratch",
+        "it": "Build from Scratch"
+    },
+    "card_scratch_desc": {
+        "en": "Complete control over layout, style, and features with our guided wizard.",
+        "fr": "Complete control over layout, style, and features with our guided wizard.",
+        "es": "Complete control over layout, style, and features with our guided wizard.",
+        "de": "Complete control over layout, style, and features with our guided wizard.",
+        "it": "Complete control over layout, style, and features with our guided wizard."
+    },
+    "btn_start_blank": {
+        "en": "Start with Blank Canvas",
+        "fr": "Start with Blank Canvas",
+        "es": "Start with Blank Canvas",
+        "de": "Start with Blank Canvas",
+        "it": "Start with Blank Canvas"
+    },
+    "btn_use_template": {
+        "en": "Use Template",
+        "fr": "Use Template",
+        "es": "Use Template",
+        "de": "Use Template",
+        "it": "Use Template"
+    },
+    "card_custom_title": {
+        "en": "Custom Creation",
+        "fr": "Custom Creation",
+        "es": "Custom Creation",
+        "de": "Custom Creation",
+        "it": "Custom Creation"
+    },
+    "card_custom_desc": {
+        "en": "Use our advanced wizard to build exactly what you need.",
+        "fr": "Use our advanced wizard to build exactly what you need.",
+        "es": "Use our advanced wizard to build exactly what you need.",
+        "de": "Use our advanced wizard to build exactly what you need.",
+        "it": "Use our advanced wizard to build exactly what you need."
+    },
+    "btn_open_wizard": {
+        "en": "Open Wizard",
+        "fr": "Open Wizard",
+        "es": "Open Wizard",
+        "de": "Open Wizard",
+        "it": "Open Wizard"
+    },
+    "link_back_landing": {
+        "en": "← Back to Landing Page",
+        "fr": "← Back to Landing Page",
+        "es": "← Back to Landing Page",
+        "de": "← Back to Landing Page",
+        "it": "← Back to Landing Page"
+    },
+    "builder_dashboard": {
+        "en": "Dashboard",
+        "fr": "Dashboard",
+        "es": "Dashboard",
+        "de": "Dashboard",
+        "it": "Dashboard"
+    },
+    "builder_history": {
+        "en": "History",
+        "fr": "History",
+        "es": "History",
+        "de": "History",
+        "it": "History"
+    },
+    "builder_save": {
+        "en": "Save",
+        "fr": "Save",
+        "es": "Save",
+        "de": "Save",
+        "it": "Save"
+    },
+    "builder_export": {
+        "en": "Export",
+        "fr": "Export",
+        "es": "Export",
+        "de": "Export",
+        "it": "Export"
+    },
+    "builder_tab_components": {
+        "en": "Components",
+        "fr": "Components",
+        "es": "Components",
+        "de": "Components",
+        "it": "Components"
+    },
+    "builder_tab_pages": {
+        "en": "Pages",
+        "fr": "Pages",
+        "es": "Pages",
+        "de": "Pages",
+        "it": "Pages"
+    },
+    "builder_group_data": {
+        "en": "Data Models",
+        "fr": "Data Models",
+        "es": "Data Models",
+        "de": "Data Models",
+        "it": "Data Models"
+    },
+    "builder_group_layout": {
+        "en": "Layout",
+        "fr": "Layout",
+        "es": "Layout",
+        "de": "Layout",
+        "it": "Layout"
+    },
+    "builder_cmp_container": {
+        "en": "Container",
+        "fr": "Container",
+        "es": "Container",
+        "de": "Container",
+        "it": "Container"
+    },
+    "builder_cmp_2col": {
+        "en": "2 Columns",
+        "fr": "2 Columns",
+        "es": "2 Columns",
+        "de": "2 Columns",
+        "it": "2 Columns"
+    },
+    "builder_cmp_3col": {
+        "en": "3 Columns",
+        "fr": "3 Columns",
+        "es": "3 Columns",
+        "de": "3 Columns",
+        "it": "3 Columns"
+    },
+    "builder_cmp_divider": {
+        "en": "Divider",
+        "fr": "Divider",
+        "es": "Divider",
+        "de": "Divider",
+        "it": "Divider"
+    },
+    "builder_group_content": {
+        "en": "Content",
+        "fr": "Content",
+        "es": "Content",
+        "de": "Content",
+        "it": "Content"
+    },
+    "builder_cmp_text": {
+        "en": "Text Block",
+        "fr": "Text Block",
+        "es": "Text Block",
+        "de": "Text Block",
+        "it": "Text Block"
+    },
+    "builder_cmp_image": {
+        "en": "Image",
+        "fr": "Image",
+        "es": "Image",
+        "de": "Image",
+        "it": "Image"
+    },
+    "builder_cmp_button": {
+        "en": "Button",
+        "fr": "Button",
+        "es": "Button",
+        "de": "Button",
+        "it": "Button"
+    },
+    "builder_cmp_video": {
+        "en": "Video",
+        "fr": "Video",
+        "es": "Video",
+        "de": "Video",
+        "it": "Video"
+    },
+    "builder_group_marketing": {
+        "en": "Marketing",
+        "fr": "Marketing",
+        "es": "Marketing",
+        "de": "Marketing",
+        "it": "Marketing"
+    },
+    "builder_cmp_hero": {
+        "en": "Hero",
+        "fr": "Hero",
+        "es": "Hero",
+        "de": "Hero",
+        "it": "Hero"
+    },
+    "builder_cmp_features": {
+        "en": "Features",
+        "fr": "Features",
+        "es": "Features",
+        "de": "Features",
+        "it": "Features"
+    },
+    "builder_cmp_pricing": {
+        "en": "Pricing",
+        "fr": "Pricing",
+        "es": "Pricing",
+        "de": "Pricing",
+        "it": "Pricing"
+    },
+    "builder_cmp_testimonials": {
+        "en": "Testimonials",
+        "fr": "Testimonials",
+        "es": "Testimonials",
+        "de": "Testimonials",
+        "it": "Testimonials"
+    },
+    "builder_group_commerce": {
+        "en": "Commerce",
+        "fr": "Commerce",
+        "es": "Commerce",
+        "de": "Commerce",
+        "it": "Commerce"
+    },
+    "builder_cmp_cart": {
+        "en": "Cart",
+        "fr": "Cart",
+        "es": "Cart",
+        "de": "Cart",
+        "it": "Cart"
+    },
+    "builder_cmp_shop_grid": {
+        "en": "Product Grid",
+        "fr": "Product Grid",
+        "es": "Product Grid",
+        "de": "Product Grid",
+        "it": "Product Grid"
+    },
+    "builder_your_pages": {
+        "en": "Your Pages",
+        "fr": "Your Pages",
+        "es": "Your Pages",
+        "de": "Your Pages",
+        "it": "Your Pages"
+    },
+    "builder_add_page": {
+        "en": "Add New Page",
+        "fr": "Add New Page",
+        "es": "Add New Page",
+        "de": "Add New Page",
+        "it": "Add New Page"
+    },
+    "builder_styles_title": {
+        "en": "Styles",
+        "fr": "Styles",
+        "es": "Styles",
+        "de": "Styles",
+        "it": "Styles"
+    },
+    "builder_select_element": {
+        "en": "Select an element<br>to edit styles",
+        "fr": "Select an element<br>to edit styles",
+        "es": "Select an element<br>to edit styles",
+        "de": "Select an element<br>to edit styles",
+        "it": "Select an element<br>to edit styles"
+    },
+    "builder_style_padding": {
+        "en": "Padding (px)",
+        "fr": "Padding (px)",
+        "es": "Padding (px)",
+        "de": "Padding (px)",
+        "it": "Padding (px)"
+    },
+    "p_top": {
+        "en": "Top",
+        "fr": "Top",
+        "es": "Top",
+        "de": "Top",
+        "it": "Top"
+    },
+    "p_bot": {
+        "en": "Bot",
+        "fr": "Bot",
+        "es": "Bot",
+        "de": "Bot",
+        "it": "Bot"
+    },
+    "p_left": {
+        "en": "Left",
+        "fr": "Left",
+        "es": "Left",
+        "de": "Left",
+        "it": "Left"
+    },
+    "p_right": {
+        "en": "Right",
+        "fr": "Right",
+        "es": "Right",
+        "de": "Right",
+        "it": "Right"
+    },
+    "builder_style_margin": {
+        "en": "Margin (px)",
+        "fr": "Margin (px)",
+        "es": "Margin (px)",
+        "de": "Margin (px)",
+        "it": "Margin (px)"
+    },
+    "builder_style_typography": {
+        "en": "Typography",
+        "fr": "Typography",
+        "es": "Typography",
+        "de": "Typography",
+        "it": "Typography"
+    },
+    "builder_style_color": {
+        "en": "Color:",
+        "fr": "Color:",
+        "es": "Color:",
+        "de": "Color:",
+        "it": "Color:"
+    },
+    "builder_style_background": {
+        "en": "Background",
+        "fr": "Background",
+        "es": "Background",
+        "de": "Background",
+        "it": "Background"
+    },
+    "nav_my_websites": {
+        "en": "My Websites",
+        "fr": "My Websites",
+        "es": "My Websites",
+        "de": "My Websites",
+        "it": "My Websites"
+    },
+    "nav_write_article": {
+        "en": "Write article",
+        "fr": "Write article",
+        "es": "Write article",
+        "de": "Write article",
+        "it": "Write article"
+    },
+    "nav_export": {
+        "en": "Export",
+        "fr": "Export",
+        "es": "Export",
+        "de": "Export",
+        "it": "Export"
+    },
+    "nav_login": {
+        "en": "Log In",
+        "fr": "Log In",
+        "es": "Log In",
+        "de": "Log In",
+        "it": "Log In"
+    },
+    "nav_get_started": {
+        "en": "Get Started",
+        "fr": "Get Started",
+        "es": "Get Started",
+        "de": "Get Started",
+        "it": "Get Started"
+    },
+    "tmpl_name_business-starter": {
+        "en": "Business Starter",
+        "fr": "Business Starter",
+        "es": "Business Starter",
+        "de": "Business Starter",
+        "it": "Business Starter"
+    },
+    "tmpl_desc_business-starter": {
+        "en": "A professional site for your business.",
+        "fr": "A professional site for your business.",
+        "es": "A professional site for your business.",
+        "de": "A professional site for your business.",
+        "it": "A professional site for your business."
+    },
+    "tmpl_name_creative-portfolio": {
+        "en": "Creative Portfolio",
+        "fr": "Creative Portfolio",
+        "es": "Creative Portfolio",
+        "de": "Creative Portfolio",
+        "it": "Creative Portfolio"
+    },
+    "tmpl_desc_creative-portfolio": {
+        "en": "Showcase your work with style.",
+        "fr": "Showcase your work with style.",
+        "es": "Showcase your work with style.",
+        "de": "Showcase your work with style.",
+        "it": "Showcase your work with style."
+    },
+    "tmpl_name_minimal-blog": {
+        "en": "Minimal Blog",
+        "fr": "Minimal Blog",
+        "es": "Minimal Blog",
+        "de": "Minimal Blog",
+        "it": "Minimal Blog"
+    },
+    "tmpl_desc_minimal-blog": {
+        "en": "Focus on your writing.",
+        "fr": "Focus on your writing.",
+        "es": "Focus on your writing.",
+        "de": "Focus on your writing.",
+        "it": "Focus on your writing."
+    },
+    "tmpl_name_ecommerce-starter": {
+        "en": "E-commerce Starter",
+        "fr": "E-commerce Starter",
+        "es": "E-commerce Starter",
+        "de": "E-commerce Starter",
+        "it": "E-commerce Starter"
+    },
+    "tmpl_desc_ecommerce-starter": {
+        "en": "Start selling online today.",
+        "fr": "Start selling online today.",
+        "es": "Start selling online today.",
+        "de": "Start selling online today.",
+        "it": "Start selling online today."
+    },
+    "tmpl_name_saas-starter": {
+        "en": "SaaS Starter",
+        "fr": "SaaS Starter",
+        "es": "SaaS Starter",
+        "de": "SaaS Starter",
+        "it": "SaaS Starter"
+    },
+    "tmpl_desc_saas-starter": {
+        "en": "Perfect for software products.",
+        "fr": "Perfect for software products.",
+        "es": "Perfect for software products.",
+        "de": "Perfect for software products.",
+        "it": "Perfect for software products."
+    },
+    "tag_business": {
+        "en": "Business",
+        "fr": "Business",
+        "es": "Business",
+        "de": "Business",
+        "it": "Business"
+    },
+    "tag_corporate": {
+        "en": "Corporate",
+        "fr": "Corporate",
+        "es": "Corporate",
+        "de": "Corporate",
+        "it": "Corporate"
+    },
+    "tag_creative": {
+        "en": "Creative",
+        "fr": "Creative",
+        "es": "Creative",
+        "de": "Creative",
+        "it": "Creative"
+    },
+    "tag_portfolio": {
+        "en": "Portfolio",
+        "fr": "Portfolio",
+        "es": "Portfolio",
+        "de": "Portfolio",
+        "it": "Portfolio"
+    },
+    "tag_minimal": {
+        "en": "Minimal",
+        "fr": "Minimal",
+        "es": "Minimal",
+        "de": "Minimal",
+        "it": "Minimal"
+    },
+    "tag_writing": {
+        "en": "Writing",
+        "fr": "Writing",
+        "es": "Writing",
+        "de": "Writing",
+        "it": "Writing"
+    },
+    "tag_store": {
+        "en": "Store",
+        "fr": "Store",
+        "es": "Store",
+        "de": "Store",
+        "it": "Store"
+    },
+    "tag_products": {
+        "en": "Products",
+        "fr": "Products",
+        "es": "Products",
+        "de": "Products",
+        "it": "Products"
+    },
+    "tag_software": {
+        "en": "Software",
+        "fr": "Software",
+        "es": "Software",
+        "de": "Software",
+        "it": "Software"
+    },
+    "tag_startup": {
+        "en": "Startup",
+        "fr": "Startup",
+        "es": "Startup",
+        "de": "Startup",
+        "it": "Startup"
+    },
+    "btn_export_laravel": {
+        "en": "Export Laravel Code",
+        "fr": "Exporter le code Laravel",
+        "es": "Exportar código Laravel",
+        "de": "Laravel-Code exportieren",
+        "it": "Esporta codice Laravel"
+    },
+    "prompt_enter_page_name": {
+        "en": "Enter page name for",
+        "fr": "Entrez le nom de la page pour",
+        "es": "Ingrese el nombre de la página para",
+        "de": "Geben Sie den Seitennamen ein für",
+        "it": "Inserisci il nome della pagina per"
+    },
+    "prompt_create_new_page": {
+        "en": "Create new page here?",
+        "fr": "Créer une nouvelle page ici ?",
+        "es": "¿Crear nueva página aquí?",
+        "de": "Neue Seite hier erstellen?",
+        "it": "Creare una nuova pagina qui?"
+    },
+    "confirm_delete_block": {
+        "en": "Delete this block?",
+        "fr": "Supprimer ce bloc ?",
+        "es": "¿Eliminar este bloque?",
+        "de": "Diesen Block löschen?",
+        "it": "Eliminare questo blocco?"
+    },
+    "feed_empty_heading": {
+        "en": "No articles are here... yet.",
+        "fr": "Pas encore d'articles ici.",
+        "es": "Aún no hay artículos aquí.",
+        "de": "Noch keine Artikel hier.",
+        "it": "Nessun articolo qui... ancora."
+    },
+    "feed_empty_subtext": {
+        "en": "Check back soon for more content!",
+        "fr": "Revenez bientôt pour plus de contenu !",
+        "es": "¡Vuelve pronto para más contenido!",
+        "de": "Schau bald wieder vorbei für mehr Inhalte!",
+        "it": "Torna presto per altri contenuti!"
+    }
+}

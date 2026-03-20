@@ -1,0 +1,1 @@
+<x-admin.table :model="$model" :columns="$columns" :items="$items" />

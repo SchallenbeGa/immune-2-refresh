@@ -1,0 +1,10 @@
+Chrome extension (Manifest V3) that reads the active tab’s HTML, extracts and cleans only the main readable content using native DOM APIs (no heavy frameworks; optional minimal standalone Readability implementation if strictly necessary), preserves semantic structure (headings, lists, code blocks, tables), converts to structured markdown/text, and includes essential metadata (title, URL, author, date) plus optional user-selected text. No UI frameworks; popup built with vanilla JS and custom CSS only. No external UI libraries.
+
+Content script performs lightweight DOM parsing, noise removal (scripts, nav, ads heuristics), and structural serialization. Background service worker handles communication with locally running Ollama (http://localhost:11434
+), model selection (llama3, mistral, phi, etc.), streaming responses from /api/chat, context caching per tab, and token-aware truncation.
+
+Features: one-click “Analyze Page”, popup chat interface with streaming, per-tab context cache, session memory across multiple tabs, cross-tab comparison, intelligent truncation for context limits, optional manual chunking + hierarchical summarization (implemented internally without external RAG frameworks), optional local embeddings using Ollama embedding models stored in IndexedDB for semantic search, similarity-based chunk retrieval, persistent research mode, saved summaries, markdown export, configurable context scope (full page vs selected text), and site-specific extraction adapters implemented with custom logic (GitHub, Reddit, docs sites).
+
+Performance-focused, minimal dependencies, no React/Vue/Tailwind, no cloud APIs, fully local inference via Ollama, privacy-first architecture.
+
+Include complete technical documentation covering architecture, data flow, permissions, security model, Ollama API integration, context handling strategy (truncation, chunking, embeddings), storage design (IndexedDB), UI structure, build process, and extension lifecycle, with setup and development instructions.

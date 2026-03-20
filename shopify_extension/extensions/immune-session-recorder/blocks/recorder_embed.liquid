@@ -1,0 +1,68 @@
+{% schema %}
+{
+  "name": "Immune Session Recorder",
+  "target": "head",
+  "settings": [
+    {
+      "type": "text",
+      "id": "api_endpoint",
+      "label": "API Endpoint",
+      "default": "https://gabriel0.com/api/shopify/record",
+      "info": "The URL where session events are sent."
+    }
+  ]
+}
+{% endschema %}
+
+<script>
+  window.immuneConfig = {
+    endpoint: "{{ block.settings.api_endpoint }}",
+    shop: "{{ shop.permanent_domain }}"
+  };
+</script>
+<script>
+  (function () {
+    var recorderLoaded = false;
+
+    function loadRecorderScript() {
+      if (recorderLoaded) return;
+      recorderLoaded = true;
+
+      var script = document.createElement('script');
+      script.src = "{{ 'shopify-recorder.js' | asset_url }}";
+      script.async = true;
+
+      script.onload = function () {
+        if (
+          window.ImmuneRecorder &&
+          typeof window.ImmuneRecorder.start === 'function'
+        ) {
+          window.ImmuneRecorder.start();
+        }
+      };
+
+      document.head.appendChild(script);
+    }
+
+    function hasAnalyticsConsent() {
+      if (!window.Shopify || !Shopify.customerPrivacy) return false;
+      var consent = Shopify.customerPrivacy.getTrackingConsent();
+      return consent && consent.analytics === true;
+    }
+
+    // If consent already exists (returning visitor)
+    if (hasAnalyticsConsent()) {
+      loadRecorderScript();
+      return;
+    }
+
+    // Otherwise wait for consent change
+    if (window.Shopify && Shopify.customerPrivacy) {
+      Shopify.customerPrivacy.subscribe('consentChanged', function (consent) {
+        if (consent.analytics === true) {
+          loadRecorderScript();
+        }
+      });
+    }
+  })();
+</script>

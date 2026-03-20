@@ -1,0 +1,2035 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Project Documentation</title>
+  <meta charset='utf-8'>
+  <meta name='viewport' content='width=device-width, initial-scale=1'>
+
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      line-height: 1.6;
+      max-width: 1400px;
+      margin: 0 auto;
+      display: flex;
+      color: #333;
+    }
+
+    nav {
+      width: 300px;
+      padding: 20px;
+      border-right: 1px solid #eee;
+      position: sticky;
+      top: 0;
+      height: 100vh;
+      overflow-y: auto;
+      background: #f9f9f9;
+      flex-shrink: 0;
+    }
+
+    main {
+      flex: 1;
+      padding: 40px;
+      max-width: 900px;
+    }
+
+    a {
+      color: #007bff;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    pre {
+      background: #f4f4f4;
+      padding: 15px;
+      border-radius: 5px;
+      overflow-x: auto;
+    }
+
+    code {
+      background: #f4f4f4;
+      padding: 2px 5px;
+      border-radius: 3px;
+      font-family: monospace;
+    }
+
+    h1,
+    h2,
+    h3 {
+      color: #111;
+      margin-top: 1.5em;
+    }
+
+    h1 {
+      margin-top: 0;
+      border-bottom: 2px solid #eee;
+      padding-bottom: 10px;
+    }
+
+    hr {
+      border: 0;
+      border-top: 1px solid #eee;
+      margin: 60px 0;
+    }
+
+    .file-header {
+      font-size: 0.7em;
+      color: #999;
+      margin-bottom: 10px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      font-weight: bold;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 20px 0;
+    }
+
+    th,
+    td {
+      border: 1px solid #ddd;
+      padding: 8px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #f2f2f2;
+    }
+
+    blockquote {
+      border-left: 4px solid #ddd;
+      padding-left: 15px;
+      color: #666;
+      margin: 20px 0;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 5px;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+  </style>
+
+</head>
+
+<body>
+  <nav>
+    <a href="/"
+      style="display: inline-block; margin-bottom: 20px; padding: 10px 20px; background: #007bff; color: white; border-radius: 5px; text-decoration: none; font-weight: bold;">
+      ← Back to Homepage
+    </a>
+    <h3>Contents</h3>
+    <ul>
+      <li><a href='#indexmd'>Immune 2.0 Documentation</a></li>
+      <li><a href='#apimd'>API Reference</a></li>
+      <li><a href='#backendlaravelmd'>Laravel Core Documentation</a></li>
+      <li><a href='#backendpythonmd'>Python Backend Documentation</a></li>
+      <li><a href='#databasemd'>Database Schema Documentation</a></li>
+      <li><a href='#frontendmd'>Frontend Documentation</a></li>
+      <li><a href='#infrastructuremd'>Infrastructure & Deployment</a></li>
+      <li><a href='#limitations-securitymd'>Limitations & Security</a></li>
+      <li><a href='#shopifymd'>Shopify Extension Documentation</a></li>
+      <li><a href='#shopify-integrationmd'>Shopify Integration Specification</a></li>
+    </ul>
+  </nav>
+  <main>
+    <section id='indexmd' class='doc-section'>
+      <div class='file-header'>File: index.md</div>
+      <h1>Immune 2.0 Documentation</h1>
+      <p>Welcome to the technical documentation for Immune 2.0.</p>
+      <h2>Overview</h2>
+      <p>Immune 2.0 is a self-hosted AI platform designed to empower users to build websites, automate content, and
+        deploy intelligent workflows without writing code.</p>
+      <ul>
+        <li><strong><a href="#backendlaravelmd">Backend Architecture</a></strong>: Details on the Laravel Core and
+          Domain-Driven Design.</li>
+        <li><strong><a href="#backendpythonmd">Python Worker Layer</a></strong>: Information on the distributed AI
+          worker system (Video, Audio, Scraping).</li>
+        <li><strong><a href="#frontendmd">Frontend &amp; Scene</a></strong>: Guide to the Blade/HTMX frontend and the 3D
+          Scene engine.</li>
+        <li><strong><a href="#databasemd">Database Schema</a></strong>: Overview of the database tables and relations.
+        </li>
+        <li><strong><a href="#apimd">API Reference</a></strong>:- <a href="#apimd">Search Endpoints</a></li>
+        <li><a href="#apimd">WebSocket Channels</a></li>
+      </ul>
+      <h2>Infrastructure</h2>
+      <ul>
+        <li><a href="#infrastructuremd">Deployment Guide</a>: setup for Laravel, Python, and Workers.</li>
+        <li><a href="#infrastructuremd">Requirements</a></li>
+        <li><a href="#shopifymd">Shopify Extension</a>: Documentation for the Shopify App Extension.</li>
+        <li><a href="#limitations-securitymd">Limitations &amp; Security</a>: Known issues and security posture.</li>
+      </ul>
+      <h2>Getting Started</h2>
+      <p>Refer to the <code>README.md</code> in the project root for installation and setup instructions.</p>
+    </section>
+    <hr>
+    <section id='apimd' class='doc-section'>
+      <div class='file-header'>File: api.md</div>
+      <h1>API Reference</h1>
+      <p>The application exposes a mix of <strong>RESTful API endpoints</strong> (for data), <strong>blade
+          routes</strong> (for UI), and <strong>WebSocket channels</strong> (for real-time updates).</p>
+      <h2>REST API (<code>routes/api.php</code>)</h2>
+      <h2>Authentication</h2>
+      <p>The application uses <strong>Session definitions (Cookie-based)</strong> authentication. There are no stateless
+        JWT/API tokens for the main user session.</p>
+      <p><strong>Cookies Required:</strong></p>
+      <ul>
+        <li><code>XSRF-TOKEN</code>: CSRF protection token (Standard Laravel).</li>
+        <li><code>immune_session</code>: Main session identifier.</li>
+      </ul>
+      <h3>Login</h3>
+      <p><code>POST /sign-in</code></p>
+      <ul>
+        <li><strong>Content-Type</strong>: <code>application/x-www-form-urlencoded</code> or
+          <code>application/json</code></li>
+        <li><strong>Parameters</strong>:
+          <ul>
+            <li><code>email</code>: (string) User email.</li>
+            <li><code>password</code>: (string) User password.</li>
+          </ul>
+        </li>
+        <li><strong>Response</strong>:
+          <ul>
+            <li>Success: 302 Redirect to <code>/</code> (or HTMX partial update).</li>
+            <li>Failure: 422 Unprocessable Entity (Validation errors) or 429 (Rate Limit).</li>
+          </ul>
+        </li>
+      </ul>
+      <h3>Register</h3>
+      <p><code>POST /sign-up</code></p>
+      <ul>
+        <li><strong>Parameters</strong>:
+          <ul>
+            <li><code>username</code>: (string) Unique username.</li>
+            <li><code>email</code>: (string) Valid email.</li>
+            <li><code>password</code>: (string) Min 8 chars.</li>
+          </ul>
+        </li>
+        <li><strong>Response</strong>:
+          <ul>
+            <li>Success: 302 Redirect (triggers Email Verification event).</li>
+          </ul>
+        </li>
+      </ul>
+      <hr />
+      <h2>Endpoint Details</h2>
+      <h3>Generate Article Video</h3>
+      <p><code>POST /articles/{id}/video/generate</code></p>
+      <p>Triggers the AI Video Generation Workflow for a specific article.</p>
+      <p><strong>Request:</strong></p>
+      <ul>
+        <li><strong>URL Param</strong>: <code>id</code> (integer) - Article ID.</li>
+        <li><strong>Query Param</strong>: <code>?force=true</code> (optional) - Force regeneration if video exists.</li>
+        <li><strong>Headers</strong>:
+          <ul>
+            <li><code>HX-Request: true</code> (Optional, returns HTML progress bar instead of JSON)</li>
+          </ul>
+        </li>
+      </ul>
+      <p><strong>Response (JSON):</strong></p>
+      <pre><code class="language-json">{
+  &quot;status&quot;: &quot;processing&quot;,
+  &quot;progress&quot;: 0,
+  &quot;stage&quot;: &quot;Initializing...&quot;
+}
+</code></pre>
+      <p><strong>Process:</strong></p>
+      <ol>
+        <li>Creates an <code>App\Domains\Intelligence\Models\AiRequest</code>.</li>
+        <li>Dispatches <code>Article Video Generator</code> workflow to Python slaves.</li>
+        <li>Polls status via <code>GET /articles/{id}/video/status/{requestId}</code>.</li>
+      </ol>
+      <h3>Sessions &amp; Recording</h3>
+      <ul>
+        <li><code>POST /api/session/record</code>: Ingests <code>rrweb</code> events from Shopify or other sources.</li>
+        <li><code>GET /admin/sessions/{id}/video</code>: Generates/retrieves the session video.</li>
+      </ul>
+      <h3>Video Editor</h3>
+      <ul>
+        <li><code>POST /video-editor/project/{sessionId}</code>: Save project.</li>
+        <li><code>POST /video-editor/render/{sessionId}</code>: Trigger video rendering.</li>
+        <li><code>POST /video-editor/clip/regenerate</code>: AI regeneration of a specific clip.</li>
+      </ul>
+      <h3>Sites &amp; Builder</h3>
+      <ul>
+        <li><code>GET /site/{id}/api/{modelSlug}</code>: Headless CMS API for site data.</li>
+        <li><code>POST /sites/{id}/duplicate</code>: Clone a site.</li>
+      </ul>
+      <h2>WebSocket Channels (Reverb)</h2>
+      <p>The application uses <strong>Laravel Reverb</strong> for real-time broadcasting.</p>
+      <h3>Channels</h3>
+      <ul>
+        <li><code>user.{id}</code>: Private channel for user-specific notifications (job completion, alerts).</li>
+        <li><code>workflow.{id}</code>: Updates on workflow node execution status.</li>
+        <li><code>chat.{conversationId}</code>: Real-time AI chat stream.</li>
+      </ul>
+      <h2>Key Route Groups</h2>
+      <ul>
+        <li><strong><code>admin.*</code></strong>: Protected routes for the dashboard.</li>
+        <li><strong><code>public.site.*</code></strong>: Public-facing routes for user-generated sites.</li>
+        <li><strong><code>video-editor.*</code></strong>: Routes for the video creation tool.</li>
+      </ul>
+    </section>
+    <hr>
+    <section id='backendlaravelmd' class='doc-section'>
+      <div class='file-header'>File: backend/laravel.md</div>
+      <h1>Laravel Core Documentation</h1>
+      <h2>Architecture Overview</h2>
+      <p>The backend is built on <strong>Laravel 10</strong>, utilizing a <strong>Domain-Driven Design (DDD)</strong>
+        approach to organize code logically by business context rather than just technical layers.</p>
+      <h3>Directory Structure</h3>
+      <pre><code>app/
+├── Domains/           # Business logic grouped by domain
+├── Http/              # Request handling (Controllers, Middleware)
+├── Services/          # Cross-cutting application services
+├── Models/            # (Mostly moved to Domains, but some may exist here)
+├── Jobs/              # Queueable jobs
+└── Console/           # Artisan commands
+</code></pre>
+      <h2>Domains</h2>
+      <p>The application is split into the following primary domains:</p>
+      <h3>1. Publishing</h3>
+      <p>Handles content creation and management.</p>
+      <ul>
+        <li>Articles, Translations, SEO metadata.</li>
+        <li>Media handling.</li>
+      </ul>
+      <h3>2. Intelligence</h3>
+      <p>The &quot;Brain&quot; of the system.</p>
+      <ul>
+        <li>Workflows and Agents.</li>
+        <li>Node execution logic.</li>
+        <li>Chat interfaces.</li>
+      </ul>
+      <h3>3. Commerce</h3>
+      <p>E-commerce functionality.</p>
+      <ul>
+        <li>Products, Orders, Payments (Stripe).</li>
+        <li>Cart management.</li>
+      </ul>
+      <h3>4. Platform</h3>
+      <p>Core site building features.</p>
+      <ul>
+        <li>Sites, Pages, Components.</li>
+        <li>Themes and templates.</li>
+      </ul>
+      <h3>5. Identity</h3>
+      <p>User management and authentication.</p>
+      <ul>
+        <li>Users, Roles, Permissions.</li>
+        <li>Session handling.</li>
+      </ul>
+      <h3>6. Arcade</h3>
+      <p>Gamification and interactive elements.</p>
+      <ul>
+        <li>Games, Flashcards.</li>
+      </ul>
+      <h2>Key Services</h2>
+      <p>Services in <code>app/Services</code> handle logic that crosses multiple domains or interacts with external
+        systems.</p>
+      <h2>Key Services</h2>
+      <p>Services in <code>app/Services</code> handle logic that crosses multiple domains or interacts with external
+        systems.</p>
+      <h2>Services Deep Dive</h2>
+      <h3>1. AIService (<code>App\Services\AIService</code>)</h3>
+      <p>Central interface for LLM operations. Supports fallback strategies (Gemini -&gt; Ollama).</p>
+      <p><strong>Key Methods:</strong></p>
+      <ul>
+        <li><code>enhanceArticle(string $title, string $content): array</code> - Improves clarity and SEO.</li>
+        <li><code>generateArticle(string $topic, string $intent): array</code> - Creates full HTML articles from
+          scratch.</li>
+        <li><code>auditArticle(string $title, string $content, ?string $keyword): array</code> - Performs SEO audit
+          (E-E-A-T score, missing topics).</li>
+        <li><code>generateContentStrategy(string $topic): array</code> - Generates a cluster plan with
+          kommercial/transactional intent.</li>
+        <li><code>translateContent(string $content, string $targetLang): array</code> - Translates HTML while preserving
+          structure and IDs.</li>
+      </ul>
+      <h3>2. BuilderService (<code>App\Services\BuilderService</code>)</h3>
+      <p>Manages the structure of <code>WebsitePage</code> content JSON. Implements a block-based editor logic.</p>
+      <p><strong>Block Operations:</strong></p>
+      <ul>
+        <li><code>addBlock(WebsitePage $page, array $data)</code>: Adds a new block (Text, Image, Container).</li>
+        <li><code>updateBlock(WebsitePage $page, string $blockId, array $data)</code>: Updates settings or HTML content.
+        </li>
+        <li><code>moveBlock(WebsitePage $page, string $blockId, ?string $newParentId, int $newIndex)</code>: Handles
+          drag-and-drop reordering.</li>
+        <li><code>ensureBlockIds(WebsitePage $page)</code>: Self-healing method to assign UUIDs to legacy blocks.</li>
+      </ul>
+      <h3>3. EvolutionService (<code>App\Services\EvolutionService</code>)</h3>
+      <p>Runs the simulation for autonomous agents in the 3D Scene.</p>
+      <p><strong>Core Loop:</strong></p>
+      <ul>
+        <li><code>tick()</code>: Main simulation step. Updates stats (Hunger, Energy) for all agents.</li>
+        <li><code>evolve(SceneAgent $agent)</code>: Calculates stat changes based on DNA and current state.</li>
+        <li><code>triggerAgentConversation($initiator, $responder)</code>: Dispatches a workflow to start an AI
+          dialogue.</li>
+        <li><code>mutateDNA($agent, $trait, $amount)</code>: Adjusts genetic parameters based on experiences (e.g.,
+          positive interactions increase sociability).</li>
+      </ul>
+      <h2>Comprehensive File Inventory</h2>
+      <h3>Controllers (<code>app/Http/Controllers</code>)</h3>
+      <p><strong>Admin</strong></p>
+      <ul>
+        <li><code>app/Http/Controllers/AdminController.php</code></li>
+        <li><code>app/Http/Controllers/DashboardController.php</code></li>
+        <li><code>app/Http/Controllers/SeoManagerController.php</code></li>
+        <li><code>app/Http/Controllers/DatabaseController.php</code></li>
+        <li><code>app/Http/Controllers/CommandHistoryController.php</code></li>
+        <li><code>app/Http/Controllers/ImageUploadController.php</code></li>
+        <li><code>app/Http/Controllers/MediaController.php</code></li>
+        <li><code>app/Http/Controllers/SiteSettingController.php</code></li>
+      </ul>
+      <p><strong>API</strong></p>
+      <ul>
+        <li><code>app/Http/Controllers/Api/Auth/AuthController.php</code></li>
+        <li><code>app/Http/Controllers/Api/CanvasAIController.php</code></li>
+        <li><code>app/Http/Controllers/Api/CanvasTemplateController.php</code></li>
+        <li><code>app/Http/Controllers/Api/CustomModelAPIController.php</code></li>
+        <li><code>app/Http/Controllers/Api/DatabaseActionController.php</code></li>
+        <li><code>app/Http/Controllers/Api/FlashcardController.php</code></li>
+        <li><code>app/Http/Controllers/Api/GameController.php</code></li>
+        <li><code>app/Http/Controllers/Api/InternalAgentController.php</code></li>
+        <li><code>app/Http/Controllers/Api/MultiplayerController.php</code></li>
+        <li><code>app/Http/Controllers/Api/SceneController.php</code></li>
+        <li><code>app/Http/Controllers/Api/SessionRecordingController.php</code></li>
+        <li><code>app/Http/Controllers/Api/TelegramWebhookController.php</code></li>
+      </ul>
+      <p><strong>Auth &amp; HTMX</strong></p>
+      <ul>
+        <li><code>app/Http/Controllers/Htmx/HTMXArticleController.php</code></li>
+        <li><code>app/Http/Controllers/Htmx/HTMXEditorController.php</code></li>
+        <li><code>app/Http/Controllers/Htmx/HTMXHomeController.php</code></li>
+        <li><code>app/Http/Controllers/Htmx/HTMXSettingsController.php</code></li>
+        <li><code>app/Http/Controllers/Htmx/HTMXSignInController.php</code></li>
+        <li><code>app/Http/Controllers/Htmx/HTMXSignUpController.php</code></li>
+        <li><code>app/Http/Controllers/Htmx/HTMXUserController.php</code></li>
+        <li><code>app/Http/Controllers/SignInController.php</code></li>
+        <li><code>app/Http/Controllers/SignUpController.php</code></li>
+      </ul>
+      <p><strong>Features</strong></p>
+      <ul>
+        <li>
+          <p><code>app/Http/Controllers/ArticleController.php</code></p>
+        </li>
+        <li>
+          <p><code>app/Http/Controllers/ArticleAudioController.php</code></p>
+        </li>
+        <li>
+          <p><code>app/Http/Controllers/ArticleGenerationController.php</code></p>
+        </li>
+        <li>
+          <p><code>app/Http/Controllers/ArticleVideoController.php</code></p>
+        </li>
+        <li>
+          <p><code>app/Http/Controllers/AudioController.php</code></p>
+        </li>
+        <li>
+          <p><code>app/Http/Controllers/Builder/BlockController.php</code></p>
+        </li>
+        <li>
+          <p><code>app/Http/Controllers/Builder/PageController.php</code></p>
+        </li>
+        <li>
+          <p><code>app/Http/Controllers/CartController.php</code></p>
+        </li>
+        <li>
+          <p><code>app/Http/Controllers/ChatController.php</code></p>
+        </li>
+        <li>
+          <p><code>app/Http/Controllers/ChatMessageController.php</code></p>
+        </li>
+        <li>
+          <p><code>app/Http/Controllers/ChatWorkflowController.php</code></p>
+        </li>
+        <li>
+          <p><code>app/Http/Controllers/CheckController.php</code></p>
+        </li>
+        <li>
+          <p><code>app/Http/Controllers/CheckoutController.php</code></p>
+        </li>
+        <li>
+          <p><code>app/Http/Controllers/ConversationController.php</code></p>
+        </li>
+        <li>
+          <p><code>app/Http/Controllers/DropshippingController.php</code></p>
+        </li>
+        <li>
+          <p><code>app/Http/Controllers/DynamicRecordController.php</code></p>
+        </li>
+        <li>
+          <p><code>app/Http/Controllers/EditorController.php</code></p>
+        </li>
+        <li>
+          <p><code>app/Http/Controllers/FlashcardController.php</code></p>
+        </li>
+        <li>
+          <p><code>app/Http/Controllers/GameController.php</code></p>
+        </li>
+        <li>
+          <p><code>app/Http/Controllers/HomeController.php</code></p>
+        </li>
+        <li>
+          <p><code>app/Http/Controllers/NavigationController.php</code></p>
+        </li>
+        <li>
+          <p><code>app/Http/Controllers/OrderController.php</code></p>
+        </li>
+        <li>
+          <p><code>app/Http/Controllers/OrdersController.php</code></p>
+        </li>
+        <li>
+          <p><code>app/Http/Controllers/PaymentController.php</code></p>
+        </li>
+        <li>
+          <p><code>app/Http/Controllers/PaymentSettingsController.php</code></p>
+        </li>
+        <li>
+          <p><code>app/Http/Controllers/ProjectFeaturesController.php</code></p>
+        </li>
+        <li>
+          <p><code>app/Http/Controllers/PublicWebsiteController.php</code></p>
+        </li>
+        <li>
+          <p><code>app/Http/Controllers/SceneController.php</code></p>
+        </li>
+        <li>
+          <p><code>app/Http/Controllers/ScriptController.php</code></p>
+        </li>
+        <li>
+          <p><code>app/Http/Controllers/SeoController.php</code></p>
+        </li>
+        <li>
+          <p><code>app/Http/Controllers/SequenceController.php</code></p>
+        </li>
+        <li>
+          <p><code>app/Http/Controllers/SettingsController.php</code></p>
+        </li>
+        <li>
+          <p><code>app/Http/Controllers/SitesController.php</code></p>
+        </li>
+        <li>
+          <p><code>app/Http/Controllers/SnapshotController.php</code></p>
+        </li>
+        <li>
+          <p><code>app/Http/Controllers/StandaloneWorkflowController.php</code></p>
+        </li>
+        <li>
+          <p><code>app/Http/Controllers/UserController.php</code></p>
+        </li>
+        <li>
+          <p><code>app/Http/Controllers/VideoEditorController.php</code></p>
+        </li>
+        <li>
+          <p><code>app/Http/Controllers/VisitController.php</code></p>
+        </li>
+        <li>
+          <p><code>app/Http/Controllers/WebsiteBuilderController.php</code></p>
+        </li>
+        <li>
+          <p><code>app/Http/Controllers/WebsiteVersionController.php</code></p>
+        </li>
+        <li>
+          <p><code>app/Http/Controllers/WorkflowController.php</code></p>
+        </li>
+      </ul>
+      <h3>Services (<code>app/Services</code>)</h3>
+      <ul>
+        <li><code>app/Services/AIService.php</code></li>
+        <li><code>app/Services/BlockParser.php</code></li>
+        <li><code>app/Services/BuilderService.php</code></li>
+        <li><code>app/Services/Canvas/CanvasBuilder.php</code></li>
+        <li><code>app/Services/Checks/BrowserCheckHandler.php</code></li>
+        <li><code>app/Services/Checks/ContentCheckHandler.php</code></li>
+        <li><code>app/Services/Checks/Contracts/CheckHandler.php</code></li>
+        <li><code>app/Services/Checks/DatabaseCheckHandler.php</code></li>
+        <li><code>app/Services/Checks/HttpCheckHandler.php</code></li>
+        <li><code>app/Services/Dropshipping/AliExpressService.php</code></li>
+        <li><code>app/Services/EvolutionService.php</code></li>
+        <li><code>app/Services/FormBuilderService.php</code></li>
+        <li><code>app/Services/LaravelExportService.php</code></li>
+        <li><code>app/Services/PerformanceCollector.php</code></li>
+        <li><code>app/Services/SiteGeneratorService.php</code></li>
+        <li><code>app/Services/StaticExportService.php</code></li>
+        <li><code>app/Services/StripeService.php</code></li>
+      </ul>
+      <h3>Domain Models (<code>app/Domains</code>)</h3>
+      <ul>
+        <li><code>app/Domains/Arcade/Models/Level.php</code></li>
+        <li><code>app/Domains/Arcade/Models/LevelWord.php</code></li>
+        <li><code>app/Domains/Arcade/Models/Room.php</code></li>
+        <li><code>app/Domains/Arcade/Models/RoomPlayer.php</code></li>
+        <li><code>app/Domains/Arcade/Models/UserProgress.php</code></li>
+        <li><code>app/Domains/Arcade/Models/Word.php</code></li>
+        <li><code>app/Domains/Commerce/Models/Attribute.php</code></li>
+        <li><code>app/Domains/Commerce/Models/AttributeValue.php</code></li>
+        <li><code>app/Domains/Commerce/Models/Order.php</code></li>
+        <li><code>app/Domains/Commerce/Models/Payment.php</code></li>
+        <li><code>app/Domains/Commerce/Models/Product.php</code></li>
+        <li><code>app/Domains/Identity/Models/SSOProvider.php</code></li>
+        <li><code>app/Domains/Identity/Models/SessionRecording.php</code></li>
+        <li><code>app/Domains/Identity/Models/User.php</code></li>
+        <li><code>app/Domains/Intelligence/Models/AiRequest.php</code></li>
+        <li><code>app/Domains/Intelligence/Models/CanvasTemplate.php</code></li>
+        <li><code>app/Domains/Intelligence/Models/ChatMessage.php</code></li>
+        <li><code>app/Domains/Intelligence/Models/Conversation.php</code></li>
+        <li><code>app/Domains/Intelligence/Models/SceneAgent.php</code></li>
+        <li><code>app/Domains/Intelligence/Models/SceneObject.php</code></li>
+        <li><code>app/Domains/Intelligence/Models/SceneTrigger.php</code></li>
+        <li><code>app/Domains/Intelligence/Models/Schema.php</code></li>
+        <li><code>app/Domains/Intelligence/Models/Script.php</code></li>
+        <li><code>app/Domains/Intelligence/Models/Sequence.php</code></li>
+        <li><code>app/Domains/Intelligence/Models/Workflow.php</code></li>
+        <li><code>app/Domains/Intelligence/Models/WorkflowNode.php</code></li>
+        <li><code>app/Domains/Intelligence/Models/WorkflowRun.php</code></li>
+        <li><code>app/Domains/Intelligence/Models/WorkflowRunLog.php</code></li>
+        <li><code>app/Domains/Platform/Models/Check.php</code></li>
+        <li><code>app/Domains/Platform/Models/CheckResult.php</code></li>
+        <li><code>app/Domains/Platform/Models/CommandHistory.php</code></li>
+        <li><code>app/Domains/Platform/Models/CustomEntry.php</code></li>
+        <li><code>app/Domains/Platform/Models/CustomModel.php</code></li>
+        <li><code>app/Domains/Platform/Models/DataField.php</code></li>
+        <li><code>app/Domains/Platform/Models/DataModel.php</code></li>
+        <li><code>app/Domains/Platform/Models/DataRecord.php</code></li>
+        <li><code>app/Domains/Platform/Models/ExperimentStats.php</code></li>
+        <li><code>app/Domains/Platform/Models/Form.php</code></li>
+        <li><code>app/Domains/Platform/Models/FormSubmission.php</code></li>
+        <li><code>app/Domains/Platform/Models/PerformanceMetric.php</code></li>
+        <li><code>app/Domains/Platform/Models/SessionRecording.php</code></li>
+        <li><code>app/Domains/Platform/Models/SessionRecordingChunk.php</code></li>
+        <li><code>app/Domains/Platform/Models/Visit.php</code></li>
+        <li><code>app/Domains/Publishing/Models/Article.php</code></li>
+        <li><code>app/Domains/Publishing/Models/ArticleTranslation.php</code></li>
+        <li><code>app/Domains/Publishing/Models/AudioFile.php</code></li>
+        <li><code>app/Domains/Publishing/Models/Comment.php</code></li>
+        <li><code>app/Domains/Publishing/Models/Keyword.php</code></li>
+        <li><code>app/Domains/Publishing/Models/Language.php</code></li>
+        <li><code>app/Domains/Publishing/Models/NavigationItem.php</code></li>
+        <li><code>app/Domains/Publishing/Models/Notebook.php</code></li>
+        <li><code>app/Domains/Publishing/Models/Section.php</code></li>
+        <li><code>app/Domains/Publishing/Models/SiteSetting.php</code></li>
+        <li><code>app/Domains/Publishing/Models/SiteSettingVersion.php</code></li>
+        <li><code>app/Domains/Publishing/Models/SiteText.php</code></li>
+        <li><code>app/Domains/Publishing/Models/Tag.php</code></li>
+        <li><code>app/Domains/Publishing/Models/Theme.php</code></li>
+        <li><code>app/Domains/Publishing/Models/VideoProject.php</code></li>
+        <li><code>app/Domains/Publishing/Models/Website.php</code></li>
+        <li><code>app/Domains/Publishing/Models/WebsitePage.php</code></li>
+        <li><code>app/Domains/Publishing/Models/WebsiteVersion.php</code></li>
+      </ul>
+      <h3>Commands (<code>app/Console/Commands</code>)</h3>
+      <ul>
+        <li><code>app/Console/Commands/EnhanceArticlesCommand.php</code></li>
+        <li><code>app/Console/Commands/GenerateArticleFromOllama.php</code></li>
+        <li><code>app/Console/Commands/GenerateNewsArticlesCommand.php</code></li>
+        <li><code>app/Console/Commands/GitPullUpdate.php</code></li>
+        <li><code>app/Console/Commands/ImportTranslations.php</code></li>
+        <li><code>app/Console/Commands/PruneSessionRecordings.php</code></li>
+        <li><code>app/Console/Commands/RunChecks.php</code></li>
+        <li><code>app/Console/Commands/RunScheduledWorkflows.php</code></li>
+        <li><code>app/Console/Commands/SEOAuditCommand.php</code></li>
+        <li><code>app/Console/Commands/SEOStrategizeCommand.php</code></li>
+      </ul>
+      <h3>Configuration (<code>config/</code>)</h3>
+      <ul>
+        <li><code>config/app.php</code>: Core application settings.</li>
+        <li><code>config/auth.php</code>: Authentication guards and providers.</li>
+        <li><code>config/broadcasting.php</code>: WebSocket/Pusher settings.</li>
+        <li><code>config/cache.php</code>: Cache store configuration.</li>
+        <li><code>config/checks.php</code>: Custom health check settings.</li>
+        <li><code>config/cors.php</code>: Cross-Origin Resource Sharing.</li>
+        <li><code>config/csp.php</code>: Content Security Policy.</li>
+        <li><code>config/database.php</code>: Database connections (MySQL/Redis).</li>
+        <li><code>config/filesystems.php</code>: Disk storage (Local, S3).</li>
+        <li><code>config/gemini.php</code>: Gemini AI API settings.</li>
+        <li><code>config/hashing.php</code>: Password hashing usage.</li>
+        <li><code>config/location.php</code>: Geolocation settings.</li>
+        <li><code>config/logging.php</code>: Log channels (Stack, Daily).</li>
+        <li><code>config/mail.php</code>: Mailer settings (SMTP).</li>
+        <li><code>config/queue.php</code>: Queue connections (Redis/Sync).</li>
+        <li><code>config/reverb.php</code>: Laravel Reverb (WebSocket) settings.</li>
+        <li><code>config/sanctum.php</code>: API token authentication.</li>
+        <li><code>config/services.php</code>: Third-party services (Stripe, Socialite).</li>
+        <li><code>config/session.php</code>: Session driver settings.</li>
+        <li><code>config/view.php</code>: Blade view paths.</li>
+      </ul>
+      <h3>Routes (<code>routes/</code>)</h3>
+      <ul>
+        <li><code>routes/web.php</code>: Standard browser routes.</li>
+        <li><code>routes/api.php</code>: API endpoints (prefixed with <code>/api</code>).</li>
+        <li><code>routes/admin.php</code>: Admin routes (prefixed with <code>/admin</code>).</li>
+        <li><code>routes/channels.php</code>: WebSocket broadcast channels.</li>
+        <li><code>routes/console.php</code>: Artisan console commands.</li>
+        <li><code>routes/chat.php</code>: Chat system routes.</li>
+        <li><code>routes/check.php</code>: Health check routes.</li>
+        <li><code>routes/editor.php</code>: Editor specific routes.</li>
+        <li><code>routes/htmx.php</code>: HTMX-only endpoints.</li>
+        <li><code>routes/lang.php</code>: Translation routes.</li>
+        <li><code>routes/site_settings.php</code>: Settings management routes.</li>
+        <li><code>routes/sitemap.php</code>: Sitemap generation.</li>
+        <li><code>routes/user.php</code>: User dashboard routes.</li>
+        <li><code>routes/websites.php</code>: Public website routes.</li>
+      </ul>
+      <h3>Database &amp; Migrations</h3>
+      <ul>
+        <li><code>database/migrations/</code>: Contains 80+ migration files defining the schema history.</li>
+        <li><code>database/factories/</code>: Model factories for testing.</li>
+      </ul>
+      <h3>Database Seeders (<code>database/seeders/</code>)</h3>
+      <ul>
+        <li>
+          <p><code>DatabaseSeeder.php</code>: Main entry point.</p>
+        </li>
+        <li>
+          <p><code>ArticleVideoWorkflowSeeder.php</code></p>
+        </li>
+        <li>
+          <p><code>AudioWorkflowSeeder.php</code></p>
+        </li>
+        <li>
+          <p><code>ChatWorkflowSeeder.php</code></p>
+        </li>
+        <li>
+          <p><code>DefaultChatWorkflowSeeder.php</code></p>
+        </li>
+        <li>
+          <p><code>EcommerceSeeder.php</code></p>
+        </li>
+        <li>
+          <p><code>EvolutionWorkflowSeeder.php</code></p>
+        </li>
+        <li>
+          <p><code>GameWorldSeeder.php</code></p>
+        </li>
+        <li>
+          <p><code>HomeArticleSeeder.php</code></p>
+        </li>
+        <li>
+          <p><code>HomePageSeeder.php</code></p>
+        </li>
+        <li>
+          <p><code>MechanicSeeder.php</code></p>
+        </li>
+        <li>
+          <p><code>NewsInjectorWorkflowSeeder.php</code></p>
+        </li>
+        <li>
+          <p><code>NewsSourcesSeeder.php</code></p>
+        </li>
+        <li>
+          <p><code>SceneAgentSeeder.php</code></p>
+        </li>
+        <li>
+          <p><code>SeoSeeder.php</code></p>
+        </li>
+        <li>
+          <p><code>StarterSeeder.php</code></p>
+        </li>
+        <li>
+          <p><code>TelegramTTSWorkflowSeeder.php</code></p>
+        </li>
+        <li>
+          <p><code>ThemeSeeder.php</code></p>
+        </li>
+        <li>
+          <p><code>TourSceneWorkflowSeeder.php</code></p>
+        </li>
+        <li>
+          <p><code>TranslationSeeder.php</code></p>
+        </li>
+        <li>
+          <p><code>WebsiteChatWorkflowSeeder.php</code></p>
+        </li>
+        <li>
+          <p><code>WebsiteSeeder.php</code></p>
+        </li>
+        <li>
+          <p><code>WordGeneratorWorkflowSeeder.php</code></p>
+        </li>
+        <li>
+          <p><code>WordSeeder.php</code></p>
+        </li>
+      </ul>
+      <h3>Tests (<code>tests/</code>)</h3>
+      <p><strong>Feature Tests</strong></p>
+      <ul>
+        <li><code>tests/Feature/AdminBulkActionsTest.php</code></li>
+        <li><code>tests/Feature/AdminTest.php</code></li>
+        <li><code>tests/Feature/ArticleTest.php</code></li>
+        <li><code>tests/Feature/ChatMessageTest.php</code></li>
+        <li><code>tests/Feature/ConversationTest.php</code></li>
+        <li><code>tests/Feature/CustomModelValidationTest.php</code></li>
+        <li><code>tests/Feature/ExampleTest.php</code></li>
+        <li><code>tests/Feature/ExportVideoTest.php</code></li>
+        <li><code>tests/Feature/FeatureToggleTest.php</code></li>
+        <li><code>tests/Feature/FlashcardDownloadTest.php</code></li>
+        <li><code>tests/Feature/HTMX/EditorTest.php</code></li>
+        <li><code>tests/Feature/HTMX/HomeTest.php</code></li>
+        <li><code>tests/Feature/HTMX/SocialAuthTest.php</code></li>
+        <li><code>tests/Feature/MultiWordTagTest.php</code></li>
+        <li><code>tests/Feature/NotebookTest.php</code></li>
+        <li><code>tests/Feature/SessionRecordingTest.php</code></li>
+        <li><code>tests/Feature/SiteSettingTest.php</code></li>
+        <li><code>tests/Feature/TTSGameTest.php</code></li>
+        <li><code>tests/Feature/TagFeedTest.php</code></li>
+        <li><code>tests/Feature/TranslationTest.php</code></li>
+        <li><code>tests/Feature/WebsiteBuilderTest.php</code></li>
+        <li><code>tests/Feature/WritingGameTest.php</code></li>
+      </ul>
+      <p><strong>Unit Tests</strong></p>
+      <ul>
+        <li><code>tests/Unit/Enums/BlockCategoryTest.php</code></li>
+        <li><code>tests/Unit/Enums/BlockTypeTest.php</code></li>
+        <li><code>tests/Unit/ExampleTest.php</code></li>
+        <li><code>tests/Unit/Services/BuilderServiceTest.php</code></li>
+      </ul>
+      <p><strong>Core</strong></p>
+      <ul>
+        <li><code>tests/TestCase.php</code></li>
+        <li><code>tests/CreatesApplication.php</code></li>
+      </ul>
+    </section>
+    <hr>
+    <section id='backendpythonmd' class='doc-section'>
+      <div class='file-header'>File: backend/python.md</div>
+      <h1>Python Backend Documentation</h1>
+      <h2>Architecture Overview</h2>
+      <p>The Python backend operates as a <strong>Distributed Worker System</strong>, handling computationally intensive
+        and AI-driven tasks that are decoupled from the main Laravel application. It communicates via WebSockets.</p>
+      <h3>Core Components</h3>
+      <ul>
+        <li><strong>Master (<code>main.py</code>)</strong>: The central WebSocket server that acts as a task router. It
+          receives tasks from Laravel and dispatches them to available workers.</li>
+        <li><strong>Worker (<code>run.py</code> / <code>slv/main.py</code>)</strong>: The slave process that executes
+          the actual tasks. It connects to the Master and listens for incoming jobs.</li>
+      </ul>
+      <h2>Directory Structure</h2>
+      <pre><code>python_backend/
+├── main.py                 # WebSocket Master Server
+├── run.py                  # Worker Entry Point
+├── slv/                    # Slave Worker Package
+│   ├── services/           # Service Implementations
+│   │   ├── video/          # Video generation pipeline
+│   │   ├── audio.py        # TTS and Voice Cloning
+│   │   ├── scraping.py     # Browser automation (Playwright)
+│   │   ├── browser_animation.py # Visuals via browser rendering
+│   │   └── session_recorder.py  # Session replay logic
+│   └── workflow/           # Node execution handlers
+</code></pre>
+      <h2>AI Services</h2>
+      <h3>1. Video Generation (<code>slv/services/video/</code>)</h3>
+      <p>Composes videos from articles or text.</p>
+      <ul>
+        <li>Segments logic to split text into scenes.</li>
+        <li>Integrates with <code>browser_animation.py</code> for visual assets.</li>
+        <li>Uses <code>moviepy</code> for final assembly.</li>
+      </ul>
+      <h2>WebSocket Protocol</h2>
+      <p>The Python Master (<code>main.py</code>) acts as a WebSocket server handling communication between Clients
+        (frontend/users) and Slaves (Python workers).</p>
+      <p><strong>Endpoints:</strong></p>
+      <ul>
+        <li><strong>Clients</strong>: <code>ws://&lt;BIND_ADDRESS&gt;:8765</code></li>
+        <li><strong>Slaves</strong>: <code>ws://&lt;BIND_ADDRESS&gt;:9001</code></li>
+      </ul>
+      <p><strong>Event Types (Client -&gt; Master):</strong></p>
+      <table>
+        <thead>
+          <tr>
+            <th align="left">Event Type</th>
+            <th align="left">Description</th>
+            <th align="left">Payload Structure</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td align="left"><code>user_message</code></td>
+            <td align="left">Standard chat request.</td>
+            <td align="left">
+              <code>{ &quot;data&quot;: { &quot;user_query&quot;: &quot;...&quot;, &quot;conversation_id&quot;: &quot;...&quot;, &quot;request_id&quot;: 123, &quot;user_id&quot;: 1 } }</code>
+            </td>
+          </tr>
+          <tr>
+            <td align="left"><code>task_request</code></td>
+            <td align="left">General AI task execution.</td>
+            <td align="left">
+              <code>{ &quot;data&quot;: { &quot;type&quot;: &quot;...&quot;, &quot;params&quot;: { ... } } }</code></td>
+          </tr>
+          <tr>
+            <td align="left"><code>tts_request</code></td>
+            <td align="left">Text-to-Speech generation.</td>
+            <td align="left">
+              <code>{ &quot;data&quot;: { &quot;text&quot;: &quot;...&quot;, &quot;voice_id&quot;: &quot;...&quot; } }</code>
+            </td>
+          </tr>
+          <tr>
+            <td align="left"><code>workflow_chat_request</code></td>
+            <td align="left">Agentic Workflow Step.</td>
+            <td align="left">
+              <code>{ &quot;data&quot;: { &quot;conversation_id&quot;: &quot;...&quot;, &quot;input&quot;: &quot;...&quot; } }</code>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+      <p><strong>Slave Routing:</strong></p>
+      <ul>
+        <li>The Master maintains a list of <code>slaves_idle</code> and <code>slaves_busy</code>.</li>
+        <li>When a request arrives, an idle slave is popped, linked to the client, and the message is forwarded.</li>
+        <li>If no slave is available, an error event is returned to the client.</li>
+      </ul>
+      <h2>Video Generation Pipeline</h2>
+      <p>The video service (<code>slv/services/video/</code>) transforms text articles into TikTok-style videos.</p>
+      <p><strong>Key Components:</strong></p>
+      <ul>
+        <li><strong>Generator (<code>generator.py</code>)</strong>: Orchestrates the pipeline.</li>
+        <li><strong>Analysis (<code>analysis.py</code>)</strong>: Uses LLM (<code>gemma3</code>) to extract
+          &quot;viral&quot; highlights.</li>
+        <li><strong>Visuals</strong>: Uses HTML templates rendered via Playwright.</li>
+      </ul>
+      <p><strong>Pipeline Steps:</strong></p>
+      <ol>
+        <li><strong>Ingestion</strong>: <code>generate_video_from_article_id(article_id)</code> fetches content from
+          Laravel.</li>
+        <li><strong>Analysis</strong>: <code>analyze_for_highlights()</code> breaks text into segments (Quote, Stats,
+          Timeline, etc.).</li>
+        <li><strong>Project State</strong>: <code>create_highlight_project()</code> builds a JSON state with tracks
+          (Audio, Video, Overlay, Music).</li>
+        <li><strong>Asset Generation</strong>:
+          <ul>
+            <li><strong>Audio</strong>: TTS (Coqui/gTTS) for each segment narration.</li>
+            <li><strong>Visuals</strong>: <code>generate_ai_html_only()</code> creates an HTML file from templates
+              (<code>quote.html</code>, etc.) for each segment.</li>
+          </ul>
+        </li>
+        <li><strong>Rendering</strong>: <code>render_project()</code>:
+          <ul>
+            <li>Renders HTML clips to MP4 using Playwright.</li>
+            <li>Concatenates Video, Audio, and Music clips using <code>moviepy</code>.</li>
+          </ul>
+        </li>
+        <li><strong>Export</strong>: Saves the final MP4 to <code>storage/app/public/videos</code> and returns the path.
+        </li>
+      </ol>
+      <p><strong>Diagram Types:</strong>
+        Supported visual templates: <code>quote</code>, <code>stats</code>, <code>flowchart</code>,
+        <code>comparison</code>, <code>timeline</code>, <code>infographic</code>, <code>social</code>,
+        <code>definition</code>, <code>quiz</code>, <code>news</code>.</p>
+      <h3>2. Audio Service (<code>slv/services/audio.py</code>)</h3>
+      <p>Handles Text-to-Speech operations.</p>
+      <ul>
+        <li>Supports multiple engines (e.g., gTTS, Coqui).</li>
+        <li>Implements voice cloning capabilities.</li>
+      </ul>
+      <h3>3. Scraping Service (<code>slv/services/scraping.py</code>)</h3>
+      <p>Advanced web scraping.</p>
+      <ul>
+        <li>Uses <strong>Playwright</strong> for rendering JavaScript.</li>
+        <li>Implements anti-detection mechanisms.</li>
+      </ul>
+      <h3>4. Browser Animation (<code>slv/services/browser_animation.py</code>)</h3>
+      <p>Generates high-quality visuals by rendering HTML/CSS/GSAP in a headless browser and capturing
+        screenshots/screencasts. This allows for web-native design tools to create video assets.</p>
+      <h3>5. Session Recorder (<code>slv/services/session_recorder.py</code>)</h3>
+      <p>Processes session replay data (rrweb events) to generate video files of user sessions.</p>
+      <h2>Comprehensive File Inventory</h2>
+      <h3>Core</h3>
+      <ul>
+        <li><code>python_backend/main.py</code></li>
+        <li><code>python_backend/run.py</code></li>
+        <li><code>python_backend/create_assets.py</code></li>
+        <li><code>python_backend/reproduce_highlight_video.py</code></li>
+        <li><code>python_backend/reproduce_render.py</code></li>
+        <li><code>python_backend/tools_config.py</code></li>
+      </ul>
+      <h3>Package (<code>slv/</code>)</h3>
+      <ul>
+        <li><code>python_backend/slv/__init__.py</code></li>
+        <li><code>python_backend/slv/auth.py</code></li>
+        <li><code>python_backend/slv/config.py</code></li>
+        <li><code>python_backend/slv/main.py</code></li>
+        <li><code>python_backend/slv/agents/__init__.py</code></li>
+        <li><code>python_backend/slv/agents/llm.py</code></li>
+        <li><code>python_backend/slv/agents/memory.py</code></li>
+        <li><code>python_backend/slv/core/__init__.py</code></li>
+        <li><code>python_backend/slv/core/database.py</code></li>
+        <li><code>python_backend/slv/core/utils.py</code></li>
+      </ul>
+      <h3>Services (<code>slv/services/</code>)</h3>
+      <ul>
+        <li><code>python_backend/slv/services/__init__.py</code></li>
+        <li><code>python_backend/slv/services/animation.py</code></li>
+        <li><code>python_backend/slv/services/audio.py</code></li>
+        <li><code>python_backend/slv/services/browser_animation.py</code></li>
+        <li><code>python_backend/slv/services/enhanced_diagrams.py</code></li>
+        <li><code>python_backend/slv/services/gold_scorer.py</code></li>
+        <li><code>python_backend/slv/services/motion_graphics.py</code></li>
+        <li><code>python_backend/slv/services/scraping.py</code></li>
+        <li><code>python_backend/slv/services/session_recorder.py</code></li>
+        <li><code>python_backend/slv/services/telegram.py</code></li>
+        <li><code>python_backend/slv/services/tools.py</code></li>
+        <li><code>python_backend/slv/services/visual_factory.py</code></li>
+        <li><code>python_backend/slv/services/animation_engine/__init__.py</code></li>
+        <li><code>python_backend/slv/services/animation_engine/scene.py</code></li>
+      </ul>
+      <h3>Video Pipeline (<code>slv/services/video/</code>)</h3>
+      <ul>
+        <li><code>python_backend/slv/services/video/__init__.py</code></li>
+        <li><code>python_backend/slv/services/video/ai_templates.py</code></li>
+        <li><code>python_backend/slv/services/video/analysis.py</code></li>
+        <li><code>python_backend/slv/services/video/compositor.py</code></li>
+        <li><code>python_backend/slv/services/video/config.py</code></li>
+        <li><code>python_backend/slv/services/video/diagrams.py</code></li>
+        <li><code>python_backend/slv/services/video/generator.py</code></li>
+        <li><code>python_backend/slv/services/video/test_fix.py</code></li>
+        <li><code>python_backend/slv/services/video/visuals.py</code></li>
+        <li><code>python_backend/slv/services/video/web_visuals.py</code></li>
+      </ul>
+      <h3>Workflow Engine (<code>slv/workflow/</code>)</h3>
+      <ul>
+        <li><code>python_backend/slv/workflow/__init__.py</code></li>
+        <li><code>python_backend/slv/workflow/engine.py</code></li>
+        <li><code>python_backend/slv/workflow/handlers.py</code></li>
+        <li><code>python_backend/slv/workflow/nodes.py</code></li>
+        <li><code>python_backend/slv/workflow/video_clip_handler.py</code></li>
+      </ul>
+      <h3>Test Scripts</h3>
+      <ul>
+        <li><code>python_backend/test_audio_debug.py</code></li>
+        <li><code>python_backend/test_full_flow.py</code></li>
+        <li><code>python_backend/test_template_gen.py</code></li>
+        <li><code>python_backend/test_video_gen.py</code></li>
+        <li><code>python_backend/verify_html_flow.py</code></li>
+        <li><code>python_backend/verify_phase2.py</code></li>
+        <li><code>python_backend/verify_phase3.py</code></li>
+        <li><code>python_backend/verify_phase4.py</code></li>
+        <li><code>python_backend/verify_phase5.py</code></li>
+        <li><code>python_backend/verify_phase6.py</code></li>
+        <li><code>python_backend/verify_story.py</code></li>
+        <li><code>python_backend/verify_telegram.py</code></li>
+        <li><code>python_backend/verify_upload.py</code></li>
+        <li><code>python_backend/verify_video_gen.py</code></li>
+      </ul>
+    </section>
+    <hr>
+    <section id='databasemd' class='doc-section'>
+      <div class='file-header'>File: database.md</div>
+      <h1>Database Schema Documentation</h1>
+      <p>The database is structured to support the modular / Domain-Driven architecture of the application.</p>
+      <h2>Core Domains</h2>
+      <h3>Identity Domain</h3>
+      <p><strong><code>users</code></strong></p>
+      <ul>
+        <li><strong>Core</strong>: <code>id</code>, <code>email</code>, <code>password</code>, <code>username</code>,
+          <code>role</code>.</li>
+        <li><strong>Profile</strong>: <code>name</code>, <code>bio</code>, <code>image</code>, <code>avatar</code>.</li>
+        <li><strong>Social</strong>: <code>provider</code> (google, etc), <code>provider_id</code>.</li>
+        <li><strong>Settings</strong>: <code>preferences</code> (JSON), <code>chat_workflow_id</code> (FK -&gt;
+          workflows).</li>
+        <li><strong>Relationships</strong>:
+          <ul>
+            <li><code>articles</code>: HasMany Article</li>
+            <li><code>followers/followings</code>: BelongsToMany User</li>
+          </ul>
+        </li>
+      </ul>
+      <h3>Publishing Domain</h3>
+      <p><strong><code>articles</code></strong></p>
+      <ul>
+        <li><strong>Core</strong>: <code>id</code>, <code>user_id</code> (FK), <code>section_id</code> (FK),
+          <code>position</code>.</li>
+        <li><strong>Flags</strong>:
+          <ul>
+            <li><code>is_public</code> (bool): Visibility toggle.</li>
+            <li><code>type</code> (enum): <code>post</code>, <code>page</code>, <code>product</code>, <code>docs</code>.
+            </li>
+            <li><code>content_equity_score</code> (int): Calculated value (0-100) combining SEO + Potential.</li>
+          </ul>
+        </li>
+        <li><strong>Commerce</strong>: <code>price</code>, <code>sku</code>, <code>inventory</code>.</li>
+        <li><strong>Relationships</strong>:
+          <ul>
+            <li><code>translations</code>: HasMany ArticleTranslation (Content stored here).</li>
+            <li><code>tags</code>: BelongsToMany Tag.</li>
+            <li><code>favoritedUsers</code>: BelongsToMany User.</li>
+          </ul>
+        </li>
+      </ul>
+      <p><strong><code>article_translations</code></strong></p>
+      <ul>
+        <li><strong>Core</strong>: <code>id</code>, <code>article_id</code> (FK), <code>lang</code> (en, fr, etc).</li>
+        <li><strong>Content</strong>: <code>title</code>, <code>slug</code>, <code>content</code> (JSON/HTML),
+          <code>description</code>, <code>seo_score</code>.</li>
+      </ul>
+      <p><strong><code>sections</code></strong></p>
+      <ul>
+        <li><strong>Core</strong>: <code>id</code>, <code>name</code>, <code>notebook_id</code> (FK).</li>
+        <li><strong>Purpose</strong>: Grouping articles (e.g., &quot;Blog&quot;, &quot;Tutorials&quot;).</li>
+      </ul>
+      <h3>Platform &amp; Builder</h3>
+      <ul>
+        <li><code>websites</code>: Sites created by the builder.</li>
+        <li><code>website_pages</code>: Individual pages within sites.</li>
+        <li><code>website_versions</code>: History/snapshots of site configuration.</li>
+        <li><code>themes</code>: Visual themes for sites.</li>
+        <li><code>site_settings</code>: Global configuration.</li>
+      </ul>
+      <h3>Intelligence &amp; Workflows</h3>
+      <ul>
+        <li><code>workflows</code>: Definitions of workflow graphs.</li>
+        <li><code>workflow_runs</code>: Execution history.</li>
+        <li><code>ai_requests</code>: Log of LLM interactions.</li>
+        <li><code>notebooks</code>, <code>sections</code>: Knowledge organization.</li>
+        <li><code>chat_messages</code>, <code>conversations</code>: AI chat history.</li>
+      </ul>
+      <h3>Commerce</h3>
+      <ul>
+        <li><code>products</code>: E-commerce items.</li>
+        <li><code>orders</code>: Transaction records.</li>
+        <li><code>payments</code>: Payment processing logs.</li>
+        <li><code>attributes</code>, <code>attribute_values</code>: Dynamic product properties.</li>
+      </ul>
+      <h3>Arcade / Games</h3>
+      <ul>
+        <li><code>words</code>, <code>levels</code>: Game data for word games.</li>
+        <li><code>user_progress</code>: Tracking player advancement.</li>
+        <li><code>rooms</code>, <code>room_players</code>: Multiplayer game state.</li>
+      </ul>
+      <h3>Specialized Modules</h3>
+      <ul>
+        <li><code>session_recordings</code>: Session replay data (Shopify integration).</li>
+        <li><code>video_projects</code>: Video editor project files.</li>
+        <li><code>custom_models</code>, <code>data_fields</code>, <code>data_records</code>: User-defined database
+          schemas (Headless CMS features).</li>
+      </ul>
+    </section>
+    <hr>
+    <section id='frontendmd' class='doc-section'>
+      <div class='file-header'>File: frontend.md</div>
+      <h1>Frontend Documentation</h1>
+      <h2>Technology Stack</h2>
+      <p>The Immune 2.0 frontend uses a hybrid approach to deliver a fast, dynamic user experience without the
+        complexity of a full SPA (Single Page Application) framework everywhere.</p>
+      <ul>
+        <li><strong>Blade Templates</strong>: Server-side rendering for the initial page structure.</li>
+        <li><strong>HTMX</strong>: Handles dynamic interactions by swapping HTML partials from the server. This allows
+          for SPA-like feel (page transitions, soft refreshes) while keeping logic on the backend.</li>
+        <li><strong>Vanilla JavaScript</strong>: Used for client-side interactivity where HTMX is not sufficient.</li>
+        <li><strong>Bootstrap 5</strong>: The primary CSS framework for styling.</li>
+      </ul>
+      <h2>3D Scene Architecture (<code>resources/js/scene/</code>)</h2>
+      <p>The 3D environment is built on <strong>Three.js</strong> and manages a persistent world state synchronized via
+        WebSockets.</p>
+      <h3>Core Loop (<code>SceneManager.js</code>)</h3>
+      <ul>
+        <li><strong>Initialization</strong>: Sets up the Renderer, Camera, Composer (Bloom/Post-processing), and
+          Lighting (Day/Night cycle).</li>
+        <li><strong>Update Loop</strong>:
+          <ul>
+            <li>Updates <code>PlayerController</code> (physics/movement).</li>
+            <li>Updates <code>EntityManager</code> (agents, NPCs).</li>
+            <li>Updates <code>TerrainChunkManager</code> (infinite terrain generation).</li>
+            <li>Renders the scene + post-processing.</li>
+            <li>Checks for interaction triggers.</li>
+          </ul>
+        </li>
+      </ul>
+      <h3>Key Components</h3>
+      <ul>
+        <li><strong>InputManager</strong>: Maps keyboard/mouse events to actions (e.g., 'F' for flashlight, 'Enter' for
+          chat).</li>
+        <li><strong>NetworkManager</strong>: Syncs world state (agent positions, chat messages) with the Laravel/Python
+          backend.</li>
+        <li><strong>EntityManager</strong>: Handles spawning/despawning of <code>gltf</code> assets and simple mesh
+          entities.</li>
+      </ul>
+      <h2>Canvas Builder (<code>resources/js/builder/</code>)</h2>
+      <p>A visual node graph editor for designing Agent Workflows.</p>
+      <h3>Architecture (<code>GraphManager.js</code>)</h3>
+      <ul>
+        <li><strong>Hybrid Rendering</strong>:
+          <ul>
+            <li><strong>Nodes</strong>: HTML elements (divs) for accessibility and CSS styling.</li>
+            <li><strong>Connections</strong>: SVG paths (Bezier curves) for smooth lines between ports.</li>
+          </ul>
+        </li>
+        <li><strong>State Management</strong>: Tracks <code>nodes</code>, <code>connections</code>, <code>panX</code>,
+          <code>panY</code>, and <code>scale</code>.</li>
+        <li><strong>Interaction</strong>:
+          <ul>
+            <li><strong>Drag &amp; Drop</strong>: Uses HTML5 Drag API for adding nodes from the sidebar.</li>
+            <li><strong>Pan &amp; Zoom</strong>: Custom implementation handling CSS transforms on the workspace layers.
+            </li>
+          </ul>
+        </li>
+      </ul>
+      <h2>Session Recording</h2>
+      <p>The frontend includes a custom recording script (based on <code>rrweb</code>) for capturing user sessions,
+        particularly for the Shopify integration.</p>
+      <ul>
+        <li><strong>Recorder</strong>: Captures DOM mutations and inputs.</li>
+        <li><strong>Replayer</strong>: Reconstructs the session for viewing.</li>
+      </ul>
+      <h2>Video Editor</h2>
+      <p>A specialized frontend interface for the video generation workflow.</p>
+      <ul>
+        <li>Located in <code>resources/views/video-editor</code> (inferred).</li>
+        <li>Uses drag-and-drop interfaces for arranging video segments.</li>
+      </ul>
+      <h2>Comprehensive File Inventory</h2>
+      <h3>JavaScript (<code>resources/js</code>)</h3>
+      <p><strong>Core &amp; Immune</strong></p>
+      <ul>
+        <li>
+          <p><code>resources/js/app.js</code></p>
+        </li>
+        <li>
+          <p><code>resources/js/bootstrap.js</code></p>
+        </li>
+        <li>
+          <p><code>resources/js/chat-app.js</code></p>
+        </li>
+        <li>
+          <p><code>resources/js/fraud-detector.js</code></p>
+        </li>
+        <li>
+          <p><code>resources/js/guest.js</code></p>
+        </li>
+        <li>
+          <p><code>resources/js/inline-toolbar.js</code></p>
+        </li>
+        <li>
+          <p><code>resources/js/scene.js</code></p>
+        </li>
+        <li>
+          <p><code>resources/js/word-game.js</code></p>
+        </li>
+        <li>
+          <p><code>resources/js/word-match-game.js</code></p>
+        </li>
+        <li>
+          <p><code>resources/js/immune/Core.js</code></p>
+        </li>
+        <li>
+          <p><code>resources/js/immune/config.js</code></p>
+        </li>
+        <li>
+          <p><code>resources/js/immune/runtime.js</code></p>
+        </li>
+        <li>
+          <p><code>resources/js/immune/debug/Logger.js</code></p>
+        </li>
+        <li>
+          <p><code>resources/js/immune/events/Bus.js</code></p>
+        </li>
+        <li>
+          <p><code>resources/js/immune/network/SocketClient.js</code></p>
+        </li>
+        <li>
+          <p><code>resources/js/immune/ui/ChatManager.js</code></p>
+        </li>
+        <li>
+          <p><code>resources/js/immune/utils/ColorUtils.js</code></p>
+        </li>
+      </ul>
+      <p><strong>Canvas Engine</strong></p>
+      <ul>
+        <li><code>resources/js/immune/canvas/Engine.js</code></li>
+        <li><code>resources/js/immune/canvas/Input.js</code></li>
+        <li><code>resources/js/immune/canvas/Transformer.js</code></li>
+        <li><code>resources/js/immune/canvas/history/Stack.js</code></li>
+        <li><code>resources/js/immune/canvas/math/Matrix3.js</code></li>
+        <li><code>resources/js/immune/canvas/math/Vector2.js</code></li>
+        <li><code>resources/js/immune/canvas/nodes/BaseNode.js</code></li>
+        <li><code>resources/js/immune/canvas/nodes/ImageNode.js</code></li>
+        <li><code>resources/js/immune/canvas/nodes/LineNode.js</code></li>
+        <li><code>resources/js/immune/canvas/nodes/ShapeNode.js</code></li>
+        <li><code>resources/js/immune/canvas/nodes/TextNode.js</code></li>
+      </ul>
+      <p><strong>Builder</strong></p>
+      <ul>
+        <li><code>resources/js/builder/GraphManager.js</code></li>
+        <li><code>resources/js/builder/NodeRenderer.js</code></li>
+        <li><code>resources/js/builder/SocketHandler.js</code></li>
+        <li><code>resources/js/builder/Templates.js</code></li>
+        <li><code>resources/js/agent-builder.js</code></li>
+      </ul>
+      <p><strong>3D Engine (<code>scene</code>)</strong></p>
+      <ul>
+        <li><code>resources/js/scene/Decorations.js</code></li>
+        <li><code>resources/js/scene/PlayerBot.js</code></li>
+        <li><code>resources/js/scene/PlayerController.js</code></li>
+        <li><code>resources/js/scene/WorldBuilder.js</code></li>
+        <li><code>resources/js/scene/index.js</code></li>
+        <li><code>resources/js/scene/animals/Bear.js</code></li>
+        <li><code>resources/js/scene/animals/Deer.js</code></li>
+        <li><code>resources/js/scene/animals/Raccoon.js</code></li>
+        <li><code>resources/js/scene/animals/index.js</code></li>
+        <li><code>resources/js/scene/buildings/Structures.js</code></li>
+        <li><code>resources/js/scene/buildings/index.js</code></li>
+        <li><code>resources/js/scene/core/InputManager.js</code></li>
+        <li><code>resources/js/scene/core/SceneManager.js</code></li>
+        <li><code>resources/js/scene/environment/BiomeManager.js</code></li>
+        <li><code>resources/js/scene/environment/Particles.js</code></li>
+        <li><code>resources/js/scene/environment/Terrain.js</code></li>
+        <li><code>resources/js/scene/environment/TerrainChunk.js</code></li>
+        <li><code>resources/js/scene/environment/TerrainChunkManager.js</code></li>
+        <li><code>resources/js/scene/environment/Vegetation.js</code></li>
+        <li><code>resources/js/scene/environment/index.js</code></li>
+        <li><code>resources/js/scene/lighting/Atmosphere.js</code></li>
+        <li><code>resources/js/scene/lighting/index.js</code></li>
+        <li><code>resources/js/scene/managers/EntityManager.js</code></li>
+        <li><code>resources/js/scene/managers/SimulationManager.js</code></li>
+        <li><code>resources/js/scene/network/NetworkManager.js</code></li>
+        <li><code>resources/js/scene/ui/UIManager.js</code></li>
+        <li><code>resources/js/scene/utils/FurShader.js</code></li>
+        <li><code>resources/js/scene/utils/SeededRandom.js</code></li>
+      </ul>
+      <p><strong>Editors</strong></p>
+      <ul>
+        <li><code>resources/js/editor/easy-form.js</code></li>
+        <li><code>resources/js/video-editor/Canvas.js</code></li>
+        <li><code>resources/js/video-editor/Storyboard.js</code></li>
+        <li><code>resources/js/video-editor/Timeline.js</code></li>
+        <li><code>resources/js/video-editor/index.js</code></li>
+        <li><code>resources/js/visual-editor/blocks/DesignBlock.js</code></li>
+        <li><code>resources/js/visual-editor/blocks/StyleBlock.js</code></li>
+        <li><code>resources/js/visual-editor/index.js</code></li>
+      </ul>
+      <h3>Views (<code>resources/views</code>)</h3>
+      <p><strong>Auth</strong></p>
+      <ul>
+        <li><code>resources/views/auth/sign-in/index.blade.php</code></li>
+        <li><code>resources/views/auth/sign-in/partials/form-fields.blade.php</code></li>
+        <li><code>resources/views/auth/sign-in/partials/index.blade.php</code></li>
+        <li><code>resources/views/auth/sign-up/index.blade.php</code></li>
+        <li><code>resources/views/auth/sign-up/partials/form-fields.blade.php</code></li>
+        <li><code>resources/views/auth/sign-up/partials/index.blade.php</code></li>
+        <li><code>resources/views/auth/verify-email-notice.blade.php</code></li>
+      </ul>
+      <p><strong>Admin</strong></p>
+      <ul>
+        <li><code>resources/views/administration/activity.blade.php</code></li>
+        <li><code>resources/views/administration/agents.blade.php</code></li>
+        <li><code>resources/views/administration/appearance/index.blade.php</code></li>
+        <li><code>resources/views/administration/articles/edit.blade.php</code></li>
+        <li><code>resources/views/administration/articles/write.blade.php</code></li>
+        <li><code>resources/views/administration/create.blade.php</code></li>
+        <li><code>resources/views/administration/edit.blade.php</code></li>
+        <li><code>resources/views/administration/features/index.blade.php</code></li>
+        <li><code>resources/views/administration/index.blade.php</code></li>
+        <li><code>resources/views/administration/list.blade.php</code></li>
+        <li><code>resources/views/administration/media/index.blade.php</code></li>
+        <li><code>resources/views/administration/navigation/index.blade.php</code></li>
+        <li><code>resources/views/administration/pages/index.blade.php</code></li>
+        <li><code>resources/views/administration/partials/model-stats.blade.php</code></li>
+        <li><code>resources/views/administration/partials/sidebar.blade.php</code></li>
+        <li><code>resources/views/administration/products/index.blade.php</code></li>
+        <li><code>resources/views/administration/seo-manager/ideas.blade.php</code></li>
+        <li><code>resources/views/administration/seo-manager/index.blade.php</code></li>
+        <li><code>resources/views/administration/seo-manager/keywords.blade.php</code></li>
+        <li><code>resources/views/administration/seo/index.blade.php</code></li>
+        <li><code>resources/views/administration/snapshots/index.blade.php</code></li>
+        <li><code>resources/views/administration/stat.blade.php</code></li>
+      </ul>
+      <p><strong>Builder</strong></p>
+      <ul>
+        <li><code>resources/views/builder/canvas.blade.php</code></li>
+        <li><code>resources/views/builder/database/entries.blade.php</code></li>
+        <li><code>resources/views/builder/database/entry-form.blade.php</code></li>
+        <li><code>resources/views/builder/database/index.blade.php</code></li>
+        <li><code>resources/views/builder/database/schema.blade.php</code></li>
+        <li><code>resources/views/builder/edit.blade.php</code></li>
+        <li><code>resources/views/builder/flow.blade.php</code></li>
+        <li><code>resources/views/builder/partials/block-settings.blade.php</code></li>
+        <li><code>resources/views/builder/partials/block.blade.php</code></li>
+        <li><code>resources/views/builder/partials/component-renderer.blade.php</code></li>
+        <li><code>resources/views/builder/partials/navbar.blade.php</code></li>
+        <li><code>resources/views/builder/partials/page-list.blade.php</code></li>
+        <li><code>resources/views/builder/partials/settings-form.blade.php</code></li>
+        <li><code>resources/views/builder/partials/sidebar-left.blade.php</code></li>
+        <li><code>resources/views/builder/preview.blade.php</code></li>
+        <li><code>resources/views/builder/workflows/editor.blade.php</code></li>
+        <li><code>resources/views/builder/workflows/index.blade.php</code></li>
+      </ul>
+      <p><strong>Components</strong></p>
+      <ul>
+        <li><code>resources/views/components/ad-slot.blade.php</code></li>
+        <li><code>resources/views/components/article/layout.blade.php</code></li>
+        <li><code>resources/views/components/article/scripts.blade.php</code></li>
+        <li><code>resources/views/components/article/styles.blade.php</code></li>
+        <li><code>resources/views/components/article/tip.blade.php</code></li>
+        <li><code>resources/views/components/block-renderer.blade.php</code></li>
+        <li><code>resources/views/components/blocks/accordion.blade.php</code></li>
+        <li><code>resources/views/components/blocks/audio.blade.php</code></li>
+        <li><code>resources/views/components/blocks/blockquote.blade.php</code></li>
+        <li><code>resources/views/components/blocks/blog-list.blade.php</code></li>
+        <li><code>resources/views/components/blocks/button.blade.php</code></li>
+        <li><code>resources/views/components/blocks/card.blade.php</code></li>
+        <li><code>resources/views/components/blocks/cart-view.blade.php</code></li>
+        <li><code>resources/views/components/blocks/chart.blade.php</code></li>
+        <li><code>resources/views/components/blocks/chat-bubble.blade.php</code></li>
+        <li><code>resources/views/components/blocks/code.blade.php</code></li>
+        <li><code>resources/views/components/blocks/columns.blade.php</code></li>
+        <li><code>resources/views/components/blocks/container.blade.php</code></li>
+        <li><code>resources/views/components/blocks/data-list.blade.php</code></li>
+        <li><code>resources/views/components/blocks/design.blade.php</code></li>
+        <li><code>resources/views/components/blocks/faq.blade.php</code></li>
+        <li><code>resources/views/components/blocks/feed.blade.php</code></li>
+        <li><code>resources/views/components/blocks/footnote.blade.php</code></li>
+        <li><code>resources/views/components/blocks/gauge.blade.php</code></li>
+        <li><code>resources/views/components/blocks/grid.blade.php</code></li>
+        <li><code>resources/views/components/blocks/h1.blade.php</code></li>
+        <li><code>resources/views/components/blocks/h2.blade.php</code></li>
+        <li><code>resources/views/components/blocks/h3.blade.php</code></li>
+        <li><code>resources/views/components/blocks/header.blade.php</code></li>
+        <li><code>resources/views/components/blocks/heading.blade.php</code></li>
+        <li><code>resources/views/components/blocks/image.blade.php</code></li>
+        <li><code>resources/views/components/blocks/list.blade.php</code></li>
+        <li><code>resources/views/components/blocks/paragraph.blade.php</code></li>
+        <li><code>resources/views/components/blocks/pricing-table.blade.php</code></li>
+        <li><code>resources/views/components/blocks/progress-bar.blade.php</code></li>
+        <li><code>resources/views/components/blocks/section.blade.php</code></li>
+        <li><code>resources/views/components/blocks/shop-grid.blade.php</code></li>
+        <li><code>resources/views/components/blocks/style.blade.php</code></li>
+        <li><code>resources/views/components/blocks/subheading.blade.php</code></li>
+        <li><code>resources/views/components/blocks/table.blade.php</code></li>
+        <li><code>resources/views/components/blocks/tabs.blade.php</code></li>
+        <li><code>resources/views/components/blocks/testimonials.blade.php</code></li>
+        <li><code>resources/views/components/blocks/text.blade.php</code></li>
+        <li><code>resources/views/components/blocks/timeline.blade.php</code></li>
+        <li><code>resources/views/components/blocks/tip.blade.php</code></li>
+        <li><code>resources/views/components/blocks/video.blade.php</code></li>
+        <li><code>resources/views/components/blocks/widgets.blade.php</code></li>
+        <li><code>resources/views/components/builder-navbar.blade.php</code></li>
+        <li><code>resources/views/components/builder/block.blade.php</code></li>
+        <li><code>resources/views/components/editor/loader.blade.php</code></li>
+        <li><code>resources/views/components/editor/script.blade.php</code></li>
+        <li><code>resources/views/components/flashcard-game.blade.php</code></li>
+        <li><code>resources/views/components/form-error-message.blade.php</code></li>
+        <li><code>resources/views/components/form-success-message.blade.php</code></li>
+        <li><code>resources/views/components/htmx/head.blade.php</code></li>
+        <li><code>resources/views/components/main-navbar-tailwind.blade.php</code></li>
+        <li><code>resources/views/components/main-navbar.blade.php</code></li>
+        <li><code>resources/views/components/navbar-items.blade.php</code></li>
+        <li><code>resources/views/components/navbar.blade.php</code></li>
+        <li><code>resources/views/components/redirect.blade.php</code></li>
+        <li><code>resources/views/components/rrweb.blade.php</code></li>
+        <li><code>resources/views/components/table.blade.php</code></li>
+        <li><code>resources/views/components/word-game.blade.php</code></li>
+        <li><code>resources/views/components/word-match-game.blade.php</code></li>
+        <li><code>resources/views/components/writing-game.blade.php</code></li>
+      </ul>
+      <p><strong>Other Views</strong></p>
+      <ul>
+        <li>
+          <p><code>resources/views/articles/builder.blade.php</code></p>
+        </li>
+        <li>
+          <p><code>resources/views/articles/detail.blade.php</code></p>
+        </li>
+        <li>
+          <p><code>resources/views/articles/partials/...</code> (see directories)</p>
+        </li>
+        <li>
+          <p><code>resources/views/chat/...</code></p>
+        </li>
+        <li>
+          <p><code>resources/views/checks/...</code></p>
+        </li>
+        <li>
+          <p><code>resources/views/command_history/index.blade.php</code></p>
+        </li>
+        <li>
+          <p><code>resources/views/dashboard/index.blade.php</code></p>
+        </li>
+        <li>
+          <p><code>resources/views/database/...</code></p>
+        </li>
+        <li>
+          <p><code>resources/views/docs/show.blade.php</code></p>
+        </li>
+        <li>
+          <p><code>resources/views/editor/...</code></p>
+        </li>
+        <li>
+          <p><code>resources/views/errors/...</code></p>
+        </li>
+        <li>
+          <p><code>resources/views/flashcards/index.blade.php</code></p>
+        </li>
+        <li>
+          <p><code>resources/views/home/index.blade.php</code></p>
+        </li>
+        <li>
+          <p><code>resources/views/home/partials/...</code></p>
+        </li>
+        <li>
+          <p><code>resources/views/layouts/...</code></p>
+        </li>
+        <li>
+          <p><code>resources/views/pages/show.blade.php</code></p>
+        </li>
+        <li>
+          <p><code>resources/views/payment/...</code></p>
+        </li>
+        <li>
+          <p><code>resources/views/products/show.blade.php</code></p>
+        </li>
+        <li>
+          <p><code>resources/views/scene/...</code></p>
+        </li>
+        <li>
+          <p><code>resources/views/settings/...</code></p>
+        </li>
+        <li>
+          <p><code>resources/views/shop/index.blade.php</code></p>
+        </li>
+        <li>
+          <p><code>resources/views/site_settings/...</code></p>
+        </li>
+        <li>
+          <p><code>resources/views/site_texts/...</code></p>
+        </li>
+        <li>
+          <p><code>resources/views/sitemap.blade.php</code></p>
+        </li>
+        <li>
+          <p><code>resources/views/sites/...</code></p>
+        </li>
+        <li>
+          <p><code>resources/views/users/...</code></p>
+        </li>
+        <li>
+          <p><code>resources/views/vendor/pagination/...</code></p>
+        </li>
+        <li>
+          <p><code>resources/views/visits/...</code></p>
+        </li>
+        <li>
+          <p><code>resources/views/websites/...</code></p>
+        </li>
+        <li>
+          <p><code>resources/views/workflows/...</code></p>
+        </li>
+      </ul>
+    </section>
+    <hr>
+    <section id='infrastructuremd' class='doc-section'>
+      <div class='file-header'>File: infrastructure.md</div>
+      <h1>Infrastructure &amp; Deployment</h1>
+      <h2>System Requirements</h2>
+      <ul>
+        <li><strong>PHP</strong>: 8.2+</li>
+        <li><strong>Node.js</strong>: 16+</li>
+        <li><strong>Python</strong>: 3.10+</li>
+        <li><strong>Database</strong>: MySQL 8.0+ or PostgreSQL</li>
+        <li><strong>Redis</strong>: Required for Queue and Cache</li>
+      </ul>
+      <h2>Deployment Architecture</h2>
+      <p>The application runs as three distinct services that must operate simultaneously:</p>
+      <h3>1. Web Service (Laravel)</h3>
+      <ul>
+        <li><strong>Role</strong>: Serves HTTP requests, API, and WebSocket Handshake.</li>
+        <li><strong>Command</strong>: <code>php artisan serve</code> (Dev) or Nginx/PHP-FPM (Prod).</li>
+        <li><strong>Key Config</strong>: <code>.env</code> (Database, Redis, Mail settings).</li>
+      </ul>
+      <h3>2. Python Master &amp; Slaves</h3>
+      <ul>
+        <li><strong>Role</strong>: Handles heavy AI tasks, Video Rendering, and WebSocket event routing.</li>
+        <li><strong>Location</strong>: <code>/python_backend</code></li>
+        <li><strong>Command</strong>: <code>python run.py</code>
+          <ul>
+            <li>Starts the Master WebSocket server on port <code>8765</code>.</li>
+            <li>Spawns Slave processes.</li>
+          </ul>
+        </li>
+        <li><strong>Dependencies</strong>: Listed in <code>python_backend/requirements.txt</code> (implied).</li>
+      </ul>
+      <h3>3. Queue Workers</h3>
+      <ul>
+        <li><strong>Role</strong>: Processes background jobs (Article Audits, Notifications).</li>
+        <li><strong>Command</strong>: <code>php artisan queue:work --tries=3</code></li>
+      </ul>
+      <h2>Supervisor Configuration (Recommended)</h2>
+      <p>For production, use <code>supervisord</code> to manage processes.</p>
+      <pre><code class="language-ini">[program:immune-worker]
+process_name=%(program_name)s_%(process_num)02d
+command=php /var/www/immune/artisan queue:work --sleep=3 --tries=3
+autostart=true
+autorestart=true
+numprocs=2
+
+[program:immune-python]
+command=python3 /var/www/immune/python_backend/run.py
+directory=/var/www/immune/python_backend
+autostart=true
+autorestart=true
+stderr_logfile=/var/log/immune-python.err.log
+stdout_logfile=/var/log/immune-python.out.log
+</code></pre>
+      <h2>Build Process</h2>
+      <h3>Frontend</h3>
+      <p>Assets are compiled using <strong>Vite</strong>.</p>
+      <pre><code class="language-bash">npm install
+npm run build
+</code></pre>
+      <p>Generates assets in <code>public/build/</code>.</p>
+      <h3>Composer</h3>
+      <pre><code class="language-bash">composer install --optimize-autoloader --no-dev
+php artisan optimize
+</code></pre>
+      <h2>Root Project Files</h2>
+      <h3>Build &amp; Config</h3>
+      <ul>
+        <li><code>composer.json</code>, <code>composer.lock</code>: PHP usage dependencies.</li>
+        <li><code>package.json</code>, <code>package-lock.json</code>: Node.js dependencies.</li>
+        <li><code>vite.config.js</code>: Vite build configuration.</li>
+        <li><code>tailwind.config.js</code>: Tailwind CSS configuration.</li>
+        <li><code>postcss.config.js</code>: PostCSS configuration.</li>
+        <li><code>phpunit.xml</code>: PHPUnit testing configuration.</li>
+        <li><code>supervisord.conf</code>: Supervisor process manager config.</li>
+        <li><code>docker-compose.yml</code> (if present): Docker setup.</li>
+      </ul>
+      <h3>Environment</h3>
+      <ul>
+        <li><code>.env</code>: Environment variables.</li>
+        <li><code>.env.example</code>: Template for environment variables.</li>
+        <li><code>.gitignore</code>: Git exclusion rules.</li>
+        <li><code>.editorconfig</code>: Editor coding style rules.</li>
+        <li><code>.gitattributes</code>: Git attribute settings.</li>
+      </ul>
+      <h3>Scripts</h3>
+      <ul>
+        <li><code>artisan</code>: Laravel CLI entry point.</li>
+        <li><code>verify_session_replay.py</code>: Utility script.</li>
+        <li><code>tech_verify_video.php</code>: Utility script.</li>
+        <li><code>translations.json</code>: Translation strings.</li>
+        <li><code>words.json</code>: Default word list.</li>
+      </ul>
+    </section>
+    <hr>
+    <section id='limitations-securitymd' class='doc-section'>
+      <div class='file-header'>File: limitations_security.md</div>
+      <h1>Limitations &amp; Security</h1>
+      <p>This document outlines the known limitations of the platform, features that are currently experimental or
+        non-functional, and the technical security measures in place.</p>
+      <h2>1. Known Limitations</h2>
+      <h3>1.1 Video Generation Speed</h3>
+      <ul>
+        <li><strong>Issue</strong>: Generating video exports from session replays is a resource-intensive process.</li>
+        <li><strong>Impact</strong>: It relies on a distributed Python worker system using Headless Browsers.</li>
+        <li><strong>Limitation</strong>: Processing times can vary significantly (1-5 minutes per minute of video).
+          Queues may backlog if hardware resources are insufficient.</li>
+        <li><strong>Queueing</strong>: Jobs are processed FIFO. Priority queuing is not yet implemented.</li>
+      </ul>
+      <h3>1.2 3D Scene Performance</h3>
+      <ul>
+        <li><strong>Issue</strong>: The immersive 3D Scene (<code>/scene</code>) uses <code>Three.js</code> with
+          high-fidelity PBR materials and dynamic lighting.</li>
+        <li><strong>Limitation</strong>: Performance drops significantly on mobile devices or computers without
+          dedicated GPUs.</li>
+        <li><strong>Workaround</strong>: Currently, there is no automatic &quot;Low Quality&quot; mode fallback. 60FPS
+          is only guaranteed on desktop M1/RTX class hardware.</li>
+      </ul>
+      <h3>1.3 Session Recorder (rrweb)</h3>
+      <ul>
+        <li><strong>Issue</strong>: The recorder captures DOM and mutations, not a video stream.</li>
+        <li><strong>Limitation</strong>: It cannot capture content inside <code>&lt;canvas&gt;</code> (unless explicitly
+          handled), WebGL contexts, or cross-origin iframes.</li>
+        <li><strong>Result</strong>: Replays of complex interactive 3D sites or games may look &quot;empty&quot; or
+          incorrect.</li>
+        <li><strong>Privacy</strong>: The recorder automatically masks password inputs but does not perform PII
+          scrubbing on general text fields by default.</li>
+      </ul>
+      <h2>2. What Doesn't Work (Yet)</h2>
+      <ul>
+        <li><strong>API Token Generation</strong>: There is no UI for users to generate personal access tokens (PATs).
+          All API interaction must go through session cookies or internal service-to-service calls.</li>
+        <li><strong>Real-time Collaboration</strong>: While the Video Editor has WebSocket connections, true multi-user
+          simultaneous editing (OT/CRDT) is not yet implemented. Last-write-wins applies.</li>
+        <li><strong>Shopify App Store Installation</strong>: The extension is ready for the store, but the automated
+          billing and installation flow (<code>/install</code> route) is currently in <code>dev</code> mode and requires
+          manual partner account setup.</li>
+        <li><strong>Multi-Region Storage</strong>: All session data is currently stored in a single region DB. Sharding
+          strategy is planned but not implemented.</li>
+      </ul>
+      <h2>3. Security Posture</h2>
+      <h3>3.1 Authentication &amp; Authorization</h3>
+      <ul>
+        <li><strong>Method</strong>: Strictly Session-based (Cookies) for browser access.</li>
+        <li><strong>No JWTs</strong>: We avoid storing JWTs in LocalStorage to prevent XSS token theft.</li>
+        <li><strong>CSRF</strong>: All state-changing requests (<code>POST</code>, <code>PUT</code>,
+          <code>DELETE</code>) are strictly protected by Laravel's CSRF token verification middleware
+          (<code>VerifyCsrfToken</code>).</li>
+        <li><strong>Authorization</strong>: Role-based access control (RBAC) via <code>CheckRole</code> middleware
+          ensures admin routes are protected.</li>
+      </ul>
+      <h3>3.2 Network Security</h3>
+      <ul>
+        <li><strong>HSTS</strong>: <code>HstsMiddleware</code> is enabled, forcing HTTPS on all connections.</li>
+        <li><strong>COOP</strong>: <code>CoopMiddleware</code> (Cross-Origin Opener Policy) is active to isolate the
+          browsing context, protecting against Spectre/Meltdown class side-channel attacks.</li>
+        <li><strong>CORS</strong>: <code>HandleCors</code> is configured to allow <code>*</code> origins for the API
+          (necessary for the recorder to work on any merchant site), but critical admin endpoints are session-protected.
+        </li>
+        <li><strong>Rate Limiting</strong>: <code>ThrottleRequests</code> is applied to API routes
+          (<code>agent-api</code> group) to prevent abuse.</li>
+      </ul>
+      <h3>3.3 Shopify Integration</h3>
+      <ul>
+        <li><strong>Consent Gated</strong>: The recorder script is <strong>never</strong> injected until the visitor
+          explicitly grants &quot;Analytics&quot; consent via the Shopify Customer Privacy API.</li>
+        <li><strong>No 3rd Party Cookies</strong>: We do not set third-party cookies. We rely on the session ID
+          generated by the script for the duration of the visit.</li>
+        <li><strong>Data Privacy</strong>: No PII (Personally Identifiable Information) is explicitly scraped unless
+          modifying the recorder config. By default, password inputs are ignored.</li>
+      </ul>
+      <h3>3.4 Infrastructure Isolation</h3>
+      <ul>
+        <li><strong>Python Workers</strong>: Video processing occurs in isolated Python processes, separate from the
+          main PHP application server.</li>
+        <li><strong>Input Validation</strong>: usage of <code>FormRequest</code> classes ensures strict type checking.
+        </li>
+        <li><strong>SQL Injection</strong>: All database queries use Eloquent ORM bindings, preventing raw SQL injection
+          vectors.</li>
+      </ul>
+    </section>
+    <hr>
+    <section id='shopifymd' class='doc-section'>
+      <div class='file-header'>File: shopify.md</div>
+      <h1>Shopify Extension Documentation</h1>
+      <p>This document details the architecture, installation, and operation of the Immune Session Recorder for Shopify.
+      </p>
+      <h2>1. Overview</h2>
+      <p>The <strong>Immune Session Recorder</strong> is a <strong>Shopify Theme App Extension</strong>. This means it
+        integrates directly into the merchant's Onlin Store theme without modifying their code files manually. It allows
+        merchants to enable/disable the recorder via the Shopify Theme Editor (App Embeds).</p>
+      <ul>
+        <li><strong>Location</strong>: <code>shopify_extension/</code></li>
+        <li><strong>Type</strong>: Theme App Extension</li>
+        <li><strong>Key Functionality</strong>: Records visitor sessions only after obtaining GDPR/CCPA analytics
+          consent via Shopify's Customer Privacy API.</li>
+      </ul>
+      <h2>2. Directory Structure</h2>
+      <pre><code class="language-text">shopify_extension/
+├── package.json                 # Dependencies (@shopify/app, @shopify/cli)
+├── shopify.app.toml             # Main app configuration (Keys, Scopes)
+└── extensions/
+    └── immune-session-recorder/
+        ├── shopify.extension.toml   # Extension metadata
+        ├── assets/
+        │   └── shopify-recorder.js  # The core recording logic (compresses &amp; sends events)
+        └── blocks/
+            └── recorder_embed.liquid # The Liquid integration logic (Consent handling)
+</code></pre>
+      <h2>3. Installation Guide</h2>
+      <h3>Prerequisites</h3>
+      <ul>
+        <li>Node.js &amp; NPM</li>
+        <li>A Shopify Partner Account</li>
+        <li>A Development Store</li>
+      </ul>
+      <h3>Deployment Steps</h3>
+      <ol>
+        <li>
+          <p><strong>Navigate to the extension directory</strong>:</p>
+          <pre><code class="language-bash">cd shopify_extension
+npm install
+</code></pre>
+        </li>
+        <li>
+          <p><strong>Deploy to Shopify</strong>:</p>
+          <pre><code class="language-bash">npm run deploy
+</code></pre>
+          <p><em>Follow the CLI prompts to select your Organization and App.</em></p>
+        </li>
+        <li>
+          <p><strong>Enable on Development Store</strong>:</p>
+          <ol>
+            <li>Go to your Shopify Admin.</li>
+            <li>Navigate to <strong>Online Store</strong> &gt; <strong>Themes</strong>.</li>
+            <li>Click <strong>Customize</strong> on your active theme.</li>
+            <li>Open the <strong>App Embeds</strong> tab (icon on the far left sidebar).</li>
+            <li>Toggle <strong>Immune Session Recorder</strong> to <strong>ON</strong>.</li>
+            <li>Click <strong>Save</strong>.</li>
+          </ol>
+        </li>
+      </ol>
+      <h2>4. Technical Implementation</h2>
+      <h3>Consent Handling (<code>recorder_embed.liquid</code>)</h3>
+      <p>We strictly adhere to Shopify's Privacy requirements. The recorder <strong>does not</strong> start until the
+        user has granted <strong>Analytics Consent</strong>.</p>
+      <ol>
+        <li><strong>Check Existing Consent</strong>: On page load, checking
+          <code>Shopify.customerPrivacy.getTrackingConsent()</code>.</li>
+        <li><strong>Listen for Changes</strong>: Subscribes to
+          <code>Shopify.customerPrivacy.subscribe('consentChanged', ...)</code> to detect when a user accepts the cookie
+          banner.</li>
+        <li><strong>Lazy Load</strong>: The actul <code>shopify-recorder.js</code> script is dynamically injected
+          (<code>document.createElement('script')</code>) <strong>only</strong> when
+          <code>consent.analytics === true</code>.</li>
+      </ol>
+      <h3>Recorder Script (<code>shopify-recorder.js</code>)</h3>
+      <ul>
+        <li><strong>Library</strong>: Uses a custom build of <code>rrweb</code> for DOM Mutation Observation.</li>
+        <li><strong>Endpoint</strong>: Sends data to <code>POST /api/session/record</code> on your self-hosted instance.
+        </li>
+        <li><strong>Batching</strong>: Events are compressed and sent in batches (every 5-10 seconds) to minimize
+          network impact.</li>
+      </ul>
+      <h2>5. Development</h2>
+      <p>To work on the extension locally:</p>
+      <pre><code class="language-bash">cd shopify_extension
+npm run dev
+</code></pre>
+      <p>This will start a local tunnel (Cloudflare) and allow you to preview changes in your Development Store in
+        real-time.</p>
+    </section>
+    <hr>
+    <section id='shopify-integrationmd' class='doc-section'>
+      <div class='file-header'>File: shopify_integration.md</div>
+      <h1>Shopify Integration Specification</h1>
+      <p>This document outlines the technical architecture, data flow, and feature specifications for the functionality
+        of the Immune Session Replay recorder on Shopify stores.</p>
+      <h2>1. Architecture Overview</h2>
+      <ul>
+        <li><strong>Frontend</strong>: <code>rrweb</code>-based Javascript recorder injected into the Shopify store via
+          Script Tag or Theme File.</li>
+        <li><strong>Backend</strong>: Laravel API receiving event batches.</li>
+        <li><strong>Database</strong>: MySQL/MariaDB for structured storage.</li>
+        <li><strong>Video Processing</strong>: Python-based worker pipeline (Master/Slave architecture).</li>
+        <li><strong>Notifications</strong>: <code>ntfy.sh</code> external service.</li>
+      </ul>
+      <hr />
+      <h2>2. Data Storage &amp; Schema</h2>
+      <p><strong>Table</strong>: <code>session_recordings</code></p>
+      <table>
+        <thead>
+          <tr>
+            <th align="left">Column</th>
+            <th align="left">Type</th>
+            <th align="left">Default</th>
+            <th align="left">Description</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td align="left"><code>id</code></td>
+            <td align="left"><code>BIGINT</code></td>
+            <td align="left">PK</td>
+            <td align="left">Auto-increment ID.</td>
+          </tr>
+          <tr>
+            <td align="left"><code>session_id</code></td>
+            <td align="left"><code>UUID</code></td>
+            <td align="left">-</td>
+            <td align="left">Unique identifier for the viewing session (generated by frontend).</td>
+          </tr>
+          <tr>
+            <td align="left"><code>shop_domain</code></td>
+            <td align="left"><code>STRING</code></td>
+            <td align="left">-</td>
+            <td align="left">Shopify store domain (e.g., <code>shop.myshopify.com</code>).</td>
+          </tr>
+          <tr>
+            <td align="left"><code>events</code></td>
+            <td align="left"><code>LONGTEXT</code></td>
+            <td align="left"><code>NULL</code></td>
+            <td align="left">Raw JSON array of <code>rrweb</code> events. Merged on updates.</td>
+          </tr>
+          <tr>
+            <td align="left"><code>duration</code></td>
+            <td align="left"><code>INT</code></td>
+            <td align="left">0</td>
+            <td align="left">Duration of the session in seconds.</td>
+          </tr>
+          <tr>
+            <td align="left"><code>device_type</code></td>
+            <td align="left"><code>STRING</code></td>
+            <td align="left"><code>desktop</code></td>
+            <td align="left">Derived from User-Agent (mobile, tablet, desktop, robot).</td>
+          </tr>
+          <tr>
+            <td align="left"><code>country</code></td>
+            <td align="left"><code>STRING</code></td>
+            <td align="left"><code>NULL</code></td>
+            <td align="left">2-letter ISO country code (via GeoIP or Header).</td>
+          </tr>
+          <tr>
+            <td align="left"><code>notification_level</code></td>
+            <td align="left"><code>INT</code></td>
+            <td align="left">0</td>
+            <td align="left">Sync state for notifications (0=None, 1=10s sent, 2=60s sent).</td>
+          </tr>
+          <tr>
+            <td align="left"><code>video_status</code></td>
+            <td align="left"><code>STRING</code></td>
+            <td align="left"><code>NULL</code></td>
+            <td align="left">Status of MP4 export (<code>pending</code>, <code>processing</code>,
+              <code>completed</code>, <code>failed</code>).</td>
+          </tr>
+          <tr>
+            <td align="left"><code>video_path</code></td>
+            <td align="left"><code>STRING</code></td>
+            <td align="left"><code>NULL</code></td>
+            <td align="left">Relative path to the generated MP4 file.</td>
+          </tr>
+          <tr>
+            <td align="left"><code>last_activity_at</code></td>
+            <td align="left"><code>TIMESTAMP</code></td>
+            <td align="left"><code>NULL</code></td>
+            <td align="left">Timestamp of the last event.</td>
+          </tr>
+          <tr>
+            <td align="left"><code>created_at</code></td>
+            <td align="left"><code>TIMESTAMP</code></td>
+            <td align="left"><code>NOW</code></td>
+            <td align="left">Session start time.</td>
+          </tr>
+          <tr>
+            <td align="left"><code>updated_at</code></td>
+            <td align="left"><code>TIMESTAMP</code></td>
+            <td align="left"><code>NOW</code></td>
+            <td align="left">Last sync time.</td>
+          </tr>
+        </tbody>
+      </table>
+      <hr />
+      <h2>3. Features &amp; Logic</h2>
+      <h3>3.1 Session Replay (rrweb)</h3>
+      <ul>
+        <li><strong>Recorder</strong>: The frontend script (<code>shopify-recorder.js</code>) uses <code>rrweb</code> to
+          capture DOM mutations, mouse movements, and inputs.</li>
+        <li><strong>Batching</strong>: Events are sent in batches to <code>POST /api/session/record</code>.</li>
+        <li><strong>Merging</strong>: The backend <code>store</code> method uses <code>firstOrNew</code> on
+          <code>session_id</code>. Incoming events are appended (<code>array_merge</code>) to the existing
+          <code>events</code> JSON array.</li>
+        <li><strong>Replay View</strong>: <code>blade</code> template (<code>visits.replay</code>) initializes a new
+          <code>rrweb.Replayer</code> with the stored JSON events.</li>
+      </ul>
+      <h3>3.2 Country &amp; Device Detection</h3>
+      <ul>
+        <li><strong>Country</strong>:
+          <ul>
+            <li>Priority 1: <code>CF-IPCountry</code> header (Cloudflare).</li>
+            <li>Priority 2: <code>Stevebauman\Location</code> (GeoIP database lookup).</li>
+          </ul>
+        </li>
+        <li><strong>Device</strong>:
+          <ul>
+            <li>Parsed from <code>User-Agent</code> string using <code>Jenssegers\Agent</code>.</li>
+            <li>Categories: <code>mobile</code>, <code>tablet</code>, <code>desktop</code>, <code>robot</code>.</li>
+          </ul>
+        </li>
+      </ul>
+      <h3>3.3 Multi-Stage Notifications</h3>
+      <p>The system sends alerts to <code>ntfy.sh</code> based on session duration thresholds. To prevent spam, it uses
+        a state machine tracked by <code>notification_level</code>.</p>
+      <ul>
+        <li><strong>Level 0 (Start)</strong>: No notification sent.</li>
+        <li><strong>Level 1 (&gt; 10s)</strong>:
+          <ul>
+            <li><strong>Trigger</strong>: <code>duration &gt; 10</code> AND <code>notification_level &lt; 1</code>.</li>
+            <li><strong>Action</strong>: Send POST to <code>https://ntfy.sh</code>.</li>
+            <li><strong>Payload</strong>: Title=&quot;New Session (FR)&quot;, Message=&quot;New visit from FR&quot;.
+            </li>
+            <li><strong>Update</strong>: Set <code>notification_level = 1</code>.</li>
+          </ul>
+        </li>
+        <li><strong>Level 2 (&gt; 60s)</strong>:
+          <ul>
+            <li><strong>Trigger</strong>: <code>duration &gt; 60</code> AND <code>notification_level &lt; 2</code>.</li>
+            <li><strong>Action</strong>: Send POST to <code>https://ntfy.sh</code>.</li>
+            <li><strong>Payload</strong>: Title=&quot;Session Update (FR)&quot;, Message=&quot;Visitor from FR is still
+              active (&gt;1m)&quot;.</li>
+            <li><strong>Update</strong>: Set <code>notification_level = 2</code>.</li>
+          </ul>
+        </li>
+      </ul>
+      <h3>3.4 Video Export</h3>
+      <ul>
+        <li><strong>Trigger</strong>: Admin clicks &quot;Export MP4&quot;.</li>
+        <li><strong>Flow</strong>:
+          <ol>
+            <li><code>VisitController@exportVideo</code> sets <code>video_status</code> to <code>pending</code>.</li>
+            <li>An <code>AiRequest</code> task (<code>session_video_generation</code>) is created.</li>
+            <li><strong>Python Master</strong> (<code>python_backend/main.py</code>) detects task and dispatches to
+              Worker.</li>
+            <li><strong>Python Worker</strong> (<code>python_backend/run.py</code>) launches headless browser, replays
+              session, and captures screen to MP4 (using <code>ffmpeg</code>).</li>
+            <li>On completion, <code>video_path</code> is updated and <code>video_status</code> set to
+              <code>completed</code>.</li>
+          </ol>
+        </li>
+      </ul>
+      <hr />
+      <h2>4. API Specification</h2>
+      <p><strong>Endpoint</strong>: <code>POST /api/session/record</code></p>
+      <p><strong>Payload:</strong></p>
+      <pre><code class="language-json">{
+  &quot;session_id&quot;: &quot;uuid-v4-string&quot;,
+  &quot;shop&quot;: &quot;shop-domain.com&quot;,
+  &quot;events&quot;: [
+    { &quot;type&quot;: 1, &quot;timestamp&quot;: 1700000000, &quot;data&quot;: {...} },
+    ...
+  ]
+}
+</code></pre>
+      <p><strong>Response:</strong></p>
+      <pre><code class="language-json">{ &quot;success&quot;: true }
+</code></pre>
+      <hr />
+      <h2>5. Installation on Shopify (New: Theme App Extension)</h2>
+      <p>We have migrated to a <strong>Shopify Theme App Extension</strong>, which is the modern standard for injecting
+        scripts into Shopify stores. This allows merchants to enable/disabe the recorder via the Theme Editor without
+        touching code.</p>
+      <h3>Deployment</h3>
+      <ol>
+        <li>Navigate to the extension directory:
+          <pre><code class="language-bash">cd shopify_extension
+npm install
+</code></pre>
+        </li>
+        <li>Deploy the extension to Shopify:
+          <pre><code class="language-bash">npm run deploy
+</code></pre>
+        </li>
+        <li>Follow the CLI prompts to select your Partner Organization and App.</li>
+      </ol>
+      <h3>Enabling on Store</h3>
+      <ol>
+        <li>Go to the <strong>Shopify Admin</strong> &gt; <strong>Online Store</strong> &gt; <strong>Themes</strong>.
+        </li>
+        <li>Click <strong>Customize</strong> on the active theme.</li>
+        <li>Click <strong>App embeds</strong> (icon on the far left).</li>
+        <li>Enable <strong>Immune Session Recorder</strong>.</li>
+        <li>(Optional) Configure the <strong>API Endpoint</strong> in the settings if needed.</li>
+        <li>Click <strong>Save</strong>.</li>
+      </ol>
+      <h3>Legacy Installation (Manual)</h3>
+      <p><em>Deprecated. Use the App Extension method above.</em></p>
+      <p>To manually enable the session recorder, add the following snippet to your theme's
+        <code>layout/theme.liquid</code> file, just before the closing <code>&lt;/head&gt;</code> tag:</p>
+      <pre><code class="language-html">&lt;!-- Immune Session Recorder --&gt;
+&lt;script&gt;
+  window.immuneConfig = {
+    endpoint: &quot;https://gabriel0.com/api/shopify/record&quot;,
+    shop: &quot;{{ shop.permanent_domain }}&quot;
+  };
+&lt;/script&gt;
+&lt;script src=&quot;https://gabriel0.com/js/shopify-recorder.js&quot; async&gt;&lt;/script&gt;
+</code></pre>
+    </section>
+    <hr>
+
+  </main>
+</body>
+
+</html>

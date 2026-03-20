@@ -1,0 +1,357 @@
+/* Builder Layout Grid System (Polyfill for missing generic theme classes) */
+.container-fluid {
+    width: 100%;
+    padding-right: 15px;
+    padding-left: 15px;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    margin-right: -15px;
+    margin-left: -15px;
+}
+
+.row.no-gutters {
+    margin-right: 0;
+    margin-left: 0;
+}
+
+.row.no-gutters>[class*="col-"] {
+    padding-right: 0;
+    padding-left: 0;
+}
+
+.col {
+    flex-basis: 0;
+    flex-grow: 1;
+    max-width: 100%;
+}
+
+.col-auto {
+    flex: 0 0 auto;
+    width: auto;
+    max-width: 100%;
+}
+
+.col-12 {
+    flex: 0 0 100%;
+    max-width: 100%;
+}
+
+/* Flex Utilities */
+.d-flex {
+    display: flex !important;
+}
+
+.flex-column {
+    flex-direction: column !important;
+}
+
+.flex-fill {
+    flex: 1 1 auto !important;
+}
+
+.flex-nowrap {
+    flex-wrap: nowrap !important;
+}
+
+.align-items-center {
+    align-items: center !important;
+}
+
+.justify-content-between {
+    justify-content: space-between !important;
+}
+
+/* Sizing & Positioning */
+.vh-100 {
+    height: 100vh !important;
+}
+
+.h-100 {
+    height: 100% !important;
+}
+
+.w-100 {
+    width: 100% !important;
+}
+
+.p-0 {
+    padding: 0 !important;
+}
+
+.p-3 {
+    padding: 1rem !important;
+}
+
+.p-4 {
+    padding: 1.5rem !important;
+}
+
+.overflow-hidden {
+    overflow: hidden !important;
+}
+
+.overflow-auto {
+    overflow: auto !important;
+}
+
+.position-relative {
+    position: relative !important;
+}
+
+/* Borders & Colors (matching typical bootstrap/theme usage) */
+.border-bottom {
+    border-bottom: 1px solid #dee2e6 !important;
+}
+
+.border-right {
+    border-right: 1px solid #dee2e6 !important;
+}
+
+.border-left {
+    border-left: 1px solid #dee2e6 !important;
+}
+
+.bg-white {
+    background-color: #fff !important;
+}
+
+.bg-light {
+    background-color: #f8f9fa !important;
+}
+
+
+/* Canvas Wrapper Style */
+.canvas-wrapper {
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    transition: max-width 0.3s ease;
+    background-color: var(--color-bg, #fff);
+}
+
+/* Logic for draggables */
+.component-item {
+    padding: 0.75rem 1rem;
+    margin-bottom: 0.5rem;
+    padding: 0.75rem 1rem;
+    margin-bottom: 0.5rem;
+    background: var(--color-bg2-chat, #f9fafb);
+    border: 1px solid var(--color-form-border, #e5e7eb);
+    border-radius: 0.375rem;
+    cursor: grab;
+    font-size: 0.875rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.component-item:hover {
+    background: var(--color-form-border, #f3f4f6);
+    border-color: var(--color-form-border-focus, #d1d5db);
+}
+
+/* Loading overlay */
+#canvas-loader {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(255, 255, 255, 0.8);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 50;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s;
+}
+
+#canvas-loader.show {
+    opacity: 1;
+    pointer-events: all;
+}
+
+/* Apps shouldn't toggle window scroll */
+.builder-container {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    background: var(--color-bg, #fff);
+}
+
+.builder-topbar-area {
+    height: 60px;
+    flex-shrink: 0;
+    border-bottom: 1px solid #dee2e6;
+    background: #fff;
+    z-index: 100;
+    position: relative;
+}
+
+.builder-body-area {
+    flex-grow: 1;
+    display: flex;
+    overflow: hidden;
+    position: relative;
+    height: auto;
+    /* Let flex container handle height */
+    min-height: 0;
+    /* Important for nested scrollbars in flex */
+}
+
+/* Sidebar Styles (Matching easy-editor-sidebar) */
+.builder-sidebar-left,
+.builder-sidebar-right {
+    width: 280px;
+    /* Default width */
+    flex-shrink: 0;
+    background: #fff;
+    overflow-y: auto;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    opacity: 1;
+    border-color: #dee2e6;
+    border-style: solid;
+}
+
+.builder-sidebar-left {
+    border-width: 0 1px 0 0;
+}
+
+.builder-sidebar-right {
+    border-width: 0 0 0 1px;
+    width: 300px;
+    /* Specific width for right sidebar if needed */
+}
+
+/* Collapsed State */
+.builder-sidebar-left.collapsed,
+.builder-sidebar-right.collapsed {
+    width: 0 !important;
+    min-width: 0 !important;
+    padding: 0 !important;
+    border: none !important;
+    opacity: 0;
+    visibility: hidden;
+    margin: 0 !important;
+}
+
+
+.builder-canvas-wrapper {
+    flex-grow: 1;
+    background: #f8f9fa;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    z-index: 10;
+    min-width: 0;
+    /* Fix flex child overflow issues */
+}
+
+/* Content Editable UX */
+[contenteditable="true"] {
+    cursor: text;
+    border: 1px dashed transparent;
+    user-select: text !important;
+    -webkit-user-select: text !important;
+    position: relative;
+    z-index: 5;
+    /* Ensure above block overlays if any */
+}
+
+[contenteditable="true"]:hover {
+    border-color: #ccc;
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+[contenteditable="true"]:focus {
+    border-color: #007bff;
+    background-color: rgba(255, 255, 255, 0.8);
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.25);
+    z-index: 10;
+}
+
+/* Inline Toolbar */
+.inline-toolbar {
+    position: absolute;
+    display: flex;
+    align-items: center;
+    background: #333;
+    padding: 5px;
+    border-radius: 4px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+    gap: 4px;
+}
+
+.inline-toolbar button {
+    background: transparent;
+    border: none;
+    color: #fff;
+    padding: 4px 8px;
+    border-radius: 3px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.inline-toolbar button:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.inline-toolbar .separator {
+    width: 1px;
+    height: 16px;
+    background: rgba(255, 255, 255, 0.2);
+    margin: 0 4px;
+}
+
+/* Tabs (Pill Style) */
+.aw-tabs {
+    display: flex;
+    gap: 4px;
+    background: var(--color-bg2-chat, #f1f5f9);
+    padding: 4px;
+    border-radius: 6px;
+    margin-bottom: 8px;
+}
+
+.aw-tab {
+    flex: 1;
+    background: none;
+    border: none;
+    color: var(--color-fg-code, #64748b);
+    padding: 8px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: all 0.2s ease;
+    text-align: center;
+    text-decoration: none !important;
+    /* Fix for anchor tags */
+}
+
+.aw-tab:hover {
+    color: var(--color-fg, #0f172a);
+    background: rgba(255, 255, 255, 0.5);
+}
+
+.aw-tab.active,
+.aw-tab[aria-selected="true"] {
+    background: var(--color-bg, #ffffff);
+    color: var(--color-primary, #3b82f6);
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}

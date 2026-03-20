@@ -1,0 +1,25 @@
+.video-editor-container {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+/* Scrollbar styling */
+.video-editor-container ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+    background: #1f2937;
+}
+
+.video-editor-container ::-webkit-scrollbar-thumb {
+    background: #4b5563;
+    border-radius: 3px;
+}
+
+.video-editor-container ::-webkit-scrollbar-corner {
+    background: #1f2937;
+}
+
+.timeline-track {
+    background-image: linear-gradient(to right, #374151 1px, transparent 1px);
+    background-size: 100px 100%;
+    /* 10s marks at default zoom */
+}

@@ -1,0 +1,1 @@
+<x-navbar-items framework="bootstrap" :navbar_active="$navbar_active ?? null" />

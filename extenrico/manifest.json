@@ -1,0 +1,66 @@
+{
+    "manifest_version": 3,
+    "name": "Local AI Reader",
+    "version": "1.0.0",
+    "description": "Privacy-first local AI assistant that extracts content and chats using Ollama.",
+    "permissions": [
+        "activeTab",
+        "scripting",
+        "storage",
+        "unlimitedStorage",
+        "declarativeNetRequest",
+        "sidePanel",
+        "cookies"
+    ],
+    "host_permissions": [
+        "http://localhost:11434/*",
+        "http://localhost/*",
+        "http://localhost:8000/*",
+        "https://gabriel0.com/*"
+    ],
+    "declarative_net_request": {
+        "rule_resources": [
+            {
+                "id": "ruleset_1",
+                "enabled": true,
+                "path": "rules.json"
+            }
+        ]
+    },
+    "action": {
+        "default_title": "Local AI Reader"
+    },
+    "side_panel": {
+        "default_path": "src/sidepanel/sidepanel.html"
+    },
+    "background": {
+        "service_worker": "src/background.js",
+        "type": "module"
+    },
+    "content_scripts": [
+        {
+            "matches": [
+                "<all_urls>"
+            ],
+            "js": [
+                "src/content.js"
+            ]
+        }
+    ],
+    "web_accessible_resources": [
+        {
+            "resources": [
+                "src/lib/parser.js",
+                "src/lib/adapters.js"
+            ],
+            "matches": [
+                "<all_urls>"
+            ]
+        }
+    ],
+    "icons": {
+        "16": "icons/icon16.png",
+        "48": "icons/icon48.png",
+        "128": "icons/icon128.png"
+    }
+}

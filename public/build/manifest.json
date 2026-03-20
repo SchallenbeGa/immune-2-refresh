@@ -1,0 +1,160 @@
+{
+  "_ChatManager-af747334.js": {
+    "file": "assets/ChatManager-af747334.js",
+    "imports": [
+      "_Core-7d9d65bc.js"
+    ]
+  },
+  "_Core-7d9d65bc.js": {
+    "file": "assets/Core-7d9d65bc.js"
+  },
+  "_DesignBlock-b4796e9c.js": {
+    "file": "assets/DesignBlock-b4796e9c.js",
+    "imports": [
+      "_Core-7d9d65bc.js"
+    ]
+  },
+  "_axios-78d57de0.js": {
+    "file": "assets/axios-78d57de0.js"
+  },
+  "resources/css/agent-builder.css": {
+    "file": "assets/agent-builder-d1179753.css",
+    "isEntry": true,
+    "src": "resources/css/agent-builder.css"
+  },
+  "resources/css/builder.css": {
+    "file": "assets/builder-adb8981c.css",
+    "isEntry": true,
+    "src": "resources/css/builder.css"
+  },
+  "resources/css/chat.css": {
+    "file": "assets/chat-aecff607.css",
+    "isEntry": true,
+    "src": "resources/css/chat.css"
+  },
+  "resources/css/context/admin.css": {
+    "file": "assets/admin-e9385725.css",
+    "isEntry": true,
+    "src": "resources/css/context/admin.css"
+  },
+  "resources/css/context/authenticated.css": {
+    "file": "assets/authenticated-2fb2e7f0.css",
+    "isEntry": true,
+    "src": "resources/css/context/authenticated.css"
+  },
+  "resources/css/context/guest.css": {
+    "file": "assets/guest-5968d39b.css",
+    "isEntry": true,
+    "src": "resources/css/context/guest.css"
+  },
+  "resources/css/global-chat.css": {
+    "file": "assets/global-chat-080eb170.css",
+    "isEntry": true,
+    "src": "resources/css/global-chat.css"
+  },
+  "resources/css/theme-v1.css": {
+    "file": "assets/theme-v1-dad11e6a.css",
+    "isEntry": true,
+    "src": "resources/css/theme-v1.css"
+  },
+  "resources/css/theme-v2.css": {
+    "file": "assets/theme-v2-69411046.css",
+    "isEntry": true,
+    "src": "resources/css/theme-v2.css"
+  },
+  "resources/css/themes/v0/theme-v0.css": {
+    "file": "assets/theme-v0-6a023db8.css",
+    "isEntry": true,
+    "src": "resources/css/themes/v0/theme-v0.css"
+  },
+  "resources/css/video-editor.css": {
+    "file": "assets/video-editor-b679bbc8.css",
+    "isEntry": true,
+    "src": "resources/css/video-editor.css"
+  },
+  "resources/css/visual-editor.css": {
+    "file": "assets/visual-editor-2fa6bee0.css",
+    "isEntry": true,
+    "src": "resources/css/visual-editor.css"
+  },
+  "resources/js/agent-builder.js": {
+    "file": "assets/agent-builder-3a51eed4.js",
+    "imports": [
+      "_Core-7d9d65bc.js",
+      "_ChatManager-af747334.js"
+    ],
+    "isEntry": true,
+    "src": "resources/js/agent-builder.js"
+  },
+  "resources/js/app.js": {
+    "file": "assets/app-fcfa517a.js",
+    "imports": [
+      "resources/js/guest.js",
+      "_Core-7d9d65bc.js",
+      "_ChatManager-af747334.js",
+      "_axios-78d57de0.js",
+      "_DesignBlock-b4796e9c.js"
+    ],
+    "isEntry": true,
+    "src": "resources/js/app.js"
+  },
+  "resources/js/chat-app.js": {
+    "file": "assets/chat-app-6601c7f9.js",
+    "imports": [
+      "_Core-7d9d65bc.js",
+      "_ChatManager-af747334.js"
+    ],
+    "isEntry": true,
+    "src": "resources/js/chat-app.js"
+  },
+  "resources/js/editor/easy-form.js": {
+    "file": "assets/easy-form-06e059ee.js",
+    "isEntry": true,
+    "src": "resources/js/editor/easy-form.js"
+  },
+  "resources/js/guest.js": {
+    "file": "assets/guest-c988b88d.js",
+    "imports": [
+      "_axios-78d57de0.js",
+      "_DesignBlock-b4796e9c.js",
+      "_Core-7d9d65bc.js"
+    ],
+    "isEntry": true,
+    "src": "resources/js/guest.js"
+  },
+  "resources/js/inline-toolbar.js": {
+    "file": "assets/inline-toolbar-1acb75a2.js",
+    "isEntry": true,
+    "src": "resources/js/inline-toolbar.js"
+  },
+  "resources/js/scene.js": {
+    "file": "assets/scene-0cb4ba90.js",
+    "imports": [
+      "_axios-78d57de0.js",
+      "_Core-7d9d65bc.js"
+    ],
+    "isEntry": true,
+    "src": "resources/js/scene.js"
+  },
+  "resources/js/video-editor/index.js": {
+    "file": "assets/index-9a7f24fd.js",
+    "isEntry": true,
+    "src": "resources/js/video-editor/index.js"
+  },
+  "resources/js/visual-editor/index.css": {
+    "file": "assets/index-19e9c180.css",
+    "src": "resources/js/visual-editor/index.css"
+  },
+  "resources/js/visual-editor/index.js": {
+    "css": [
+      "assets/index-19e9c180.css"
+    ],
+    "file": "assets/index-e55f5315.js",
+    "imports": [
+      "_DesignBlock-b4796e9c.js",
+      "_Core-7d9d65bc.js"
+    ],
+    "isEntry": true,
+    "src": "resources/js/visual-editor/index.js"
+  }
+}

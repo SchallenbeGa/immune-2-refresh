@@ -1,0 +1,15 @@
+{
+    "name": "immune-session-recorder",
+    "version": "1.0.0",
+    "description": "Shopify Extension for Immune Session Replay",
+    "scripts": {
+        "dev": "shopify app dev",
+        "deploy": "shopify app deploy",
+        "generate": "shopify app generate"
+    },
+    "dependencies": {
+        "@shopify/app": "latest",
+        "@shopify/cli": "latest"
+    },
+    "author": "Immune"
+}

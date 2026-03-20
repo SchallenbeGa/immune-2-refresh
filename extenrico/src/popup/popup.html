@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Local AI Reader</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+
+<body>
+    <div id="app">
+        <header>
+            <div class="logo">
+                <span class="icon">🤖</span> Local AI Reader
+            </div>
+            <div id="status" class="status-indicator">Connecting...</div>
+        </header>
+
+        <main>
+            <div id="analysis-view">
+                <div class="actions">
+                    <select id="model-select">
+                        <option value="" disabled selected>Select Model</option>
+                    </select>
+                    <button id="analyze-btn" class="primary-btn">Analyze Page</button>
+                </div>
+
+                <div id="content-preview" class="hidden">
+                    <h3>Extracted Content</h3>
+                    <div id="article-meta"></div>
+                    <div class="preview-text"></div>
+                </div>
+            </div>
+
+            <div id="chat-view" class="hidden">
+                <div id="chat-history"></div>
+                <div class="chat-input-area">
+                    <textarea id="chat-input" placeholder="Ask about this page..."></textarea>
+                    <button id="send-btn">Send</button>
+                </div>
+            </div>
+
+            <div id="settings-view" class="hidden">
+                <h3>Settings</h3>
+                <div class="setting-item">
+                    <label for="embedding-model-select">Embedding Model</label>
+                    <select id="embedding-model-select">
+                        <option value="" disabled selected>Select Model</option>
+                    </select>
+                    <p class="help-text">Used for RAG context retrieval. Recommended: <code>nomic-embed-text</code></p>
+                </div>
+                <div class="setting-item">
+                    <button id="save-settings-btn" class="primary-btn">Save Settings</button>
+                    <span id="settings-status"></span>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <button id="tab-analyze" class="tab-btn active">Analyze</button>
+            <button id="tab-chat" class="tab-btn">Chat</button>
+            <button id="tab-settings" class="tab-btn">Settings</button>
+        </footer>
+    </div>
+    <script src="popup.js" type="module"></script>
+</body>
+
+</html>
